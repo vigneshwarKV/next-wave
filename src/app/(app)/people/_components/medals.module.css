@@ -1,0 +1,258 @@
+/* Medals (tier + badges) — ported from People.dc.html / Profile.dc.html */
+
+.md {
+  position: relative;
+  cursor: default;
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  min-width: 32px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--bd, #fff);
+  color: var(--fg, #3f3f4a);
+  box-shadow:
+    0 0 0 1px rgba(17, 17, 24, 0.08),
+    0 4px 10px rgba(17, 17, 24, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition:
+    box-shadow 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    padding 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.md svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.18));
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lbl {
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font: 600 12px var(--f-sans);
+  transform: translateX(-6px);
+  transition:
+    max-width 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.2s ease,
+    transform 0.3s ease;
+}
+.md:hover {
+  box-shadow: 0 8px 20px rgba(17, 17, 24, 0.14);
+  padding-right: 12px;
+  transition:
+    box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    padding 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.md:hover svg {
+  transform: rotate(-10deg) scale(1.08);
+}
+.md:hover .lbl {
+  max-width: 120px;
+  opacity: 1;
+  margin-left: 7px;
+  transform: none;
+  transition:
+    max-width 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    margin 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease 0.18s,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.18s;
+}
+
+/* tooltip */
+.md[data-desc]:not([data-desc=""])::after {
+  content: attr(data-desc);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  z-index: 5;
+  width: max-content;
+  max-width: 200px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: #111118;
+  color: #fff;
+  font: 500 12px/1.35 var(--f-sans);
+  text-align: center;
+  white-space: normal;
+  box-shadow: 0 10px 24px rgba(17, 17, 24, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.25s ease;
+}
+.md:hover::after {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* colours */
+.s {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #b794f6 0%, #7c3aed 55%, #5b21b6 100%);
+}
+.o {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #fcd34d 0%, #f59e0b 55%, #c2410c 100%);
+}
+.m {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #5eead4 0%, #14b8a6 55%, #0f766e 100%);
+}
+.b {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #93c5fd 0%, #3b82f6 55%, #1d4ed8 100%);
+}
+/* any badge an admin adds that the design doesn't know about */
+.x {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #cbd5e1 0%, #64748b 55%, #334155 100%);
+}
+.tm {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #a5f3fc 0%, #06b6d4 55%, #0e7490 100%);
+}
+.tc {
+  --fg: #fff;
+  --bd: #fff;
+  background: linear-gradient(140deg, #c4b5fd 0%, #8b5cf6 45%, #db2777 100%);
+}
+.te {
+  --fg: #3b2a06;
+  --bd: #fff;
+  background: linear-gradient(140deg, #fef3c7 0%, #fcd34d 35%, #f59e0b 70%, #b45309 100%);
+}
+.muted {
+  opacity: 0.5;
+}
+
+/* tier pin on a ringed avatar */
+.tier {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  height: 30px;
+  min-width: 30px;
+  padding: 0 5px;
+  border-width: 3px;
+  box-shadow: 0 4px 10px rgba(17, 17, 24, 0.18);
+}
+.tier svg {
+  width: 14px;
+  height: 14px;
+}
+.tier.hero {
+  height: 40px;
+  min-width: 40px;
+  padding: 0 9px;
+  right: 6px;
+  bottom: 6px;
+}
+.tier.hero svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* sizes */
+.hero:not(.tier) {
+  height: 38px;
+  min-width: 38px;
+  padding: 0 10px;
+}
+.hero:not(.tier) svg {
+  width: 17px;
+  height: 17px;
+}
+.legend {
+  height: 28px;
+  min-width: 28px;
+  padding: 0 6px;
+}
+.legend:hover {
+  padding-right: 6px;
+}
+.legend .lbl {
+  display: none;
+}
+.legend svg {
+  width: 13px;
+  height: 13px;
+}
+
+.lgItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 500 13px var(--f-sans);
+  color: #3f3f4a;
+  margin-right: 6px;
+}
+
+/* tier pills */
+.tb {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font: 600 12px var(--f-sans);
+  letter-spacing: 0.01em;
+  box-shadow: 0 0 0 3px #fff;
+  white-space: nowrap;
+}
+.flat {
+  box-shadow: none;
+}
+.tbM {
+  background: #cffafe;
+  color: #155e75;
+}
+.tbC {
+  background: linear-gradient(90deg, #ede9fe, #fce7f3);
+  color: #5b21b6;
+}
+.tbE {
+  background: linear-gradient(90deg, #fde68a, #f59e0b);
+  color: #3b2a06;
+}
+
+/* conic tier ring around an avatar */
+.ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+}
+
+/* stacked on a photo card (People): label slides out to the LEFT, no tooltip (card clips it) */
+.md.stacked {
+  flex-direction: row-reverse;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+}
+.md.stacked .lbl {
+  transform: translateX(6px);
+}
+.md.stacked:hover {
+  padding-right: 8px;
+  padding-left: 12px;
+}
+.md.stacked:hover .lbl {
+  margin-left: 0;
+  margin-right: 7px;
+  transform: none;
+}
+.md.stacked::after {
+  display: none;
+}
