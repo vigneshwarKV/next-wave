@@ -1,0 +1,9 @@
+{
+  "product": "BatNav",
+  "question": "How BatNav handles double bookings",
+  "scope": "internal",
+  "lead": "karthik.raman",
+  "startsAt": "2026-08-21T17:00:00+05:30",
+  "room": "Kernel",
+  "seats": 15
+}

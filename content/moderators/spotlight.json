@@ -1,0 +1,9 @@
+{
+  "from": "2026-11-01",
+  "to": "2027-01-31",
+  "moderators": [
+    { "handle": "arjun.nair", "lead": true },
+    { "handle": "meera.thomas" },
+    { "handle": "nikhil.das" }
+  ]
+}

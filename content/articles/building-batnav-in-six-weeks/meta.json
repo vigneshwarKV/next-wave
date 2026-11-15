@@ -1,0 +1,10 @@
+{
+  "title": "What we learned building BatNav in six weeks",
+  "summary": "SAMPLE ARTICLE — replace me. How a cross-craft squad shipped a meeting room booking system, and what we'd do differently.",
+  "authors": [{ "handle": "karthik.raman", "name": "Karthik Raman", "role": "Staff Engineer" }],
+  "date": "2026-10-20",
+  "kind": "article",
+  "tags": ["build-a-product", "batnav"],
+  "accent": "#6D5BFF",
+  "readingMinutes": 8
+}

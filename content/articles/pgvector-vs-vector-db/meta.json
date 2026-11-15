@@ -1,0 +1,11 @@
+{
+  "title": "pgvector vs. a dedicated vector database",
+  "summary": "SAMPLE LABZ POST — replace me. Shows a fully custom-designed post written as a React component with its own styles.",
+  "authors": [{ "handle": "karthik.raman", "name": "Karthik Raman", "role": "Staff Engineer" }],
+  "date": "2026-09-12",
+  "kind": "labz",
+  "labz": { "type": "research", "status": "done" },
+  "tags": ["postgres", "ai"],
+  "accent": "#2DD4BF",
+  "layout": "full"
+}

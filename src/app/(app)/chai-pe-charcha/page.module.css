@@ -1,0 +1,286 @@
+.section {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 96px 24px 40px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.hindi {
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #9a3412;
+}
+
+.title {
+  margin: 8px 0 0;
+  font: 800 clamp(48px, 7vw, 84px) / 0.98 var(--f-tight);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  color: #1c1410;
+}
+.title em {
+  color: #c2410c;
+}
+
+.lede {
+  margin: 22px 0 0;
+  max-width: 540px;
+  font-size: 19px;
+  line-height: 1.6;
+  color: #4a3b33;
+}
+
+/* ---------- next charcha card ---------- */
+.card {
+  position: relative;
+  border-radius: 28px;
+  padding: 32px;
+  background: #1c1410;
+  color: #fff7ed;
+  overflow: hidden;
+}
+
+.cardOrb {
+  width: 300px;
+  height: 300px;
+  right: -100px;
+  top: -120px;
+  background: #f59e0b;
+  opacity: 0.45;
+  filter: blur(70px);
+}
+
+.cup {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+}
+.st {
+  transform-origin: bottom;
+  animation: steam 3.2s ease-out infinite;
+}
+.st2 {
+  animation-delay: 1s;
+}
+.st3 {
+  animation-delay: 2s;
+}
+.glass {
+  animation: sway 6s ease-in-out infinite;
+  transform-origin: 50% 100%;
+  transform-box: view-box;
+}
+
+.label {
+  position: relative;
+  font: 500 12px var(--f-mono);
+  color: #fdba74;
+  letter-spacing: 0.08em;
+}
+
+/* keeps text clear of the chai glass illustration on wide screens */
+.narrow {
+  max-width: 260px;
+}
+
+.topic {
+  position: relative;
+  margin: 14px 0 0;
+  max-width: 260px;
+  font: 700 30px / 1.1 var(--f-tight);
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.facts {
+  position: relative;
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+  color: #f3e3d3;
+}
+.facts > span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.facts svg {
+  flex: none;
+}
+
+a.rsvp {
+  position: relative;
+  margin-top: 28px;
+  width: 100%;
+  background: #fdba74;
+  color: #1c1410;
+}
+a.rsvp:hover {
+  color: #1c1410;
+}
+
+/* ---------- past ---------- */
+.pastSection {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 24px 120px;
+}
+
+.pastHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.pastHead h2 {
+  margin: 0;
+  font: 700 40px var(--f-tight);
+  letter-spacing: -0.03em;
+  color: #1c1410;
+}
+.pastHead > span {
+  font: 500 14px var(--f-mono);
+  color: #6b5a50;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) auto;
+  gap: 32px;
+  align-items: start;
+  padding: 32px 0;
+  border-top: 1px solid rgba(28, 20, 16, 0.1);
+  transition:
+    background 0.3s,
+    padding 0.3s;
+}
+.row:hover {
+  background: rgba(255, 255, 255, 0.6);
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 20px;
+}
+
+.rowMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font: 500 14px var(--f-mono);
+  color: #6b5a50;
+}
+.rowMeta > span:first-child {
+  color: #9a3412;
+}
+
+.rowBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rowBody h3 {
+  margin: 0;
+  font: 700 26px / 1.2 var(--f-tight);
+  letter-spacing: -0.02em;
+  color: #1c1410;
+}
+.rowBody p {
+  margin: 0;
+  max-width: 640px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4a3b33;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.links a {
+  text-decoration: none;
+  color: #9a3412;
+}
+.links a:hover {
+  color: #7c2d12;
+}
+.links a.muted {
+  color: #4a3b33;
+}
+.links a.muted:hover {
+  color: #1c1410;
+}
+
+.rowHost {
+  display: flex;
+  align-items: center;
+}
+
+.empty {
+  padding: 32px 0;
+  border-top: 1px solid rgba(28, 20, 16, 0.1);
+  color: #4a3b33;
+  font-size: 16px;
+}
+
+@keyframes steam {
+  0% {
+    transform: translateY(12px) scaleY(0.8);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-46px) scaleY(1.15);
+    opacity: 0;
+  }
+}
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+@media (max-width: 860px) {
+  .hero,
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .row {
+    gap: 16px;
+  }
+  .cup {
+    display: none;
+  }
+  .topic,
+  .narrow {
+    max-width: none;
+  }
+}
+@media (max-width: 480px) {
+  .card {
+    padding: 26px 22px;
+  }
+}

@@ -1,0 +1,208 @@
+# NextWave local stack: Supabase (db, auth, REST, gateway, Studio, Mailpit) + the Next.js app.
+#
+#   docker compose up            → app on http://localhost:3000
+#   docker compose up -d db auth rest kong meta studio mail migrate   → Supabase only; run `pnpm dev` on your machine
+#   docker compose down          → stop (data kept)    docker compose down -v → also wipe the database
+#
+# Everything below is for LOCAL DEVELOPMENT ONLY. The secrets are throwaway dev values.
+
+name: nextwave
+
+x-images:
+  postgres: &postgres-image public.ecr.aws/supabase/postgres:17.11.0.018
+
+services:
+  db:
+    image: *postgres-image
+    restart: unless-stopped
+    command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf", "-c", "log_min_messages=fatal"]
+    ports: ["54322:5432"]
+    environment:
+      POSTGRES_HOST: /var/run/postgresql
+      PGPORT: "5432"
+      POSTGRES_PORT: "5432"
+      PGDATABASE: postgres
+      POSTGRES_DB: postgres
+      PGPASSWORD: postgres
+      POSTGRES_PASSWORD: postgres
+      JWT_SECRET: nextwave-local-dev-jwt-secret-not-for-production-use
+      JWT_EXP: "3600"
+    volumes:
+      - ./docker/supabase/roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-roles.sql:ro
+      - ./docker/supabase/jwt.sql:/docker-entrypoint-initdb.d/init-scripts/99-jwt.sql:ro
+      - db-data:/var/lib/postgresql/data
+      - db-config:/etc/postgresql-custom
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-h", "localhost"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  auth:
+    image: public.ecr.aws/supabase/gotrue:v2.197.0
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: "9999"
+      API_EXTERNAL_URL: http://localhost:54321
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:postgres@db:5432/postgres
+      GOTRUE_SITE_URL: http://localhost:3000
+      GOTRUE_URI_ALLOW_LIST: http://localhost:3000/**,http://127.0.0.1:3000/**
+      GOTRUE_DISABLE_SIGNUP: "false"
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_EXP: "3600"
+      GOTRUE_JWT_SECRET: nextwave-local-dev-jwt-secret-not-for-production-use
+      # Email magic links (dev login) → Mailpit
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_MAILER_AUTOCONFIRM: "false"
+      GOTRUE_SMTP_ADMIN_EMAIL: nextwave@localhost
+      GOTRUE_SMTP_HOST: mail
+      GOTRUE_SMTP_PORT: "1025"
+      GOTRUE_SMTP_USER: ""
+      GOTRUE_SMTP_PASS: ""
+      GOTRUE_SMTP_SENDER_NAME: NextWave (local)
+      GOTRUE_SMTP_MAX_FREQUENCY: 1s
+      GOTRUE_RATE_LIMIT_EMAIL_SENT: "1000"
+      GOTRUE_MAILER_URLPATHS_INVITE: /auth/v1/verify
+      GOTRUE_MAILER_URLPATHS_CONFIRMATION: /auth/v1/verify
+      GOTRUE_MAILER_URLPATHS_RECOVERY: /auth/v1/verify
+      GOTRUE_MAILER_URLPATHS_EMAIL_CHANGE: /auth/v1/verify
+      GOTRUE_EXTERNAL_PHONE_ENABLED: "false"
+      # Only @keyvalue.systems can sign up (function created by supabase/migrations)
+      GOTRUE_HOOK_BEFORE_USER_CREATED_ENABLED: "true"
+      GOTRUE_HOOK_BEFORE_USER_CREATED_URI: pg-functions://postgres/public/hook_restrict_signup_domain
+      # Optional: real Google sign-in. Put GOOGLE_AUTH_ENABLED=true, GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET
+      # in a .env file next to this one (git-ignored), then `docker compose up -d auth`.
+      # Google Cloud → redirect URI: http://localhost:54321/auth/v1/callback · JS origin: http://localhost:3000
+      GOTRUE_EXTERNAL_GOOGLE_ENABLED: ${GOOGLE_AUTH_ENABLED:-false}
+      GOTRUE_EXTERNAL_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOTRUE_EXTERNAL_GOOGLE_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      GOTRUE_EXTERNAL_GOOGLE_REDIRECT_URI: http://localhost:54321/auth/v1/callback
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:9999/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  rest:
+    image: public.ecr.aws/supabase/postgrest:v16.5
+    restart: unless-stopped
+    command: ["postgrest"]
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      PGRST_DB_URI: postgres://authenticator:postgres@db:5432/postgres
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: nextwave-local-dev-jwt-secret-not-for-production-use
+      PGRST_DB_USE_LEGACY_GUCS: "false"
+      PGRST_APP_SETTINGS_JWT_SECRET: nextwave-local-dev-jwt-secret-not-for-production-use
+      PGRST_APP_SETTINGS_JWT_EXP: "3600"
+
+  # Gateway on :54321. The app shares this container's network, so http://localhost:54321
+  # works both in the browser and in server code. That's why the app's port 3000 is published here.
+  kong:
+    image: public.ecr.aws/supabase/kong:2.8.1
+    restart: unless-stopped
+    ports:
+      - "54321:54321"
+      - "3000:3000"
+    depends_on:
+      auth: { condition: service_started }
+      rest: { condition: service_started }
+    environment:
+      KONG_DATABASE: "off"
+      KONG_DECLARATIVE_CONFIG: /home/kong/kong.yml
+      KONG_DNS_ORDER: LAST,A,CNAME
+      KONG_PLUGINS: cors
+      KONG_PROXY_LISTEN: 0.0.0.0:54321, [::]:54321
+      KONG_NGINX_PROXY_PROXY_BUFFER_SIZE: 160k
+      KONG_NGINX_PROXY_PROXY_BUFFERS: 64 160k
+    volumes:
+      - ./docker/supabase/kong.yml:/home/kong/kong.yml:ro
+
+  meta:
+    image: public.ecr.aws/supabase/postgres-meta:v0.100.0
+    restart: unless-stopped
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      PG_META_PORT: "8080"
+      PG_META_DB_HOST: db
+      PG_META_DB_PORT: "5432"
+      PG_META_DB_NAME: postgres
+      PG_META_DB_USER: supabase_admin
+      PG_META_DB_PASSWORD: postgres
+
+  # Supabase Studio → http://localhost:54323 (edit tiers & badges here)
+  studio:
+    image: public.ecr.aws/supabase/studio:2026.11.09-sha-1567384
+    restart: unless-stopped
+    ports: ["54323:3000"]
+    depends_on:
+      meta: { condition: service_started }
+    environment:
+      HOSTNAME: "::"
+      STUDIO_PG_META_URL: http://meta:8080
+      POSTGRES_PASSWORD: postgres
+      DEFAULT_ORGANIZATION_NAME: NextWave
+      DEFAULT_PROJECT_NAME: nextwave-local
+      SUPABASE_URL: http://kong:54321
+      SUPABASE_PUBLIC_URL: http://localhost:54321
+      SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1sb2NhbCIsInJvbGUiOiJhbm9uIiwiaWF0IjoxNzYzMTY0ODAwLCJleHAiOjQxMDI0NDQ4MDB9.glgDn10TjmTk0x2drPEsZDcOD4MsQm1NfMEjsuLg1xk
+      SUPABASE_SERVICE_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1sb2NhbCIsInJvbGUiOiJzZXJ2aWNlX3JvbGUiLCJpYXQiOjE3NjMxNjQ4MDAsImV4cCI6NDEwMjQ0NDgwMH0.hjOghiMUpQf_rX2kOaT9DMCbF7-Gh0s51E5W0cFDpAA
+      AUTH_JWT_SECRET: nextwave-local-dev-jwt-secret-not-for-production-use
+      NEXT_PUBLIC_ENABLE_LOGS: "false"
+
+  # Mailpit → http://localhost:54324 (magic-link emails land here)
+  mail:
+    image: public.ecr.aws/supabase/mailpit:v1.31.3
+    restart: unless-stopped
+    ports: ["54324:8025"]
+
+  migrate:
+    image: *postgres-image
+    entrypoint: ["/bin/sh", "/docker/migrate.sh"]
+    depends_on:
+      db: { condition: service_healthy }
+      auth: { condition: service_healthy }
+    environment:
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - ./docker/supabase/migrate.sh:/docker/migrate.sh:ro
+      - ./supabase:/supabase:ro
+    restart: "no"
+
+  app:
+    image: public.ecr.aws/docker/library/node:22-alpine
+    working_dir: /app
+    network_mode: service:kong
+    command: ["sh", "-c", "corepack enable && pnpm install --frozen-lockfile && pnpm exec next dev -p 3000"]
+    depends_on:
+      kong: { condition: service_started }
+      migrate: { condition: service_completed_successfully }
+    environment:
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_DEV_FS_CACHE: "0"            # see next.config.ts
+      # Keep pnpm's package store inside the node_modules volume (same disk → hard links),
+      # otherwise pnpm creates .pnpm-store/ in the project folder.
+      npm_config_store_dir: /app/node_modules/.pnpm-store
+      NEXT_PUBLIC_SUPABASE_URL: http://localhost:54321
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1sb2NhbCIsInJvbGUiOiJhbm9uIiwiaWF0IjoxNzYzMTY0ODAwLCJleHAiOjQxMDI0NDQ4MDB9.glgDn10TjmTk0x2drPEsZDcOD4MsQm1NfMEjsuLg1xk
+      NEXT_PUBLIC_ALLOWED_EMAIL_DOMAIN: keyvalue.systems
+    volumes:
+      - .:/app
+      - app-node-modules:/app/node_modules
+      - app-next:/app/.next
+
+volumes:
+  db-data:
+  db-config:
+  app-node-modules:
+  app-next:
