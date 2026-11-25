@@ -1,4 +1,5 @@
 import { cacheLife } from "next/cache";
+import { isLive, type Feature } from "@/lib/features";
 import {
   loadArticles,
   loadCharchas,
@@ -35,6 +36,18 @@ export type Contributions = {
 };
 
 const desc = (a: ContributionItem, b: ContributionItem) => b.sortKey.localeCompare(a.sortKey);
+
+/** Which launch phase each kind of contribution belongs to: profiles show only what's live. */
+const PROGRAM_FEATURE: Record<ProgramKey, Feature> = {
+  meetup: "meetups",
+  spotlight: "talks",
+  chai: "talks",
+  table: "talks",
+  sessions: "sessions",
+  article: "articles",
+  labz: "labz",
+};
+const live = (item: ContributionItem) => isLive(PROGRAM_FEATURE[item.program]);
 
 export async function getContributions(handle: string): Promise<Contributions> {
   "use cache";
@@ -131,9 +144,9 @@ export async function getContributions(handle: string): Promise<Contributions> {
     });
 
   return {
-    talks: talks.sort(desc),
-    articles: articles.sort(desc),
-    events: events.sort(desc),
-    products,
+    talks: talks.filter(live).sort(desc),
+    articles: articles.filter(live).sort(desc),
+    events: events.filter(live).sort(desc),
+    products: isLive("build") ? products : [],
   };
 }

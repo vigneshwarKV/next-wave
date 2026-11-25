@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>037 Leap Dot</title>
+  <defs><linearGradient id="g037" gradientUnits="userSpaceOnUse" x1="40" y1="420" x2="470" y2="140"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M52,332C76,300 112,300 136,332C164,372 228,376 268,280" fill="none" stroke="url(#g037)" stroke-width="40" stroke-linecap="round"/>
+    <path d="M293.5,238.4C300.9,227.7 308.2,218 315.6,209.4C323,200.8 330.4,193.3 337.8,186.9C345.1,180.5 352.5,175.1 359.9,170.9C367.2,166.7 374.6,163.5 382,161.4" fill="none" stroke="url(#g037)" stroke-width="24" stroke-dasharray="24 20"/>
+    <circle cx="418" cy="160" r="40" fill="url(#g037)"/>
+  </g>
+</svg>

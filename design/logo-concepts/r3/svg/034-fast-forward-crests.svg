@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>034 Fast-forward Crests</title>
+  <defs><mask id="m034"><rect width="512" height="512" fill="#fff"/><path d="M240,112C324,192 156,320 240,400L452,256Z" fill="#000" stroke="#000" stroke-width="52" stroke-linejoin="round"/></mask><linearGradient id="g034" gradientUnits="userSpaceOnUse" x1="40" y1="256" x2="470" y2="256"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <g fill="url(#g034)" stroke="url(#g034)" stroke-width="16" stroke-linejoin="round">
+      <path d="M60,112C144,192 -24,320 60,400L272,256Z" mask="url(#m034)"/>
+      <path d="M240,112C324,192 156,320 240,400L452,256Z"/>
+    </g>
+  </g>
+</svg>

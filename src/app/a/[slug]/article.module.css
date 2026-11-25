@@ -1,7 +1,7 @@
 .shell {
   min-height: 100vh;
   overflow-x: clip;
-  background: #f5f4f0;
+  background: var(--paper);
   display: flex;
   flex-direction: column;
 }
@@ -12,9 +12,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 14px 24px;
-  background: rgba(245, 244, 240, 0.82);
+  gap: var(--s-4);
+  padding: 14px var(--s-5);
+  background: rgba(245, 245, 247, 0.82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
@@ -27,10 +27,10 @@
   color: var(--ink);
 }
 .draft {
-  padding: 8px 24px;
+  padding: var(--s-2) var(--s-5);
   background: #fef3c7;
   color: #92400e;
-  font: 500 13px var(--f-mono);
+  font: var(--t-label-font);
   text-align: center;
 }
 .article {
@@ -39,7 +39,7 @@
   width: 100%;
   max-width: 760px;
   margin: 0 auto;
-  padding: 72px 24px 96px;
+  padding: 72px var(--s-5) var(--s-9);
   flex: 1;
 }
 .glow {
@@ -56,21 +56,21 @@
 }
 .head {
   position: relative;
-  margin-bottom: 48px;
+  margin-bottom: var(--s-7);
 }
 .kind {
-  font: 500 13px var(--f-mono);
+  font: var(--t-label-font);
   letter-spacing: 0.08em;
 }
 .title {
   margin: 14px 0 0;
   font: 800 clamp(36px, 5.4vw, 60px) / 1.04 var(--f-tight);
-  letter-spacing: -0.04em;
+  letter-spacing: var(--track-tight);
   text-wrap: balance;
 }
 .summary {
   margin: 18px 0 0;
-  font-size: 20px;
+  font-size: var(--t-lead);
   line-height: 1.55;
   color: var(--ink-3);
 }
@@ -79,9 +79,9 @@
   align-items: center;
   gap: 14px;
   margin-top: 28px;
-  padding-top: 24px;
+  padding-top: var(--s-5);
   border-top: 1px solid var(--line);
-  font-size: 15px;
+  font-size: var(--t-body);
 }
 .byline strong {
   display: block;
@@ -92,13 +92,13 @@
 .meta {
   display: block;
   margin-top: 2px;
-  font-size: 14px;
+  font-size: var(--t-small);
   color: var(--muted);
 }
 .foot {
-  padding: 28px 24px;
+  padding: 28px var(--s-5);
   border-top: 1px solid var(--line);
   text-align: center;
-  font-size: 14px;
+  font-size: var(--t-small);
   color: var(--ink-2);
 }

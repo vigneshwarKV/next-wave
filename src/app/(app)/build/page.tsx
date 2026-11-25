@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { ComingSoon } from "@/components/coming-soon";
+import { isLive } from "@/lib/features";
 import { Suspense } from "react";
 import { Avatar } from "@/components/avatar";
 import { Backdrop } from "@/components/backdrop";
@@ -7,11 +9,12 @@ import { prettyHandle } from "@/lib/content/people-ref";
 import { getPeopleByHandle } from "@/lib/people";
 import { SITE } from "@/lib/site";
 import s from "./page.module.css";
+import { ExploreIcon } from "@/components/icons";
 
-export const metadata = { title: "Build a Product" };
+export const metadata = { title: isLive("build") ? "Build a Product" : "Coming soon" };
 
 const PITCH_URL = SITE.repoUrl ? `${SITE.repoUrl}/blob/main/CONTRIBUTING.md` : SITE.slackHelpUrl;
-const SQUAD_RINGS = ["#6D5BFF", "#F0508C", "#F59E0B", "#10B981"];
+const SQUAD_RINGS = ["var(--craft-eng)", "var(--craft-design)", "var(--craft-product)", "var(--craft-qa)"];
 const STATUS_LABEL = { "in-progress": "In progress", live: "Live", shelved: "Shelved" } as const;
 
 type Squad = Product["squad"];
@@ -31,6 +34,7 @@ const STEPS = [
 ];
 
 export default async function BuildPage() {
+  if (!isLive("build")) return <ComingSoon feature="build" />;
   const products = await getProducts();
   const featured = products.find((p) => p.featured);
   const others = products.filter((p) => p !== featured);
@@ -69,7 +73,7 @@ export default async function BuildPage() {
               <span className={s.stepText}>{step.text}</span>
               {step.dots && (
                 <span className={s.dots} aria-hidden="true">
-                  {["#6D5BFF", "#F0508C", "#F59E0B", "#10B981", "#06B6D4"].map((c) => (
+                  {["var(--craft-eng)", "var(--craft-design)", "var(--craft-product)", "var(--craft-qa)", "var(--craft-devops)"].map((c) => (
                     <span key={c} style={{ background: c }} />
                   ))}
                 </span>
@@ -111,10 +115,7 @@ function FeaturedProduct({ product: p }: { product: Product & { id: string } }) 
       <div className={s.featMain}>
         <span className={s.featTop}>
           <span className={s.featIcon} aria-hidden="true">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="12" cy="12" r="9" />
-              <path d="m15.5 8.5-2 5-5 2 2-5z" />
-            </svg>
+            <ExploreIcon width={26} height={26} color="#fff" />
           </span>
           <span className={s.featBadge}>FEATURED</span>
         </span>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>006 Ring N</title>
+  <defs>
+    <linearGradient id="g006" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+    <mask id="m006" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><circle cx="256" cy="256" r="200" fill="#fff"/><path d="M176 352V160c88 0 72 192 160 192V160" fill="none" stroke="#000" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></mask>
+  </defs>
+  <g id="icon">
+    <circle cx="256" cy="256" r="200" fill="url(#g006)" mask="url(#m006)"/>
+  </g>
+</svg>

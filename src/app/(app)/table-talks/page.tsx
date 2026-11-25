@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { ComingSoon } from "@/components/coming-soon";
+import { isLive } from "@/lib/features";
 import { Suspense, type CSSProperties } from "react";
 import { Backdrop } from "@/components/backdrop";
 import { ModeratorsBar } from "@/components/moderators-bar";
@@ -10,7 +12,7 @@ import { getPeopleByHandle } from "@/lib/people";
 import { SITE } from "@/lib/site";
 import s from "./page.module.css";
 
-export const metadata = { title: "Table Talks" };
+export const metadata = { title: isLive("talks") ? "Table Talks" : "Coming soon" };
 
 const MAX_SEATS = 15;
 const SEAT_COLOURS = ["#6D5BFF", "#F0508C", "#F59E0B", "#10B981"];
@@ -24,12 +26,13 @@ function seatStyles(capacity: number): { style: CSSProperties; open: boolean }[]
     const open = i >= capacity;
     return {
       open,
-      style: open ? { left, top } : { left, top, background: SEAT_COLOURS[i % 4], boxShadow: "0 0 0 4px #F5F4F0" },
+      style: open ? { left, top } : { left, top, background: SEAT_COLOURS[i % 4], boxShadow: "0 0 0 4px #F5F5F7" },
     };
   });
 }
 
 export default async function TableTalksPage() {
+  if (!isLive("talks")) return <ComingSoon feature="talks" />;
   const { tableTalks } = await getSchedule();
   const next = tableTalks.upcoming[0];
   const past = tableTalks.past;

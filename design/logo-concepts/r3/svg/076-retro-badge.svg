@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>076 Retro Badge</title>
+  <defs><linearGradient id="g076" x1="0" y1="120" x2="0" y2="270" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e8481c"/><stop offset="1" stop-color="#e0457b"/></linearGradient><clipPath id="c076"><circle cx="256" cy="256" r="166"/></clipPath><mask id="m076" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><rect x="0" y="210" width="512" height="16" fill="#000"/><rect x="0" y="238" width="512" height="20" fill="#000"/></mask></defs>
+  <g id="icon">
+    <circle cx="256" cy="256" r="224" fill="#1d1d1f"/>
+    <circle cx="256" cy="256" r="166" fill="#f5f5f7"/>
+    <g clip-path="url(#c076)"><circle cx="256" cy="270" r="112" fill="url(#g076)" mask="url(#m076)"/><path d="M64 300 q22 -24 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 L460 480 L64 480 Z" fill="#3d7bf7"/><path d="M64 348 q22 -24 44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0 t44 0" fill="none" stroke="#f5f5f7" stroke-width="18" stroke-linecap="round"/></g>
+    <circle cx="61" cy="256" r="12" fill="#f5f5f7"/>
+    <circle cx="451" cy="256" r="12" fill="#f5f5f7"/>
+  </g>
+</svg>

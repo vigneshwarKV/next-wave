@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>074 Otter Mascot</title>
+  <defs><linearGradient id="g074" x1="40" y1="0" x2="472" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <circle cx="106" cy="166" r="28" fill="#1d1d1f"/>
+    <circle cx="406" cy="166" r="28" fill="#1d1d1f"/>
+    <ellipse cx="256" cy="236" rx="176" ry="132" fill="#1d1d1f"/>
+    <ellipse cx="208" cy="278" rx="64" ry="50" fill="#f5f5f7"/>
+    <ellipse cx="304" cy="278" rx="64" ry="50" fill="#f5f5f7"/>
+    <path d="M138 266 L98 254 M138 292 L96 298 M374 266 L414 254 M374 292 L416 298" fill="none" stroke="#f5f5f7" stroke-width="12" stroke-linecap="round"/>
+    <path d="M220 246 Q256 234 292 246 Q286 274 256 278 Q226 274 220 246 Z" fill="#1d1d1f"/>
+    <circle cx="182" cy="192" r="20" fill="#f5f5f7"/>
+    <circle cx="330" cy="192" r="20" fill="#f5f5f7"/>
+    <circle cx="186" cy="196" r="11" fill="#1d1d1f"/>
+    <circle cx="334" cy="196" r="11" fill="#1d1d1f"/>
+    <path d="M40 356 C76 328 112 330 136 352 C160 374 196 376 224 352 C248 330 264 330 288 352 C316 376 352 374 376 352 C400 330 436 328 472 356 L472 440 Q472 472 440 472 L72 472 Q40 472 40 440 Z" fill="url(#g074)"/>
+    <ellipse cx="148" cy="352" rx="38" ry="28" fill="#1d1d1f"/>
+    <ellipse cx="364" cy="352" rx="38" ry="28" fill="#1d1d1f"/>
+  </g>
+</svg>

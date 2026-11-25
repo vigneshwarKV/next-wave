@@ -12,11 +12,11 @@ export const metadata = { title: "People" };
 export default function PeoplePage() {
   return (
     <>
-      <Backdrop orbs={["#FFD36E", "#FFB199"]} height={800} />
+      <Backdrop orbs={["#8EC5FF", "#FFC27A"]} height={800} />
       <section className={s.wrap}>
         <div className={`rise ${s.hero}`}>
           <h1 className={s.h1}>
-            The <span className={`serif-i ${s.accent}`}>people</span>
+            The <span className="serif-i">people</span>
           </h1>
           <p className={s.lede}>The engineers, designers, product folks, testers and DevOps crew who make NextWave happen.</p>
         </div>

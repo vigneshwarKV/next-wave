@@ -1,118 +1,66 @@
-import Link from "next/link";
 import type { CSSProperties } from "react";
 import { Avatar } from "@/components/avatar";
-import { ArrowRightIcon } from "@/components/icons";
-import { JoinButton } from "@/components/join-button";
-import { getCurrentUser } from "@/lib/auth";
 import { getProducts } from "@/lib/content";
-import { getPeople, type Person } from "@/lib/people";
+import { getJoinUser } from "@/lib/membership";
+import { getNewestMembers, getPeople, type Person } from "@/lib/people";
 import styles from "../home.module.css";
+import { ConstellationView, HeroCta, Orbits, StackView, type Member } from "./community";
 
 /*
  * Everything on Home that shows real people. These read cookies (Supabase),
  * so each is rendered inside <Suspense> with the matching *Fallback.
  */
 
-const CRAFT: [RegExp, string][] = [
-  [/devops|infra|platform|sre/i, "#06B6D4"],
-  [/\bqa\b|quality|test/i, "#10B981"],
-  [/design/i, "#F0508C"],
-  [/product|\bpm\b/i, "#F59E0B"],
-  [/eng/i, "#6D5BFF"],
-];
+const toMember = (p: Person): Member => ({ handle: p.handle, name: p.name, avatarUrl: p.avatarUrl, team: p.team });
 
-/** Ring colour by craft (from the person's team). */
-export function craftColor(team: string | null | undefined) {
-  if (!team) return "#8B7BFF";
-  return CRAFT.find(([re]) => re.test(team))?.[1] ?? "#8B7BFF";
+/** Every joined member, oldest first: the newest take the big seats, the rest ride the orbits. */
+async function seatedMembers(): Promise<Member[]> {
+  return (await getNewestMembers()).slice(0, 600).reverse().map(toMember);
 }
 
 // ---------------------------------------------------------------------------
-// Hero constellation (desktop) — [left %, top px, size px]
+// Hero constellation (desktop) and photo row (phone): the community being built
 // ---------------------------------------------------------------------------
-const SLOTS: [number, number, number][] = [
-  [6, 150, 82],
-  [15, 60, 60],
-  [3, 350, 66],
-  [13, 270, 92],
-  [8, 500, 70],
-  [14, 610, 58],
-  [88, 110, 72],
-  [82, 30, 58],
-  [95, 270, 84],
-  [85, 330, 62],
-  [92, 500, 68],
-  [84, 610, 80],
-];
-
-function slotStyle([left, top, size]: [number, number, number], i: number, ring: string): CSSProperties {
-  return {
-    left: `calc(${left}% - ${size / 2}px)`,
-    top,
-    width: size,
-    height: size,
-    boxShadow: `0 0 0 2.5px ${ring}, 0 16px 34px rgba(17,17,24,.16)`,
-    animationDelay: `-${(i * 0.7).toFixed(1)}s`,
-  };
-}
-
 export async function Constellation() {
-  const people = (await getPeople()).slice(0, SLOTS.length);
-  return (
-    <div className={styles.constel}>
-      {people.map((p, i) => (
-        <Link
-          key={p.id}
-          href={`/people/${p.handle}`}
-          className={styles.mem}
-          title={p.name}
-          style={slotStyle(SLOTS[i], i, craftColor(p.team))}
-        >
-          <Avatar name={p.name} src={p.avatarUrl} size={SLOTS[i][2] - 8} />
-        </Link>
-      ))}
-    </div>
-  );
+  const [members, user] = await Promise.all([seatedMembers(), getJoinUser()]);
+  return <ConstellationView members={members} user={user} />;
 }
 
 export function ConstellationFallback() {
   return (
     <div className={styles.constel} aria-hidden="true">
-      {SLOTS.map((s, i) => (
-        <span key={i} className={styles.mem} style={slotStyle(s, i, "rgba(17,17,24,.08)")} />
-      ))}
+      <Orbits members={[]} />
     </div>
   );
 }
 
-// ---------------------------------------------------------------------------
-// Hero avatar stack (mobile)
-// ---------------------------------------------------------------------------
 export async function MemberStack() {
-  const people = (await getPeople()).slice(0, 10);
-  return (
-    <div className={`rise d3 ${styles.mstack}`}>
-      {people.map((p, i) => (
-        <Link
-          key={p.id}
-          href={`/people/${p.handle}`}
-          className={styles.stackItem}
-          title={p.name}
-          style={{ marginLeft: i ? -12 : 0, boxShadow: `0 0 0 2px ${craftColor(p.team)}` }}
-        >
-          <Avatar name={p.name} src={p.avatarUrl} size={50} />
-        </Link>
-      ))}
-    </div>
-  );
+  const [members, user] = await Promise.all([seatedMembers(), getJoinUser()]);
+  return <StackView members={members} user={user} />;
 }
 
 export function MemberStackFallback() {
+  return <div className={`rise d3 ${styles.mstack}`} aria-hidden="true" />;
+}
+
+// ---------------------------------------------------------------------------
+// Hero CTA: the joined count, then Join NextWave (or, once joined, I want to contribute)
+// ---------------------------------------------------------------------------
+export async function HeroJoin() {
+  const [people, user] = await Promise.all([getPeople(), getJoinUser()]);
+  return <HeroCta total={people.length} user={user} />;
+}
+
+export function HeroJoinFallback() {
   return (
-    <div className={`rise d3 ${styles.mstack}`} aria-hidden="true">
-      {Array.from({ length: 10 }, (_, i) => (
-        <span key={i} className={styles.stackItem} style={{ marginLeft: i ? -12 : 0, boxShadow: "0 0 0 2px rgba(17,17,24,.08)" }} />
-      ))}
+    <div className={styles.cta}>
+      <p className={styles.count}>
+        <span className={styles.countDot} aria-hidden="true" />
+        <span>KVians are joining NextWave</span>
+      </p>
+      <button type="button" className="btn gbtn" style={{ height: 58, padding: "0 32px", fontSize: "var(--t-body)" }} disabled>
+        Join NextWave
+      </button>
     </div>
   );
 }
@@ -170,33 +118,3 @@ export function SquadFaceFallback({ size }: { size: number }) {
   return <span className={styles.mockAv} style={{ width: size, height: size }} />;
 }
 
-// ---------------------------------------------------------------------------
-// Hero CTA
-// ---------------------------------------------------------------------------
-export async function HeroJoin() {
-  const user = await getCurrentUser();
-  return (
-    <JoinButton
-      size="lg"
-      label="Join the community"
-      user={{
-        name: user.name,
-        email: user.email,
-        avatarUrl: user.avatarUrl,
-        tier: user.person?.tier ?? "member",
-        tierSince: user.person?.tierSince ?? null,
-        memberSince: user.person?.memberSince ?? null,
-      }}
-    >
-      <ArrowRightIcon width={18} height={18} />
-    </JoinButton>
-  );
-}
-
-export function HeroJoinFallback() {
-  return (
-    <JoinButton size="lg" label="Join the community">
-      <ArrowRightIcon width={18} height={18} />
-    </JoinButton>
-  );
-}

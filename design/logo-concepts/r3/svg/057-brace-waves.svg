@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>057 Brace Waves</title>
+<defs><linearGradient id="g057" gradientUnits="userSpaceOnUse" x1="76" y1="0" x2="436" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><linearGradient id="g057r" gradientUnits="userSpaceOnUse" x1="436" y1="0" x2="76" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<path d="M222 64C170 64 162 100 162 150C162 206 100 222 100 256C100 290 162 306 162 362C162 412 170 448 222 448" fill="none" stroke="url(#g057)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 64C170 64 162 100 162 150C162 206 100 222 100 256C100 290 162 306 162 362C162 412 170 448 222 448" transform="matrix(-1 0 0 1 512 0)" fill="none" stroke="url(#g057r)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

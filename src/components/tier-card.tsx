@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import type { Tier } from "@/lib/people";
 import { Avatar } from "./avatar";
-import { LockIcon } from "./icons";
+import { CheckIcon, LockIcon } from "./icons";
 import { LogoMark } from "./logo";
 
 const COPY: Record<Tier, { label: string; blurb: string; num: string; accent: string; desc: string; wave: string; waveOpacity: number }> = {
@@ -33,6 +33,7 @@ export function TierCard({
   state,
   holder,
   since,
+  interested = false,
   className = "",
   style,
 }: {
@@ -40,6 +41,8 @@ export function TierCard({
   state: TierCardState;
   holder?: { name: string; avatarUrl: string | null };
   since?: string | null;
+  /** the holder has said they want to contribute: a locked card reads "Interested" */
+  interested?: boolean;
   className?: string;
   style?: CSSProperties;
 }) {
@@ -109,10 +112,17 @@ export function TierCard({
           </>
         ) : (
           <>
-            <span className="cc-lock" style={tier === "elite" ? { color: "#FDE68A", borderColor: "rgba(253,230,138,.3)" } : undefined}>
-              {state === "locked" ? <LockIcon width={12} height={12} /> : null}
-              {state === "locked" ? "Locked" : "Earned"}
-            </span>
+            {state === "locked" && interested ? (
+              <span className="cc-lock cc-interested">
+                <CheckIcon width={12} height={12} strokeWidth={2.5} />
+                Interested
+              </span>
+            ) : (
+              <span className="cc-lock" style={tier === "elite" ? { color: "#FDE68A", borderColor: "rgba(253,230,138,.3)" } : undefined}>
+                {state === "locked" ? <LockIcon width={12} height={12} /> : null}
+                {state === "locked" ? "Locked" : "Earned"}
+              </span>
+            )}
             <span className="cc-num" style={{ color: tier === "elite" ? "rgba(253,230,138,.7)" : "rgba(255,255,255,.6)" }}>
               NEXTWAVE · {c.num}
             </span>

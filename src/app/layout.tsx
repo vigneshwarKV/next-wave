@@ -1,26 +1,16 @@
 import type { Metadata } from "next";
-import { Inter, Inter_Tight, Instrument_Serif, JetBrains_Mono, Unbounded } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
+/*
+ * Fonts. The main font is SF Pro, Apple's system font: Apple devices show it (Safari and Chrome), and
+ * every other device falls back to Inter, the closest open match. Headings are SF Pro Display Semibold,
+ * with accent words filled with the spectrum (.accent); the NEXTWAVE wordmark is SF Pro too, letter-spaced.
+ * JetBrains Mono is for code in articles only. Roles are set in globals.css (--f-*).
+ */
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
-const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-});
-const instrumentSerif = Instrument_Serif({
-  variable: "--font-instrument-serif",
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-});
 const jetbrainsMono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin"] });
-const unbounded = Unbounded({
-  variable: "--font-unbounded",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -32,7 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${interTight.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} ${unbounded.variable}`}
+      className={`${inter.variable} ${jetbrainsMono.variable}`}
     >
       <body>{children}</body>
     </html>

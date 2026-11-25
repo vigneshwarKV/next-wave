@@ -1,4 +1,6 @@
 import { Suspense } from "react";
+import { ComingSoon } from "@/components/coming-soon";
+import { isLive } from "@/lib/features";
 import { Avatar } from "@/components/avatar";
 import { Backdrop } from "@/components/backdrop";
 import { ModeratorsBar } from "@/components/moderators-bar";
@@ -9,8 +11,9 @@ import { formatDate, formatShortDay, formatTime } from "@/lib/format";
 import { getPeopleByHandle } from "@/lib/people";
 import { SITE } from "@/lib/site";
 import s from "./page.module.css";
+import { PlaySolidIcon } from "@/components/icons";
 
-export const metadata = { title: "AI Spotlight" };
+export const metadata = { title: isLive("talks") ? "AI Spotlight" : "Coming soon" };
 
 /** Recording thumbnails cycle through these, as in the design. */
 const THUMBS = [
@@ -27,6 +30,7 @@ type Episode = Awaited<ReturnType<typeof getSchedule>>["spotlight"]["past"][numb
 const ep = (n: number) => String(n).padStart(2, "0");
 
 export default async function SpotlightPage() {
+  if (!isLive("talks")) return <ComingSoon feature="talks" />;
   const { spotlight } = await getSchedule();
   const next = spotlight.upcoming[0];
   const past = spotlight.past;
@@ -191,9 +195,7 @@ function Recordings({ past, people }: { past: Episode[]; people?: Awaited<Return
               {e.recordingLength && <span className={s.len}>{e.recordingLength}</span>}
               {e.recordingUrl ? (
                 <span className={s.play} aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#14141B">
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
+                  <PlaySolidIcon width={20} height={20} color="#14141B" />
                 </span>
               ) : (
                 <span className={s.soon}>RECORDING SOON</span>

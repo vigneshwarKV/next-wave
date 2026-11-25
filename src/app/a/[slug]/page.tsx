@@ -95,7 +95,7 @@ async function ArticleBody({ params }: { params: PageProps<"/a/[slug]">["params"
             <div className={styles.byline}>
               <span className={styles.faces}>
                 {article.authors.map((a, i) => (
-                  <Avatar key={a.handle} name={a.name} size={40} style={{ marginLeft: i ? -10 : 0, border: "2px solid #F5F4F0" }} />
+                  <Avatar key={a.handle} name={a.name} size={40} style={{ marginLeft: i ? -10 : 0, border: "2px solid var(--paper)" }} />
                 ))}
               </span>
               <span>

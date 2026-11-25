@@ -1,14 +1,16 @@
 import Link from "next/link";
+import { ComingSoon } from "@/components/coming-soon";
+import { isLive } from "@/lib/features";
 import type { CSSProperties } from "react";
 import { Avatar } from "@/components/avatar";
 import { Backdrop } from "@/components/backdrop";
-import { ArrowUpRightIcon } from "@/components/icons";
+import { ArrowUpRightIcon, EditIcon, PlusIcon } from "@/components/icons";
 import { getArticles, type Article } from "@/lib/content";
 import { formatDate } from "@/lib/format";
 import { SITE } from "@/lib/site";
 import styles from "./articles.module.css";
 
-export const metadata = { title: "Articles" };
+export const metadata = { title: isLive("articles") ? "Articles" : "Coming soon" };
 
 const WRITE_URL = SITE.repoUrl ? `${SITE.repoUrl}/blob/main/CONTRIBUTING.md` : SITE.slackHelpUrl;
 const DEFAULT_ACCENT = "#6D5BFF";
@@ -71,6 +73,7 @@ function ArticleCard({ article, featured }: { article: Article; featured?: boole
 }
 
 export default async function ArticlesPage() {
+  if (!isLive("articles")) return <ComingSoon feature="articles" />;
   const articles = await getArticles("article");
 
   return (
@@ -84,17 +87,15 @@ export default async function ArticlesPage() {
               WRITE · SHARE
             </div>
             <h1 className={styles.h1}>
-              Article<span className="serif-i" style={{ color: "var(--accent)" }}>s</span>
+              Article<span className="serif-i">s</span>
             </h1>
             <p className={styles.lede}>
               Long-form writing by people across KeyValue. Posts are published through pull requests, and every one
               gets a public link you can share on LinkedIn.
             </p>
           </div>
-          <a className="btn" href={WRITE_URL} style={{ height: 52, padding: "0 24px", fontSize: 16 }}>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-              <path d="M12 5v14M5 12h14" />
-            </svg>
+          <a className="btn" href={WRITE_URL} style={{ height: 52, padding: "0 24px", fontSize: "var(--t-body)" }}>
+            <PlusIcon width={18} height={18} />
             Write an article
           </a>
         </div>
@@ -108,9 +109,7 @@ export default async function ArticlesPage() {
         ) : (
           <div className={`rise d1 ${styles.empty}`}>
             <span className={styles.emptyIcon} aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16zM13.5 6.5l4 4" />
-              </svg>
+              <EditIcon width={28} height={28} />
             </span>
             <h2 className={styles.emptyTitle}>
               No articles <span className="serif-i">yet</span>

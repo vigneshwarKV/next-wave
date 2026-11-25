@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>082 Sail</title>
+  <defs><linearGradient id="g082" gradientUnits="userSpaceOnUse" x1="0" y1="64" x2="0" y2="344"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><linearGradient id="g082w" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="464" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M264 64 L264 336 L416 336 Q388 176 264 64Z" fill="url(#g082)"/>
+    <path d="M236 128 L236 336 L120 336 Q164 216 236 128Z" fill="#1d1d1f"/>
+    <path d="M48 404 C112 404 136 372 192 372 C248 372 264 404 320 404 C376 404 400 372 464 372" fill="none" stroke="url(#g082w)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

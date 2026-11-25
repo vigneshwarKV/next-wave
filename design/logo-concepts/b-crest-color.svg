@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>B Crest</title><defs><linearGradient id="nw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<path fill="url(#nw)" d="M16 232C96 232 92 32 172 32A72 72 0 0 1 244 104A16 16 0 0 1 212 104A40 40 0 1 0 137 124C157 159 168 212 200 232Z"/></svg>

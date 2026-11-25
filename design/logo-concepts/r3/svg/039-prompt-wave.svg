@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>039 Prompt Wave</title>
+  <defs><linearGradient id="g039" gradientUnits="userSpaceOnUse" x1="248" y1="256" x2="448" y2="256"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M104,152L208,256L104,360" fill="none" stroke="#1d1d1f" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M272,360C278.3,354.2 284.7,348.5 291,344.4C297.3,340.4 303.7,338 310,338C316.3,338 322.7,340.4 329,344.4C335.3,348.5 341.7,354.2 348,360C354.3,365.8 360.7,371.5 367,375.6C373.3,379.6 379.7,382 386,382C392.3,382 398.7,379.6 405,375.6C411.3,371.5 417.7,365.8 424,360" fill="none" stroke="url(#g039)" stroke-width="48" stroke-linecap="round"/>
+  </g>
+</svg>

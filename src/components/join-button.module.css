@@ -5,7 +5,7 @@
   margin: auto;
   padding: 0;
   border: 0;
-  border-radius: 28px;
+  border-radius: var(--r-xl);
   background: #fff;
   overflow: auto;
   box-shadow: 0 40px 120px rgba(13, 12, 20, 0.45);
@@ -20,7 +20,7 @@
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
 }
 .left {
-  padding: 48px 44px;
+  padding: var(--s-7) 44px;
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -29,28 +29,28 @@
 .check {
   width: 48px;
   height: 48px;
-  border-radius: 14px;
-  background: #ecfdf5;
+  border-radius: var(--r-md);
+  background: var(--success-bg);
   display: grid;
   place-items: center;
 }
 .h2 {
   margin: 0;
   font: 700 34px/1.1 var(--f-tight);
-  letter-spacing: -0.03em;
+  letter-spacing: var(--track-tight);
 }
 .p {
-  margin: 12px 0 0;
-  font-size: 16px;
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-body);
   line-height: 1.6;
   color: var(--ink-3);
 }
 .who {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px 14px;
-  border-radius: 14px;
+  gap: var(--s-3);
+  padding: var(--s-3) 14px;
+  border-radius: var(--r-md);
   border: 1px solid #e6e5ec;
 }
 .right {
@@ -101,7 +101,7 @@
     grid-template-columns: minmax(0, 1fr);
   }
   .left {
-    padding: 36px 24px;
+    padding: 36px var(--s-5);
   }
   .right {
     padding: 36px 20px;
@@ -110,5 +110,66 @@
 @media (max-width: 520px) {
   .wallet {
     height: 380px;
+  }
+}
+
+.error {
+  display: block;
+  margin-top: var(--s-2);
+  font-size: var(--t-small);
+  color: var(--danger);
+}
+
+/* ---------- header account control (photo in a tier-coloured ring) ---------- */
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+.account > .error {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  white-space: nowrap;
+}
+/* "Account" in the nav pill: a small photo in the tier's ring */
+.accountItem {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+}
+.accountRing {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 2px;
+  border-radius: 50%;
+  flex: none;
+}
+.accountPhoto {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #26262f;
+}
+
+/* a phone: the photo alone keeps the nav pill to one row */
+@media (max-width: 480px) {
+  .accountLabel {
+    display: none;
+  }
+  .accountItem {
+    padding: 0 8px;
+  }
+  :global(.pill) :global(.nl) {
+    padding: 0 10px;
+    gap: 6px;
   }
 }

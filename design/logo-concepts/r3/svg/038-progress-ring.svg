@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>038 Progress Ring</title>
+  <defs><linearGradient id="g038" gradientUnits="userSpaceOnUse" x1="60" y1="420" x2="480" y2="150"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M328,264A132,132 0 1 1 196,132C205.5,132 215,134.4 224.5,138.4C234,142.5 243.5,148.2 253,154C262.5,159.8 272,165.5 281.5,169.6C291,173.6 300.5,176 310,176C319.5,176 329,173.6 338.5,169.6C348,165.5 357.5,159.8 367,154C376.5,148.2 386,142.5 395.5,138.4C405,134.4 414.5,132 424,132" fill="none" stroke="url(#g038)" stroke-width="56" stroke-linecap="round"/>
+  </g>
+</svg>

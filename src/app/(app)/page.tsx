@@ -14,16 +14,20 @@ import {
   MemberStackFallback,
 } from "./_home/people";
 import { Programs } from "./_home/programs";
+import { Tiers, TiersFallback, WhyNextWave } from "./_home/sections";
+import { isLive } from "@/lib/features";
 import styles from "./home.module.css";
 
 export const metadata = { title: "Home" };
 
+// the roles the hero cycles through; each is filled with the one spectrum (--text-wave), like
+// "Hello, Apple Intelligence."
 const ROLES: [string, string][] = [
-  ["engineers", "linear-gradient(90deg, #5B4BFF, #3BA8FF)"],
-  ["designers", "linear-gradient(90deg, #E2407F, #FF8A5B)"],
-  ["product minds", "linear-gradient(90deg, #C2410C, #F59E0B)"],
-  ["quality hackers", "linear-gradient(90deg, #059669, #22C3A6)"],
-  ["infra wizards", "linear-gradient(90deg, #0E7490, #22D3EE)"],
+  ["engineers", "var(--text-wave)"],
+  ["designers", "var(--text-wave)"],
+  ["product minds", "var(--text-wave)"],
+  ["quality hackers", "var(--text-wave)"],
+  ["infra wizards", "var(--text-wave)"],
 ];
 
 export default async function Home() {
@@ -31,19 +35,16 @@ export default async function Home() {
 
   return (
     <>
-      <Backdrop orbs={["#A996FF", "#FFB3CB"]} aurora="#9B87FF, #7DD3FC, #FF9EC0, #FFD59E, #9EF0D0, #9B87FF" height={1150} />
+      <Backdrop
+        orbs={["#7FB2FF", "#FFB36B"]}
+        aurora="#7FB2FF, #C79BFF, #FF8FB1, #FFB36B, #C79BFF, #7FB2FF"
+        height={1150}
+        glow={1.75}
+      />
       <GridHighlight targetId="hero" />
 
       {/* hero with member constellation */}
       <section id="hero" className={styles.hero}>
-        <div className={styles.constel} aria-hidden="true" style={{ pointerEvents: "none" }}>
-          <div className={`${styles.orbit} ${styles.orbitA}`}>
-            <span className={styles.sat} style={{ background: "#8B7BFF", boxShadow: "0 0 16px #8B7BFF" }} />
-          </div>
-          <div className={`${styles.orbit} ${styles.orbitB}`}>
-            <span className={styles.sat} style={{ background: "#22D3EE", boxShadow: "0 0 16px #22D3EE" }} />
-          </div>
-        </div>
         <Suspense fallback={<ConstellationFallback />}>
           <Constellation />
         </Suspense>
@@ -79,25 +80,51 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* next meetup: poster + details */}
-      <section id="meetup" className={styles.section}>
+      {/* what NextWave is */}
+      <WhyNextWave />
+
+      {/* membership tiers, with the contributor hand-raise under Contributor */}
+      <section id="tiers" className={`${styles.section} ${styles.washTiers}`}>
         <div className={styles.head}>
-          <h2 className={styles.h2}>
-            The next <span className={styles.accent}>meetup</span>
-          </h2>
-          <Link href="/sessions" className={styles.headLink}>
-            Past meetups →
-          </Link>
+          <div className={styles.headText}>
+            <h2 className={styles.h2}>
+              Grow through the <span className={styles.accent}>tiers</span>
+            </h2>
+            <p className={styles.sub}>Everyone who joins is a Member. Contribute to the community to move up.</p>
+          </div>
         </div>
-        <NextMeetup meetup={meetups.upcoming[0]} />
+        <Suspense fallback={<TiersFallback />}>
+          <Tiers />
+        </Suspense>
       </section>
 
-      {/* programs */}
-      <section className={`${styles.section} ${styles.programs}`}>
+      {/* next meetup: poster + details (opens with the Talks phase) */}
+      {isLive("meetups") && (
+        <section id="meetup" className={styles.section}>
+          <div className={styles.head}>
+            <h2 className={styles.h2}>
+              The next <span className={styles.accent}>meetup</span>
+            </h2>
+            <Link href="/sessions" className={styles.headLink}>
+              Past meetups →
+            </Link>
+          </div>
+          <NextMeetup meetup={meetups.upcoming[0]} />
+        </section>
+      )}
+
+      {/* what members gain (the programs behind each stay unnamed until their phase opens) */}
+      <section id="benefits" className={`${styles.section} ${styles.programs} ${styles.washGain}`}>
         <div className={styles.head}>
-          <h2 className={styles.h2}>
-            Our <span className={styles.accent}>programs</span>
-          </h2>
+          <div className={styles.headText}>
+            <h2 className={styles.h2}>
+              What you <span className={styles.accent}>gain</span>
+            </h2>
+            <p className={styles.sub}>
+              Being part of NextWave means growing faster, knowing more people and building work you&apos;re proud of. It
+              opens in phases, and members get each part first.
+            </p>
+          </div>
         </div>
         <Programs />
       </section>

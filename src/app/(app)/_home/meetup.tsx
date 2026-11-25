@@ -60,7 +60,7 @@ function Lineup({ items, people }: { items: AgendaItem[]; people?: PeopleMap }) 
             </span>
             <span style={{ display: "flex", flexDirection: "column", gap: 4, minWidth: 0 }}>
               <strong className={styles.luTitle}>{item.title}</strong>
-              <span style={{ fontSize: 13, color: "#B4B2C4" }}>
+              <span style={{ fontSize: "var(--t-small)", color: "#B4B2C4" }}>
                 {who.name}
                 {who.role ? ` · ${who.role}` : ""}
               </span>
@@ -119,14 +119,14 @@ export function NextMeetup({ meetup }: { meetup: UpcomingMeetup | undefined }) {
 
       <aside className={styles.side} aria-label="Meetup details">
         <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-          <strong style={{ font: "700 22px var(--f-tight)", letterSpacing: "-0.02em" }}>{formatLongDay(meetup.startsAt)}</strong>
-          <span style={{ fontSize: 15, color: "var(--ink-3)" }}>
+          <strong style={{ font: "var(--t-h4)", letterSpacing: "-0.02em" }}>{formatLongDay(meetup.startsAt)}</strong>
+          <span style={{ fontSize: "var(--t-body)", color: "var(--ink-3)" }}>
             {time} · {meetup.venue}
           </span>
         </div>
         <Countdown target={meetup.startsAt} />
         <div>
-          <div style={{ font: "600 15px var(--f-sans)", color: "var(--ink)", marginBottom: 4 }}>Agenda</div>
+          <div style={{ font: "600 var(--t-body) var(--f-sans)", color: "var(--ink)", marginBottom: 4 }}>Agenda</div>
           {meetup.agenda.map((g, i) => {
             const who = g.speaker ? resolvePerson(g.speaker) : null;
             const sub = who ? (g.kind === "guest" && who.role ? `${who.name}, ${who.role}` : who.name) : g.note;

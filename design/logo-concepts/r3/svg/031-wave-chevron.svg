@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>031 Wave Chevron</title>
+  <defs><linearGradient id="g031" gradientUnits="userSpaceOnUse" x1="76" y1="120" x2="436" y2="400"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M96,152C112,104 168,80 216,104C252,120 264,140 296,168L400,256L176,424" fill="none" stroke="url(#g031)" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>085 Sprout</title>
+  <defs><linearGradient id="g085" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="448" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M256 456 V280" fill="none" stroke="#1d1d1f" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M250 276 C236 196 160 152 72 200 C132 232 196 236 250 276Z" fill="url(#g085)"/>
+    <path d="M262 276 C280 340 380 344 444 168 C368 196 300 220 262 276Z" fill="url(#g085)"/>
+  </g>
+</svg>

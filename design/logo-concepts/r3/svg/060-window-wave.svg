@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>060 Window Wave</title>
+<defs><clipPath id="c060"><path d="M64 156H448V388A32 32 0 0 1 416 420H96A32 32 0 0 1 64 388Z"/></clipPath><linearGradient id="g060" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="460" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<path d="M40 392C140 392 188 222 292 212C370 204 424 250 414 314C384 274 330 284 318 330C310 364 340 378 470 378V440H40Z" fill="url(#g060)" clip-path="url(#c060)"/>
+<rect x="52" y="80" width="408" height="352" rx="44" fill="none" stroke="#1d1d1f" stroke-width="24"/>
+<path d="M52 156H460" stroke="#1d1d1f" stroke-width="24"/>
+<circle cx="104" cy="118" r="13" fill="#1d1d1f"/>
+<circle cx="146" cy="118" r="13" fill="#1d1d1f"/>
+<circle cx="188" cy="118" r="13" fill="#1d1d1f"/>
+</g>
+</svg>

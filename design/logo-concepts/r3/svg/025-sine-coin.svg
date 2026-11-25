@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>025 Sine Coin</title>
+  <defs><linearGradient id="g025" gradientUnits="userSpaceOnUse" x1="48" y1="256" x2="464" y2="256"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <circle cx="256" cy="256" r="208" fill="url(#g025)"/>
+    <path d="M48,256A208,208 0 0 1 464,256C446.7,271.7 429.3,287.3 412,298.4C394.7,309.5 377.3,316 360,316C342.7,316 325.3,309.5 308,298.4C290.7,287.3 273.3,271.7 256,256C238.7,240.3 221.3,224.7 204,213.6C186.7,202.5 169.3,196 152,196C134.7,196 117.3,202.5 100,213.6C82.7,224.7 65.3,240.3 48,256Z" fill="#1d1d1f"/>
+  </g>
+</svg>

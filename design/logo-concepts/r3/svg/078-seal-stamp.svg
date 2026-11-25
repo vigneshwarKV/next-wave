@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>078 Seal Stamp</title>
+  <defs><linearGradient id="g078" x1="48" y1="48" x2="464" y2="464" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><mask id="m078" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="256" cy="256" r="150" fill="none" stroke="#000" stroke-width="18"/><path d="M150 268 C172 226 206 226 228 268 C250 310 284 310 306 268 C328 226 362 226 384 268" fill="none" stroke="#000" stroke-width="40" stroke-linecap="round"/></mask></defs>
+  <g id="icon">
+    <path d="M256 66 A32.1 32.1 0 0 1 314.7 75.3 A32.1 32.1 0 0 1 367.7 102.3 A32.1 32.1 0 0 1 409.7 144.3 A32.1 32.1 0 0 1 436.7 197.3 A32.1 32.1 0 0 1 446 256 A32.1 32.1 0 0 1 436.7 314.7 A32.1 32.1 0 0 1 409.7 367.7 A32.1 32.1 0 0 1 367.7 409.7 A32.1 32.1 0 0 1 314.7 436.7 A32.1 32.1 0 0 1 256 446 A32.1 32.1 0 0 1 197.3 436.7 A32.1 32.1 0 0 1 144.3 409.7 A32.1 32.1 0 0 1 102.3 367.7 A32.1 32.1 0 0 1 75.3 314.7 A32.1 32.1 0 0 1 66 256 A32.1 32.1 0 0 1 75.3 197.3 A32.1 32.1 0 0 1 102.3 144.3 A32.1 32.1 0 0 1 144.3 102.3 A32.1 32.1 0 0 1 197.3 75.3 A32.1 32.1 0 0 1 256 66 Z" fill="url(#g078)" mask="url(#m078)"/>
+  </g>
+</svg>

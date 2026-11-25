@@ -7,26 +7,102 @@
  */
 
 :root {
-  --ink: #111118;
-  --ink-2: #3d3d4a;
-  --ink-3: #55556a;
-  --muted: #6b6b78;
-  --paper: #f5f4f0;
-  --line: rgba(17, 17, 24, 0.08);
-  --accent: #4338ca;
+  /*
+   * NextWave design standards. Every page and component takes its fonts, colours, sizes,
+   * radii and spacing from these tokens; add a token here before using a new value.
+   */
+
+  /*
+   * ---- fonts: SF Pro (Apple's system font) everywhere ----
+   * Apple devices render SF Pro (Text for body, Display for headings); everyone else gets Inter.
+   * Accent words are SF Pro too, filled with the spectrum (.accent). next/font sets --font-* on <html>.
+   */
+  --f-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-inter), "Helvetica Neue", Arial, sans-serif; /* body text, buttons, forms */
+  --f-tight: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--font-inter), "Helvetica Neue", Arial, sans-serif; /* headings, card titles, numbers */
+  --f-serif: var(--f-tight); /* accent words (.accent): SF Pro, coloured by --text-wave (the old serif role) */
+  --f-mono: var(--f-sans); /* labels, dates, tags (.eyebrow): SF Pro too, so the site keeps to two fonts */
+  --f-code: ui-monospace, "SF Mono", var(--font-jetbrains-mono), Menlo, monospace; /* code in articles only */
+  --f-display: var(--f-tight); /* the NEXTWAVE wordmark: SF Pro, letter-spaced (Unbounded retired with the logo refresh) */
+
+  /* ---- type scale ---- */
+  /* SF Pro Semibold for every heading, as Apple sets its headlines */
+  --t-hero: 600 clamp(46px, 7.2vw, 100px) / 1.02 var(--f-tight); /* Home hero */
+  --t-page: 600 clamp(48px, 7vw, 84px) / 1.02 var(--f-tight); /* page titles */
+  --t-h2: 600 clamp(36px, 4.5vw, 56px) / 1.05 var(--f-tight); /* section titles */
+  --t-h2-sm: 600 40px / 1.1 var(--f-tight); /* section titles inside a page (past sessions, recordings), form titles */
+  --t-h3: 600 30px / 1.15 var(--f-tight); /* card titles */
+  --t-h4: 600 22px / 1.25 var(--f-tight); /* small card titles, list titles */
+  --t-lead: 20px; /* intro line under a title */
+  --t-body: 16px;
+  --t-small: 14px;
+  --t-xs: 12px; /* dense UI text: medal labels, tooltips, tier badges */
+  --t-label-font: 500 12px / 1.4 var(--f-mono); /* eyebrows, tags, dates */
+  --track-tight: -0.035em; /* headings */
+  --track-label: 0.04em; /* mono labels */
+
+  /* ---- colour: neutrals ---- */
+  /* Apple's light palette: a soft grey ground, near-black text, white cards */
+  --ink: #1d1d1f;
+  --ink-2: #424245;
+  --ink-3: #6e6e73;
+  --muted: #86868b;
+  --paper: #f5f5f7;
+  --glass: #ffffff; /* cards on the paper */
+  --night: #1d1d1f; /* dark tiles and panels */
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.16);
+
+  /* ---- colour: brand, the logo's wave, in the Apple Intelligence spectrum ---- */
+  --brand-blue: #0a84ff;
+  --brand-purple: #bf5af2;
+  --brand-pink: #ff375f;
+  --brand-orange: #ff9f0a;
+  --brand-wave: linear-gradient(90deg, var(--brand-blue), var(--brand-purple) 38%, var(--brand-pink) 70%, var(--brand-orange));
+  /* the spectrum for words on the light ground, as in "Hello, Apple Intelligence." */
+  --text-wave: linear-gradient(90deg, #3d7bf7 0%, #a855f7 34%, #e0457b 68%, #e8481c 100%);
+  /* soft tints of the same four, for the glows behind pages */
+  --glow-blue: #8ec5ff;
+  --glow-purple: #d9a8f5;
+  --glow-pink: #ff9db0;
+  --glow-orange: #ffc27a;
+  --accent: #4338ca; /* links, focus, the accent word */
   --accent-hover: #312e81;
 
-  /* next/font variables are set on <html> in the root layout */
-  --f-sans: var(--font-inter), system-ui, sans-serif;
-  --f-tight: var(--font-inter-tight), var(--f-sans);
-  --f-serif: var(--font-instrument-serif), Georgia, serif;
-  --f-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
-  --f-display: var(--font-unbounded), var(--f-sans);
+  /* ---- colour: crafts (avatar rings) and status ---- */
+  --craft-eng: #6d5bff;
+  --craft-design: #f0508c;
+  --craft-product: #f59e0b;
+  --craft-qa: #10b981;
+  --craft-devops: #06b6d4;
+  --craft-other: #8b7bff;
+  --success: #059669;
+  --success-bg: #ecfdf5;
+  --danger: #b42318;
 
-  /* tier colours */
+  /* ---- tiers ---- */
   --tier-member: conic-gradient(from 200deg, #06b6d4, #67e8f9, #06b6d4);
   --tier-contributor: conic-gradient(from 200deg, #8b7bff, #ff6fa8, #8b7bff);
   --tier-elite: conic-gradient(from 200deg, #fde68a, #f59e0b, #b45309, #fde68a);
+
+  /* ---- shape, space and motion ---- */
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-card: 24px; /* list and grid cards */
+  --r-xl: 30px;
+  --r-pill: 999px;
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+  --s-11: 160px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @theme inline {
@@ -73,15 +149,48 @@ a:hover {
 .f-display {
   font-family: var(--f-display);
 }
-.serif-i {
-  font-family: var(--f-serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.02em;
+/* the accent word in a heading: SF Pro, same weight as the heading, filled with the spectrum */
+.serif-i,
+.accent {
+  font-family: var(--f-tight);
+  font-style: normal;
+  background-image: var(--text-wave);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
+/* mono label above a title, or on a tag */
 .eyebrow {
-  font: 500 14px var(--f-mono);
-  letter-spacing: 0.04em;
+  margin: 0;
+  font: var(--t-label-font);
+  font-size: var(--t-small);
+  letter-spacing: var(--track-label);
+  color: var(--ink-3);
+}
+/* "Soon" beside a nav word whose launch phase hasn't opened */
+.soon {
+  margin-left: 2px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #a9a8b6;
+  font: var(--t-label-font);
+  font-size: 10px;
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+}
+/* a phone: no room for the tag; the word is dimmed instead */
+@media (max-width: 640px) {
+  .soon {
+    display: none;
+  }
+  .nl:has(.soon) {
+    opacity: 0.55;
+  }
+}
+.nl.on .soon {
+  background: rgba(17, 17, 24, 0.08);
+  color: var(--ink-3);
 }
 
 /* ---------- keyframes shared across pages ---------- */
@@ -186,6 +295,17 @@ a:hover {
       300% 0;
   }
 }
+/* the mark's bars rise once into place when a page loads */
+@keyframes nwrise {
+  from {
+    transform: scaleY(0.2);
+    opacity: 0;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
 @keyframes nweq {
   0%,
   100% {
@@ -254,19 +374,23 @@ a:hover {
 .nwbar {
   transform-box: fill-box;
   transform-origin: center;
-  animation: nweq 1.6s ease-in-out infinite;
+  animation: nwrise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
+/* the sign-in panel's wide wave keeps a slow drift (decorative, not the logo) */
+.nwdrift {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: nweq 2.4s ease-in-out infinite;
+}
+/* NEXTWAVE: SF Pro Regular, widely spaced; WAVE in a softer tone of the same colour */
 .nwwm {
-  font: 600 18px/1 var(--f-display);
-  letter-spacing: 0.06em;
+  font: 400 17px/1 var(--f-display);
+  letter-spacing: 0.14em;
   white-space: nowrap;
 }
 .nwwm b {
-  font-weight: 600;
-  background: linear-gradient(90deg, #22d3ee, #8b5cf6, #ec4899);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  font-weight: 400;
+  opacity: 0.5;
 }
 
 /* ---------- header + pill nav ---------- */
@@ -276,6 +400,31 @@ a:hover {
   justify-content: space-between;
   gap: 16px;
   flex-wrap: wrap;
+}
+/* wide screens: logo left, the pill centred, Join NextWave (when shown) right */
+@media (min-width: 1101px) {
+  .hdr {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .hdr > :first-child {
+    justify-self: start;
+  }
+  .hdr > :nth-child(3) {
+    justify-self: end;
+  }
+}
+.signout-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 600 var(--t-small) var(--f-sans);
+  color: var(--accent);
+  cursor: pointer;
+}
+.signout-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
 }
 @media (max-width: 1100px) {
   .hdr .pillwrap {
@@ -467,12 +616,12 @@ a:hover {
   border: 2px solid transparent;
   background:
     linear-gradient(#111118, #111118) padding-box,
-    linear-gradient(90deg, #8b7bff, #ff6fa8, #ffb547, #34d399, #22d3ee, #8b7bff) border-box;
+    linear-gradient(90deg, #0a84ff, #bf5af2, #ff375f, #ff9f0a, #bf5af2, #0a84ff) border-box;
   background-size:
     100% 100%,
     300% 100%;
   animation: slide 5s linear infinite;
-  box-shadow: 0 12px 34px rgba(109, 91, 255, 0.28);
+  box-shadow: 0 12px 34px rgba(191, 90, 242, 0.26);
 }
 .gbtn:hover {
   color: #fff;
@@ -609,6 +758,12 @@ a:hover {
   font: 600 11px var(--f-sans);
   color: rgba(255, 255, 255, 0.75);
 }
+/* a locked tier the holder has asked to work towards */
+.cc-interested {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #fff;
+}
 .cc-lbl {
   font: 500 9px var(--f-mono);
   letter-spacing: 0.14em;
@@ -679,7 +834,7 @@ a:hover {
   font-style: italic;
 }
 .prose-nw code {
-  font: 500 0.88em var(--f-mono);
+  font: 500 0.88em var(--f-code);
   padding: 2px 6px;
   border-radius: 6px;
   background: #ecebf3;

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>013 Crest W</title>
+  <defs>
+    <linearGradient id="g013" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M51.4 124 120 380 171.2 189.2A34 34 0 1 1 225.9 224M460.6 124 392 380 340.8 189.2A34 34 0 1 0 286.1 224" fill="none" stroke="url(#g013)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

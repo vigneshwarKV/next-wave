@@ -4,34 +4,35 @@
   z-index: 1;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 104px 24px 64px;
+  padding: 104px var(--s-5) var(--s-8);
   text-align: center;
 }
 .eyebrow {
-  font: 500 14px var(--f-mono);
+  font: var(--t-label-font);
+  font-size: var(--t-small);
   color: #3730a3;
   letter-spacing: 0.08em;
 }
 .title {
-  margin: 16px 0 0;
-  font: 800 clamp(48px, 7vw, 92px) / 1 var(--f-tight);
-  letter-spacing: -0.045em;
+  margin: var(--s-4) 0 0;
+  font: var(--t-page);
+  letter-spacing: var(--track-tight);
 }
 .title em,
 .showHead h2 em {
-  color: #4338ca;
+  color: var(--accent);
 }
 .lede {
   margin: 22px auto 0;
   max-width: 640px;
-  font-size: 20px;
+  font-size: var(--t-lead);
   line-height: 1.6;
-  color: #3f3f4a;
+  color: var(--ink-2);
 }
 .ctas {
   margin-top: 36px;
   display: flex;
-  gap: 12px;
+  gap: var(--s-3);
   justify-content: center;
   flex-wrap: wrap;
 }
@@ -42,12 +43,12 @@
   z-index: 1;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 24px 24px 96px;
+  padding: var(--s-5) var(--s-5) var(--s-9);
 }
 .steps {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  gap: var(--s-4);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -58,9 +59,9 @@
   flex-direction: column;
   gap: 10px;
   padding: 28px;
-  border-radius: 24px;
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(17, 17, 24, 0.07);
+  border-radius: var(--r-card);
+  background: var(--glass);
+  border: 1px solid var(--line);
   transition:
     transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
     box-shadow 0.35s;
@@ -70,22 +71,22 @@
   box-shadow: 0 24px 50px rgba(40, 30, 120, 0.12);
 }
 .stepNum {
-  font: 500 13px var(--f-mono);
-  color: #4338ca;
+  font: var(--t-label-font);
+  color: var(--accent);
 }
 .step strong {
-  font: 700 22px var(--f-tight);
+  font: var(--t-h4);
   letter-spacing: -0.02em;
 }
 .stepText {
-  font-size: 15px;
+  font-size: var(--t-body);
   line-height: 1.55;
-  color: #55556a;
+  color: var(--ink-3);
 }
 .dots {
   display: flex;
   gap: 6px;
-  margin-top: 4px;
+  margin-top: var(--s-1);
 }
 .dots span {
   width: 12px;
@@ -99,25 +100,26 @@
   z-index: 1;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 24px 120px;
+  padding: 0 var(--s-5) 120px;
   scroll-margin-top: 24px;
 }
 .showHead {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 16px;
+  gap: var(--s-4);
   flex-wrap: wrap;
   margin-bottom: 28px;
 }
 .showHead h2 {
   margin: 0;
-  font: 700 clamp(36px, 4.5vw, 52px) / 1 var(--f-tight);
-  letter-spacing: -0.04em;
+  font: var(--t-h2);
+  letter-spacing: var(--track-tight);
 }
 .showHead > span {
-  font: 500 14px var(--f-mono);
-  color: #55556a;
+  font: var(--t-label-font);
+  font-size: var(--t-small);
+  color: var(--ink-3);
 }
 
 .feat {
@@ -126,21 +128,21 @@
   gap: 40px;
   align-items: center;
   padding: 40px;
-  border-radius: 32px;
+  border-radius: var(--r-xl);
   background: #fff;
-  border: 1px solid rgba(17, 17, 24, 0.07);
+  border: 1px solid var(--line);
   box-shadow: 0 30px 80px rgba(40, 30, 120, 0.08);
   scroll-margin-top: 24px;
 }
 .featMain {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--s-4);
 }
 .featTop {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: var(--s-3);
 }
 .featIcon {
   width: 52px;
@@ -152,60 +154,60 @@
   box-shadow: 0 12px 30px rgba(109, 91, 255, 0.35);
 }
 .featBadge {
-  padding: 5px 12px;
-  border-radius: 999px;
+  padding: 5px var(--s-3);
+  border-radius: var(--r-pill);
   background: #e0e7ff;
   color: #3730a3;
-  font: 500 12px var(--f-mono);
+  font: var(--t-label-font);
 }
 .featName {
   margin: 0;
   font: 800 52px / 1 var(--f-tight);
-  letter-spacing: -0.045em;
+  letter-spacing: var(--track-tight);
   overflow-wrap: anywhere;
 }
 .featDesc {
   margin: 0;
-  font-size: 18px;
+  font-size: var(--t-lead);
   line-height: 1.6;
-  color: #3f3f4a;
+  color: var(--ink-2);
 }
 .chips {
   display: flex;
-  gap: 8px;
+  gap: var(--s-2);
   flex-wrap: wrap;
 }
 .chips span {
-  padding: 6px 12px;
-  border-radius: 999px;
+  padding: 6px var(--s-3);
+  border-radius: var(--r-pill);
   background: #f1f0f4;
-  font-size: 13px;
-  color: #3f3f4a;
+  font-size: var(--t-small);
+  color: var(--ink-2);
 }
 
 .squad {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-top: 4px;
+  gap: var(--s-3);
+  margin-top: var(--s-1);
 }
 .faces {
   display: flex;
   flex: none;
 }
 .builtBy {
-  font-size: 14px;
-  color: #3f3f4a;
+  font-size: var(--t-small);
+  color: var(--ink-2);
 }
 .builtBy strong {
-  color: #14141b;
+  color: var(--ink);
 }
 
 .featActions {
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-  margin-top: 8px;
+  margin-top: var(--s-2);
 }
 
 /* BatNav-style mock UI (decorative) */
@@ -321,17 +323,17 @@
 .slot {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: var(--s-3);
   min-height: 240px;
   padding: 28px;
-  border-radius: 24px;
+  border-radius: var(--r-card);
   background: rgba(255, 255, 255, 0.5);
   position: relative;
   scroll-margin-top: 24px;
 }
 .slotLive {
   background: #fff;
-  border: 1px solid rgba(17, 17, 24, 0.07);
+  border: 1px solid var(--line);
   box-shadow: 0 20px 50px rgba(40, 30, 120, 0.06);
 }
 .bd {
@@ -347,27 +349,27 @@
   animation: dash 1.6s linear infinite;
 }
 .slotStatus {
-  font: 500 12px var(--f-mono);
-  color: #55556a;
+  font: var(--t-label-font);
+  color: var(--ink-3);
 }
 .slotLive .slotStatus {
   color: #047857;
 }
 .slotName {
-  font: 700 24px var(--f-tight);
+  font: var(--t-h4);
 }
 .slotText {
-  font-size: 15px;
+  font-size: var(--t-body);
   line-height: 1.55;
-  color: #55556a;
+  color: var(--ink-3);
 }
 .slotLinks {
   position: relative;
   margin-top: auto;
   display: flex;
-  gap: 16px;
+  gap: var(--s-4);
   flex-wrap: wrap;
-  font-size: 14px;
+  font-size: var(--t-small);
   font-weight: 600;
 }
 .slotLinks a {
@@ -375,11 +377,11 @@
   text-decoration: none;
 }
 .slotLinks a:hover {
-  color: #312e81;
+  color: var(--accent-hover);
 }
 
 .pitch {
-  background: #111118;
+  background: var(--ink);
   color: #fff;
   text-decoration: none;
   justify-content: flex-end;
@@ -396,7 +398,7 @@
   color: #a9a3ff;
 }
 .pitch strong {
-  font: 700 28px / 1.1 var(--f-tight);
+  font: var(--t-h3);
   letter-spacing: -0.02em;
 }
 .pitch .slotText {
@@ -431,7 +433,7 @@
   }
   .feat {
     grid-template-columns: minmax(0, 1fr);
-    padding: 24px;
+    padding: var(--s-5);
   }
   .slots {
     grid-template-columns: minmax(0, 1fr);

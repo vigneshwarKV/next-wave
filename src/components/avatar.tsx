@@ -2,7 +2,7 @@
 import type { CSSProperties } from "react";
 import { initials } from "@/lib/content/people-ref";
 
-const PALETTE = ["#6D5BFF", "#F0508C", "#F59E0B", "#10B981", "#06B6D4"];
+const PALETTE = ["var(--craft-eng)", "var(--craft-design)", "var(--craft-product)", "var(--craft-qa)", "var(--craft-devops)"];
 
 function hash(s: string) {
   let h = 0;

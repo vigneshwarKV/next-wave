@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>047 Overlap Trio</title>
+<defs><clipPath id="c047a"><circle cx="256" cy="202" r="124"/></clipPath><clipPath id="c047b" clip-path="url(#c047a)"><circle cx="308" cy="292" r="124"/></clipPath><clipPath id="c047c" clip-path="url(#c047b)"><circle cx="204" cy="292" r="124"/></clipPath></defs>
+<g id="icon">
+<g opacity=".85"><circle cx="256" cy="202" r="124" fill="#a855f7"/><circle cx="308" cy="292" r="124" fill="#e0457b"/><circle cx="204" cy="292" r="124" fill="#3d7bf7"/></g>
+<path d="M128 268C138.7 259.6 149.3 252 160 252C170.7 252 181.3 259.6 192 268C202.7 276.4 213.3 284 224 284C234.7 284 245.3 276.4 256 268C266.7 259.6 277.3 252 288 252C298.7 252 309.3 259.6 320 268C330.7 276.4 341.3 284 352 284C362.7 284 373.3 276.4 384 268V420H128Z" fill="#ffffff" clip-path="url(#c047c)"/>
+</g>
+</svg>

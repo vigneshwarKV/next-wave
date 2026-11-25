@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>046 Rising Figures</title>
+<g id="icon">
+<rect x="57" y="279" width="54" height="148" rx="27" fill="#3d7bf7"/>
+<circle cx="84" cy="235" r="30" fill="#3d7bf7"/>
+<rect x="143" y="211" width="54" height="216" rx="27" fill="#8362f7"/>
+<circle cx="170" cy="167" r="30" fill="#8362f7"/>
+<rect x="229" y="159" width="54" height="268" rx="27" fill="#bc4fcb"/>
+<circle cx="256" cy="115" r="30" fill="#bc4fcb"/>
+<rect x="315" y="183" width="54" height="244" rx="27" fill="#e14571"/>
+<circle cx="342" cy="139" r="30" fill="#e14571"/>
+<rect x="401" y="249" width="54" height="178" rx="27" fill="#e8481c"/>
+<circle cx="428" cy="205" r="30" fill="#e8481c"/>
+</g>
+</svg>

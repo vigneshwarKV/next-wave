@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>059 Spark Wave</title>
+<defs><linearGradient id="g059" gradientUnits="userSpaceOnUse" x1="300" y1="40" x2="208" y2="472"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<path d="M312 40L140 288C176 252 220 324 264 288L200 472L372 224C336 260 292 188 248 224Z" fill="url(#g059)" stroke-linejoin="round"/>
+</g>
+</svg>

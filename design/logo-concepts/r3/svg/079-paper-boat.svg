@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>079 Paper Boat</title>
+  <g id="icon">
+    <path d="M256 96 L176 280 L256 280 Z" fill="#a855f7" stroke="#a855f7" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M256 96 L256 280 L336 280 Z" fill="#3d7bf7" stroke="#3d7bf7" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M56 280 L176 280 L160 376 Z" fill="#e8481c" stroke="#e8481c" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M456 280 L336 280 L352 376 Z" fill="#e8481c" stroke="#e8481c" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M176 280 L336 280 L352 376 L160 376 Z" fill="#e0457b" stroke="#e0457b" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M48 420 C112 384 176 384 256 410 C336 436 400 436 464 396" fill="none" stroke="#1d1d1f" stroke-width="26" stroke-linecap="round"/>
+  </g>
+</svg>

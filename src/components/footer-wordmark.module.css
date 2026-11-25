@@ -1,0 +1,104 @@
+/*
+ * The footer's NEXTWAVE: as wide as the page, every letter drawn from thin vertical wave lines that
+ * flow slowly upward. Soft grey at rest; on hover the spectrum fades in, letter by letter, and
+ * streams along the word.
+ */
+/* how much of the soft grey layer covers the spectrum: 1 = grey, 0 = full colour */
+@property --nw-mono {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 1;
+}
+.word {
+  display: flex;
+  justify-content: center;
+  max-width: 1440px;
+  margin: 48px auto -0.05em;
+  padding: 0 24px;
+  /* heavy letters give the lines room to read */
+  font: 800 clamp(40px, 16vw, 256px) / 0.86 var(--f-display);
+  letter-spacing: 0.01em;
+  user-select: none;
+  cursor: default;
+}
+
+/*
+ * Each letter's ink: the spectrum, shown only through a mask of wave lines (a 0.6em-tall tile with two
+ * gentle crests; a hairline every 0.032em). The mask drifts up, so the waves rise.
+ *
+ * The spectrum is one looping gradient fixed to the viewport, so it runs on unbroken from letter to letter;
+ * on hover it slides sideways and the colours stream along the word.
+ */
+.ink {
+  --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='120' viewBox='0 0 16 120' preserveAspectRatio='none'%3E%3Cpath d='M8 0Q4.4 15 8 30T8 60T8 90T8 120' fill='none' stroke='%23000' stroke-width='4.4' stroke-linecap='round'/%3E%3C/svg%3E");
+  display: inline-block;
+  --nw-mono: 1;
+  background-image:
+    linear-gradient(rgb(190 190 196 / var(--nw-mono)), rgb(190 190 196 / var(--nw-mono))),
+    linear-gradient(90deg, #3d7bf7, #a855f7, #e0457b, #e8481c, #a855f7, #3d7bf7);
+  background-size:
+    100% 100%,
+    100vw 100%;
+  background-repeat: no-repeat, repeat-x;
+  background-attachment: scroll, fixed;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-mask-image: var(--wave);
+  mask-image: var(--wave);
+  -webkit-mask-size: 0.032em 0.6em;
+  mask-size: 0.032em 0.6em;
+  -webkit-mask-repeat: repeat;
+  mask-repeat: repeat;
+  animation: flow 7s linear infinite;
+  /* the colour sweeps in (and back out) one letter after another */
+  transition: --nw-mono 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition-delay: calc(var(--i) * 55ms);
+}
+.word:hover .ink {
+  --nw-mono: 0;
+  animation:
+    flow 7s linear infinite,
+    chase 2.4s linear infinite;
+}
+@keyframes flow {
+  to {
+    -webkit-mask-position: 0 -0.6em;
+    mask-position: 0 -0.6em;
+  }
+}
+@keyframes chase {
+  to {
+    background-position:
+      0 0,
+      100vw 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .word {
+    padding: 0 12px;
+  }
+  /* fewer lines on small screens, so they don't blur together */
+  .ink {
+    -webkit-mask-size: 0.05em 0.6em;
+    mask-size: 0.05em 0.6em;
+  }
+}
+
+/* touch screens have no hover: the word stays soft grey (iOS also ignores fixed backgrounds) */
+@media (hover: none) {
+  .ink {
+    background-image: linear-gradient(#bebec4, #bebec4);
+    background-size: 100% 100%;
+    background-attachment: scroll;
+  }
+}
+
+/* reduced motion: still lines; hover swaps to colour at once, with no streaming */
+@media (prefers-reduced-motion: reduce) {
+  .ink {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,8 +1,8 @@
 import { Suspense } from "react";
-import { JoinButton } from "@/components/join-button";
+import { AccountFallback, AccountNavItem, HeaderJoin } from "@/components/join-button";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { getCurrentUser } from "@/lib/auth";
+import { getJoinUser } from "@/lib/membership";
 
 /**
  * Shell for every signed-in page. Access is enforced in src/proxy.ts; people
@@ -15,9 +15,14 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
   return (
     <div style={{ position: "relative", minHeight: "100vh", overflow: "hidden" }}>
       <SiteHeader
+        account={
+          <Suspense fallback={<AccountFallback />}>
+            <HeaderAccount />
+          </Suspense>
+        }
         action={
-          <Suspense fallback={<JoinButton />}>
-            <HeaderJoin />
+          <Suspense fallback={null}>
+            <HeaderJoinSlot />
           </Suspense>
         }
       />
@@ -27,18 +32,12 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
   );
 }
 
-async function HeaderJoin() {
-  const user = await getCurrentUser();
-  return (
-    <JoinButton
-      user={{
-        name: user.name,
-        email: user.email,
-        avatarUrl: user.avatarUrl,
-        tier: user.person?.tier ?? "member",
-        tierSince: user.person?.tierSince ?? null,
-        memberSince: user.person?.memberSince ?? null,
-      }}
-    />
-  );
+/** "Account" in the nav pill: the user's photo, opening the account pop-up. */
+async function HeaderAccount() {
+  return <AccountNavItem user={await getJoinUser()} />;
+}
+
+/** Join NextWave at the header's right, until the user joins. */
+async function HeaderJoinSlot() {
+  return <HeaderJoin user={await getJoinUser()} />;
 }

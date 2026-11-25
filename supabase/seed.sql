@@ -2,10 +2,11 @@
 -- These profiles have no user_id; they link automatically if someone with the
 -- same email signs in.
 
-insert into public.profiles (email, handle, full_name, title, team, tier, tier_since) values
-  ('karthik.raman@keyvalue.systems',  'karthik.raman',  'Karthik Raman',  'Staff Engineer',      'Engineering', 'elite',       '2026-10-01'),
-  ('ananya.krishnan@keyvalue.systems','ananya.krishnan','Ananya Krishnan','Product Designer',    'Design',      'contributor', '2026-09-01'),
-  ('divya.suresh@keyvalue.systems',   'divya.suresh',   'Divya Suresh',   'Backend Engineer',    'Engineering', 'member',      null)
+-- Divya has not joined yet: sign in as her locally to try the Join NextWave flow.
+insert into public.profiles (email, handle, full_name, title, team, tier, tier_since, joined_at) values
+  ('karthik.raman@keyvalue.systems',  'karthik.raman',  'Karthik Raman',  'Staff Engineer',      'Engineering', 'elite',       '2026-10-01', '2026-11-10'),
+  ('ananya.krishnan@keyvalue.systems','ananya.krishnan','Ananya Krishnan','Product Designer',    'Design',      'contributor', '2026-09-01', '2026-11-12'),
+  ('divya.suresh@keyvalue.systems',   'divya.suresh',   'Divya Suresh',   'Backend Engineer',    'Engineering', 'member',      null,         null)
 on conflict (email) do nothing;
 
 insert into public.profile_badges (profile_id, badge_slug, note)

@@ -44,15 +44,15 @@ export function DevEmailLogin({ next }: { next?: string }) {
         flexDirection: "column",
         gap: 10,
         padding: 16,
-        borderRadius: 16,
+        borderRadius: "var(--r-md)",
         border: "1px dashed #C4B5FD",
         background: "#F5F3FF",
       }}
     >
-      <span style={{ font: "500 12px var(--f-mono)", letterSpacing: ".06em", color: "#5B21B6" }}>
+      <span style={{ font: "var(--t-label-font)", letterSpacing: ".06em", color: "#5B21B6" }}>
         DEV ONLY · LOCAL SUPABASE
       </span>
-      <label htmlFor="dev-email" style={{ fontSize: 14, fontWeight: 600 }}>
+      <label htmlFor="dev-email" style={{ fontSize: "var(--t-small)", fontWeight: 600 }}>
         Email magic link
       </label>
       <div style={{ display: "flex", gap: 8 }}>
@@ -68,9 +68,9 @@ export function DevEmailLogin({ next }: { next?: string }) {
             minWidth: 0,
             height: 44,
             padding: "0 12px",
-            borderRadius: 12,
+            borderRadius: "var(--r-md)",
             border: "1px solid #D9D8E0",
-            font: "400 15px var(--f-sans)",
+            font: "400 var(--t-body) var(--f-sans)",
             background: "#fff",
           }}
         />
@@ -79,7 +79,7 @@ export function DevEmailLogin({ next }: { next?: string }) {
         </button>
       </div>
       {state === "sent" && (
-        <p style={{ margin: 0, fontSize: 13, lineHeight: 1.5, color: "#3D3D4A" }}>
+        <p style={{ margin: 0, fontSize: "var(--t-small)", lineHeight: 1.5, color: "var(--ink-2)" }}>
           Link sent. Open{" "}
           <a href={LOCAL_MAIL_URL} target="_blank" rel="noreferrer">
             the local mailbox
@@ -88,7 +88,7 @@ export function DevEmailLogin({ next }: { next?: string }) {
         </p>
       )}
       {state === "error" && (
-        <p role="alert" style={{ margin: 0, fontSize: 13, color: "#991B1B" }}>
+        <p role="alert" style={{ margin: 0, fontSize: "var(--t-small)", color: "#991B1B" }}>
           {message}
         </p>
       )}

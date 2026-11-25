@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { isLive } from "@/lib/features";
 import { SITE } from "@/lib/site";
+import { FooterWordmark } from "./footer-wordmark";
 
 export function SiteFooter() {
   return (
@@ -16,43 +18,41 @@ export function SiteFooter() {
           flexWrap: "wrap",
         }}
       >
-        <span style={{ fontSize: 15, color: "var(--ink-2)" }}>
+        <span style={{ fontSize: "var(--t-body)", color: "var(--ink-2)" }}>
           <strong style={{ color: "var(--ink)" }}>{SITE.name}</strong> · a community by the people of KeyValue
         </span>
-        <div style={{ display: "flex", gap: 24, flexWrap: "wrap", fontSize: 15 }}>
-          <Link href="/#meetup" style={{ textDecoration: "none" }}>
-            Next meetup
+        <div style={{ display: "flex", gap: 24, flexWrap: "wrap", fontSize: "var(--t-body)" }}>
+          {isLive("meetups") && (
+            <Link href="/#meetup" style={{ textDecoration: "none" }}>
+              Next meetup
+            </Link>
+          )}
+          <Link href="/#about" style={{ textDecoration: "none" }}>
+            Why NextWave
+          </Link>
+          <Link href="/#tiers" style={{ textDecoration: "none" }}>
+            Tiers
           </Link>
           <Link href="/people" style={{ textDecoration: "none" }}>
             People
           </Link>
-          <Link href="/articles" style={{ textDecoration: "none" }}>
-            Articles
-          </Link>
-          <Link href="/labz" style={{ textDecoration: "none" }}>
-            Submit to Labz
-          </Link>
+          {isLive("articles") && (
+            <Link href="/articles" style={{ textDecoration: "none" }}>
+              Articles
+            </Link>
+          )}
+          {isLive("labz") ? (
+            <Link href="/labz" style={{ textDecoration: "none" }}>
+              Submit to Labz
+            </Link>
+          ) : (
+            <Link href="/#benefits" style={{ textDecoration: "none" }}>
+              Why join
+            </Link>
+          )}
         </div>
       </div>
-      <div
-        aria-hidden="true"
-        style={{
-          maxWidth: 1360,
-          margin: "40px auto -0.1em",
-          padding: "0 24px",
-          textAlign: "center",
-          font: "700 clamp(36px, 11.5vw, 168px)/0.9 var(--f-display)",
-          letterSpacing: "0.01em",
-          background: "linear-gradient(90deg, #22D3EE, #8B5CF6, #EC4899, #8B5CF6, #22D3EE)",
-          backgroundSize: "200% 100%",
-          animation: "slide 12s linear infinite",
-          WebkitBackgroundClip: "text",
-          backgroundClip: "text",
-          color: "transparent",
-        }}
-      >
-        {SITE.name.toUpperCase()}
-      </div>
+      <FooterWordmark text={SITE.name} />
     </footer>
   );
 }

@@ -7,6 +7,7 @@ import { formatMonthYear } from "@/lib/format";
 import { getPeopleByHandle } from "@/lib/people";
 import { Avatar } from "./avatar";
 import s from "./moderators-bar.module.css";
+import { ShieldSolidIcon } from "@/components/icons";
 
 type Mod = { handle: string; lead: boolean; name: string; avatarUrl: string | null };
 
@@ -59,9 +60,7 @@ function Pills({ mods }: { mods: Mod[] }) {
           <span className={s.av}>
             <Avatar name={m.name} src={m.avatarUrl} size={40} />
             <span className={s.shield} aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2 4 5v6c0 5.2 3.4 9.4 8 11 4.6-1.6 8-5.8 8-11V5zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4z" />
-              </svg>
+              <ShieldSolidIcon />
             </span>
           </span>
           <strong>{m.name}</strong>

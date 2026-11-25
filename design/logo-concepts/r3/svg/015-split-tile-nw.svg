@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>015 Split Tile NW</title>
+  <defs>
+    <linearGradient id="g015" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+    <mask id="m015" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect x="64" y="64" width="384" height="384" rx="88" fill="#fff"/><path d="M133.8 570.1C134.6 562.7 137.3 540.9 138.5 526.1C139.7 511.3 139.9 496.1 141 481.2C142 466.4 142.8 451.4 144.9 437C147 422.6 149.5 408.4 153.5 394.9C157.4 381.3 162.5 368.3 168.8 355.8C175.1 343.4 182.8 331.6 191.3 320.2C199.9 308.7 209.8 298 219.9 287.3C230.1 276.6 241.3 266.4 252 256C262.7 245.6 273.9 235.4 284.1 224.7C294.2 214 304.1 203.3 312.7 191.8C321.2 180.4 328.9 168.6 335.2 156.2C341.5 143.7 346.6 130.7 350.5 117.1C354.5 103.6 357 89.4 359.1 75C361.2 60.6 362 45.6 363 30.8C364.1 15.9 364.3 0.7 365.5 -14.1C366.7 -28.9 369.4 -50.7 370.2 -58.1" fill="none" stroke="#000" stroke-width="22"/><path d="M124 236V128L204 236V128" fill="none" stroke="#000" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/><path d="M288 288L314 384L346 312L378 384L404 288" fill="none" stroke="#000" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/></mask>
+  </defs>
+  <g id="icon">
+    <rect x="64" y="64" width="384" height="384" rx="88" fill="url(#g015)" mask="url(#m015)"/>
+  </g>
+</svg>

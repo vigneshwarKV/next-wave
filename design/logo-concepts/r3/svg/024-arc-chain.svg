@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>024 Arc Chain</title>
+  <defs><linearGradient id="g024" gradientUnits="userSpaceOnUse" x1="40" y1="256" x2="472" y2="256"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M40,256A72,72 0 0 1 184,256H136A24,24 0 0 0 88,256ZM136,256A72,72 0 0 0 280,256H232A24,24 0 0 1 184,256ZM232,256A72,72 0 0 1 376,256H328A24,24 0 0 0 280,256ZM328,256A72,72 0 0 0 472,256H424A24,24 0 0 1 376,256Z" fill="url(#g024)"/>
+  </g>
+</svg>

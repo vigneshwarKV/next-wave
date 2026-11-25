@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>058 Merge Wave</title>
+<defs><linearGradient id="g058" gradientUnits="userSpaceOnUse" x1="44" y1="0" x2="468" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<path d="M76 176H112C150 176 184 256 232 256" fill="none" stroke="#a855f7" stroke-width="28" stroke-linecap="round"/>
+<path d="M76 336H112C150 336 192 341.7 232 256C246.7 224.6 261.3 196 276 196C290.7 196 305.3 224.6 320 256C334.7 287.4 349.3 316 364 316C378.7 316 393.3 287.4 408 256C422.7 224.6 437.3 196 452 196" fill="none" stroke="url(#g058)" stroke-width="28" stroke-linecap="round"/>
+<circle cx="76" cy="176" r="32" fill="#a855f7"/>
+<circle cx="76" cy="336" r="32" fill="#3d7bf7"/>
+</g>
+</svg>

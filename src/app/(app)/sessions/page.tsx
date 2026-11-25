@@ -1,4 +1,6 @@
 import { Suspense } from "react";
+import { ComingSoon } from "@/components/coming-soon";
+import { isLive } from "@/lib/features";
 import { Backdrop } from "@/components/backdrop";
 import { getSchedule } from "@/lib/content";
 import { resolvePerson } from "@/lib/content/people-ref";
@@ -8,13 +10,14 @@ import { getPeopleByHandle } from "@/lib/people";
 import { SITE } from "@/lib/site";
 import s from "./page.module.css";
 
-export const metadata = { title: "Sessions & workshops" };
+export const metadata = { title: isLive("sessions") ? "Sessions & workshops" : "Coming soon" };
 
 const LEVEL_LABEL = { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced" } as const;
 
 const hrs = (h: number) => `${h} ${h === 1 ? "hr" : "hrs"}`;
 
 export default async function SessionsPage() {
+  if (!isLive("sessions")) return <ComingSoon feature="sessions" />;
   const { sessions } = await getSchedule();
   const { upcoming, past } = sessions;
 

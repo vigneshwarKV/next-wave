@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>065 Quarter Pattern</title>
+  <defs><linearGradient id="g065" x1="60" y1="0" x2="452" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><clipPath id="c065"><rect x="60" y="60" width="120" height="120" rx="16"/><rect x="196" y="60" width="120" height="120" rx="16"/><rect x="332" y="60" width="120" height="120" rx="16"/><rect x="60" y="196" width="120" height="120" rx="16"/><rect x="196" y="196" width="120" height="120" rx="16"/><rect x="332" y="196" width="120" height="120" rx="16"/><rect x="60" y="332" width="120" height="120" rx="16"/><rect x="196" y="332" width="120" height="120" rx="16"/><rect x="332" y="332" width="120" height="120" rx="16"/></clipPath></defs>
+  <g id="icon">
+    <rect x="60" y="60" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="196" y="60" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="332" y="60" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="60" y="196" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="196" y="196" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="332" y="196" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="60" y="332" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="196" y="332" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <rect x="332" y="332" width="120" height="120" rx="16" fill="#1d1d1f"/>
+    <g clip-path="url(#c065)"><path d="M52 188 A136 136 0 0 0 188 52" fill="none" stroke="#f5f5f7" stroke-opacity=".28" stroke-width="28"/><path d="M52 324 A136 136 0 0 0 188 188 A136 136 0 0 1 324 52 A136 136 0 0 1 460 188" fill="none" stroke="#f5f5f7" stroke-opacity=".28" stroke-width="28"/><path d="M188 460 A136 136 0 0 1 324 324 A136 136 0 0 1 460 460" fill="none" stroke="#f5f5f7" stroke-opacity=".28" stroke-width="28"/></g>
+    <path d="M52 460 A136 136 0 0 0 188 324 A136 136 0 0 1 324 188 A136 136 0 0 1 460 324" fill="none" stroke="url(#g065)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+</svg>

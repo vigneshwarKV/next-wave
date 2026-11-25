@@ -1,4 +1,6 @@
 import { Tiro_Devanagari_Hindi } from "next/font/google";
+import { ComingSoon } from "@/components/coming-soon";
+import { isLive } from "@/lib/features";
 import Link from "next/link";
 import { Suspense } from "react";
 import { Avatar } from "@/components/avatar";
@@ -11,14 +13,16 @@ import { formatDate, formatShortDay, formatTime } from "@/lib/format";
 import { getPeopleByHandle } from "@/lib/people";
 import { SITE } from "@/lib/site";
 import s from "./page.module.css";
+import { CalendarIcon, LocationIcon, PeopleIcon } from "@/components/icons";
 
-export const metadata = { title: "Chai Pe Charcha" };
+export const metadata = { title: isLive("talks") ? "Chai Pe Charcha" : "Coming soon" };
 
 const tiro = Tiro_Devanagari_Hindi({ weight: "400", subsets: ["devanagari"], display: "swap" });
 
 const num = (n: number) => String(n).padStart(2, "0");
 
 export default async function ChaiPage() {
+  if (!isLive("talks")) return <ComingSoon feature="talks" />;
   const { chai } = await getSchedule();
   const next = chai.upcoming[0];
   const past = chai.past;
@@ -151,29 +155,8 @@ function ChaiGlass() {
   );
 }
 
-const glyph = { width: 18, height: 18, viewBox: "0 0 24 24", fill: "none", stroke: "#FDBA74", strokeWidth: 1.8, "aria-hidden": true } as const;
-
-function CalendarGlyph() {
-  return (
-    <svg {...glyph}>
-      <rect x="3" y="5" width="18" height="16" rx="2" />
-      <path d="M3 10h18M8 3v4M16 3v4" />
-    </svg>
-  );
-}
-function PinGlyph() {
-  return (
-    <svg {...glyph}>
-      <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
-      <circle cx="12" cy="9.5" r="2.5" />
-    </svg>
-  );
-}
-function PersonGlyph() {
-  return (
-    <svg {...glyph}>
-      <circle cx="12" cy="8" r="4" />
-      <path d="M4 21c1-4 4-6 8-6s7 2 8 6" />
-    </svg>
-  );
-}
+// Basil icons, in the chai accent
+const glyph = { width: 18, height: 18, color: "#FDBA74" } as const;
+const CalendarGlyph = () => <CalendarIcon {...glyph} />;
+const PinGlyph = () => <LocationIcon {...glyph} />;
+const PersonGlyph = () => <PeopleIcon {...glyph} />;

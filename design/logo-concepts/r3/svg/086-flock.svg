@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>086 Flock</title>
+  <defs><linearGradient id="g086" gradientUnits="userSpaceOnUse" x1="96" y1="400" x2="448" y2="112"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M306 152 Q337 104.9 368 152 Q399 104.9 430 152 Q399 145.8 368 176.8 Q337 145.8 306 152ZM197 174 Q224.5 132.2 252 174 Q279.5 132.2 307 174 Q279.5 168.5 252 196 Q224.5 168.5 197 174ZM88 196 Q112 159.5 136 196 Q160 159.5 184 196 Q160 191.2 136 215.2 Q112 191.2 88 196ZM263 260 Q290.5 218.2 318 260 Q345.5 218.2 373 260 Q345.5 254.5 318 282 Q290.5 254.5 263 260ZM220 368 Q244 331.5 268 368 Q292 331.5 316 368 Q292 363.2 268 387.2 Q244 363.2 220 368Z" fill="url(#g086)"/>
+  </g>
+</svg>

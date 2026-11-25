@@ -7,21 +7,21 @@ import { TierCard } from "@/components/tier-card";
 import { getProducts } from "@/lib/content";
 import { prettyHandle } from "@/lib/content/people-ref";
 import { getContributions, type ContributionItem, type ProgramKey } from "@/lib/contributions";
+import { isLive } from "@/lib/features";
 import { getPeopleByHandle, getPersonByHandle } from "@/lib/people";
 import { BadgeMedal, LegendItem, STANDARD_BADGES, TierAvatar, TierPill } from "../_components/medals";
 import s from "./page.module.css";
+import { ArrowLeftIcon, ExploreIcon } from "@/components/icons";
 
 export const metadata = { title: "Profile" };
 
 export default function ProfilePage({ params }: PageProps<"/people/[handle]">) {
   return (
     <>
-      <Backdrop orbs={["#FFD36E", "#FFB199"]} height={800} />
+      <Backdrop orbs={["#D9A8F5", "#FFC27A"]} height={800} />
       <section className={s.wrap}>
         <Link href="/people" className={s.back}>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-            <path d="M19 12H5M11 6l-6 6 6 6" />
-          </svg>
+          <ArrowLeftIcon width={18} height={18} />
           People
         </Link>
         <Suspense fallback={<ProfileSkeleton />}>
@@ -84,20 +84,20 @@ async function Profile({ params }: { params: Promise<{ handle: string }> }) {
             </div>
           )}
         </div>
-        <div className={s.stats}>
+        {!nothingYet && <div className={s.stats}>
           <Stat n={c.talks.length} label={plural(c.talks.length, "Talk")} />
           <Stat n={c.articles.length} label={plural(c.articles.length, "Article")} />
           <Stat n={c.events.length} label={plural(c.events.length, "Event")} />
           <Stat n={c.products.length} label={plural(c.products.length, "Product")} />
-        </div>
+        </div>}
       </div>
 
       <div className={s.pbody}>
         <div className={s.main}>
           {nothingYet && (
             <div className={s.empty}>
-              <strong>Nothing here yet.</strong> Talks, articles, Labz posts, events and products {person.name.split(" ")[0]}{" "}
-              is part of will show up here.
+              <strong>Nothing here yet.</strong> What {person.name.split(" ")[0]} shares and builds with the community will
+              show up here.
             </div>
           )}
 
@@ -110,7 +110,7 @@ async function Profile({ params }: { params: Promise<{ handle: string }> }) {
           )}
 
           {c.articles.length > 0 && (
-            <Section title="Articles & Labz posts">
+            <Section title={isLive("labz") ? "Articles & Labz posts" : "Articles"}>
               <div className={s.artGrid}>
                 {c.articles.map((a) => (
                   <Link key={a.href} href={a.href} className={s.art}>
@@ -139,10 +139,7 @@ async function Profile({ params }: { params: Promise<{ handle: string }> }) {
                   return (
                     <Link key={p.slug} href={p.href} className={s.prod}>
                       <span className={s.prodTile} style={{ background: PRODUCT_TILES[i % PRODUCT_TILES.length] }}>
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                          <circle cx="12" cy="12" r="9" />
-                          <path d="m15.5 8.5-2 5-5 2 2-5z" />
-                        </svg>
+                        <ExploreIcon width={28} height={28} color="#fff" />
                       </span>
                       <span className={s.prodText}>
                         <strong className={s.prodName}>{p.name}</strong>

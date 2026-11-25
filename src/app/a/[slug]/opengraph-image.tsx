@@ -58,7 +58,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           style={{
             height: 8,
             borderRadius: 8,
-            background: "linear-gradient(90deg, #22D3EE, #8B5CF6, #EC4899)",
+            background: "linear-gradient(90deg, #0A84FF, #BF5AF2, #FF375F, #FF9F0A)",
           }}
         />
       </div>

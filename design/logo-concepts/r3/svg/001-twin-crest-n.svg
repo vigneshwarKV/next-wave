@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>001 Twin Crest N</title>
+  <defs>
+    <linearGradient id="g001" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M112 416V144A48 48 0 0 1 160 96H164.4A28 28 0 0 1 184.2 104.2L315.7 235.7C269.7 227.6 210.2 277.4 182.4 249.6L176 243.3V416ZM400 96V368A48 48 0 0 1 352 416H347.6A28 28 0 0 1 327.8 407.8L196.3 276.3C242.3 284.4 301.8 234.6 329.6 262.4L336 268.7V96Z" fill="url(#g001)"/>
+  </g>
+</svg>

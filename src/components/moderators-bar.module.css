@@ -4,30 +4,30 @@
   z-index: 1;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 40px 24px 0;
+  padding: 40px var(--s-5) 0;
 }
 .bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px 24px;
+  gap: var(--s-4) var(--s-5);
   flex-wrap: wrap;
-  padding: 14px 16px 14px 24px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.72);
-  border: 1px solid rgba(20, 20, 27, 0.07);
+  padding: 14px var(--s-4) 14px var(--s-5);
+  border-radius: var(--r-lg);
+  background: var(--glass);
+  border: 1px solid var(--line);
 }
 .head {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: var(--s-1);
 }
 .label {
-  font: 500 12px var(--f-mono);
+  font: var(--t-label-font);
   letter-spacing: 0.1em;
 }
 .period {
-  font-size: 13px;
+  font-size: var(--t-small);
   color: var(--muted);
 }
 .list {
@@ -39,12 +39,12 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 5px 16px 5px 5px;
-  border-radius: 999px;
+  padding: 5px var(--s-4) 5px 5px;
+  border-radius: var(--r-pill);
   background: #fff;
-  border: 1px solid rgba(20, 20, 27, 0.08);
+  border: 1px solid var(--line);
   text-decoration: none;
-  color: #14141b;
+  color: var(--ink);
   transition:
     transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.5s;
@@ -52,7 +52,7 @@
 .pill:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(17, 17, 24, 0.1);
-  color: #14141b;
+  color: var(--ink);
 }
 .av {
   position: relative;
@@ -78,15 +78,17 @@
   height: 9px;
 }
 .pill strong {
-  font: 600 14px var(--f-sans);
+  font: 600 var(--t-small) var(--f-sans);
 }
 .pill em {
-  font: 600 10px var(--f-mono);
+  font: var(--t-label-font);
+  font-size: 10px;
+  font-weight: 600;
   font-style: normal;
   letter-spacing: 0.08em;
   color: var(--muted);
   padding: 2px 6px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #f1f0ec;
   margin-left: 2px;
 }

@@ -37,7 +37,7 @@ export function GoogleButton({ next }: { next?: string }) {
         {busy ? "Redirecting to Google…" : "Continue with Google"}
       </button>
       {error && (
-        <p role="alert" style={{ margin: 0, fontSize: 14, color: "#991B1B" }}>
+        <p role="alert" style={{ margin: 0, fontSize: "var(--t-small)", color: "#991B1B" }}>
           {error}
         </p>
       )}

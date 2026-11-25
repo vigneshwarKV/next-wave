@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>067 Hex Wave</title>
+  <defs><linearGradient id="g067" x1="48" y1="0" x2="464" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><clipPath id="c067"><path d="M456 256 L356 429.2 L156 429.2 L56 256 L156 82.8 L356 82.8 Z"/></clipPath></defs>
+  <g id="icon">
+    <path d="M50 246.1 L58.6 250.3 L67.2 254.6 L75.8 258.9 L84.3 263.2 L92.9 267.3 L101.5 271.2 L110.1 274.8 L118.7 278 L127.2 280.7 L135.8 282.9 L144.4 284.5 L153 285.6 L161.6 286 L170.2 285.8 L178.8 284.9 L187.3 283.5 L195.9 281.5 L204.5 278.9 L213.1 275.9 L221.7 272.4 L230.2 268.6 L238.8 264.6 L247.4 260.3 L256 256 L264.6 251.7 L273.2 247.4 L281.8 243.4 L290.3 239.6 L298.9 236.1 L307.5 233.1 L316.1 230.5 L324.7 228.5 L333.2 227.1 L341.8 226.2 L350.4 226 L359 226.4 L367.6 227.5 L376.2 229.1 L384.8 231.3 L393.3 234 L401.9 237.2 L410.5 240.8 L419.1 244.7 L427.7 248.8 L436.2 253.1 L444.8 257.4 L453.4 261.7 L462 265.9 L462 480 L50 480 Z" fill="url(#g067)" clip-path="url(#c067)"/>
+    <path d="M456 256 L356 429.2 L156 429.2 L56 256 L156 82.8 L356 82.8 Z" fill="none" stroke="#1d1d1f" stroke-width="28" stroke-linejoin="round"/>
+  </g>
+</svg>

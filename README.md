@@ -6,8 +6,9 @@ The KeyValue community for engineers, designers, PMs, QA and DevOps to learn, sh
 - **Published articles are public** at `/a/<slug>`, with share previews, so they can be posted on LinkedIn.
 - **Content lives in this repo.** People publish articles, Labz posts, events and products by raising PRs.
   See [CONTRIBUTING.md](CONTRIBUTING.md).
-- **People data lives in Supabase.** Profiles are created on first sign-in. Tier (Member → Contributor → Elite) and
-  badges are set by admins.
+- **People data lives in Supabase.** Profiles are created on first sign-in. Pressing **Join NextWave** makes someone a
+  member (their photo flies into the community on Home). Tier (Member → Contributor → Elite) and badges are set by
+  admins. **I want to contribute** adds the person to `contributor_interests` for the team to follow up.
 
 Stack: Next.js 16 (App Router, Cache Components) · Supabase (Auth + Postgres) · MDX · Tailwind v4 · Vercel.
 
@@ -17,11 +18,34 @@ Stack: Next.js 16 (App Router, Cache Components) · Supabase (Auth + Postgres) �
 | --- | --- | --- |
 | `/signin` | public | Google sign-in, KeyValue accounts only |
 | `/a/<slug>` | **public** | Article / Labz post share page + generated OG image |
-| `/` | signed in | Home: hero, next meetup, programs, membership modal |
-| `/people`, `/people/<handle>` | signed in | Directory with tiers and badges; profiles with contributions |
-| `/articles`, `/labz` | signed in | Article and Labz indexes |
-| `/spotlight`, `/chai-pe-charcha`, `/table-talks`, `/sessions`, `/build` | signed in | Programs |
+| `/` | signed in | Home: join, why NextWave, tiers, contribute, what you gain (next meetup from phase 3) |
+| `/people`, `/people/<handle>` | signed in | Directory of joined members with tiers and badges; profiles |
+| `/articles`, `/labz` | signed in | Article and Labz indexes (phase 2) |
+| `/spotlight`, `/chai-pe-charcha`, `/table-talks` | signed in | Talks (phase 3) |
+| `/sessions`, `/build` | signed in | Sessions and Build a Product (phase 4) |
 | `/calendar/<kind>/<id>` | signed in | "Add to calendar" `.ics` files |
+
+## Launch phases
+
+Features open in phases (`src/lib/features.ts`). **Until its phase opens, a feature is never named on the site:** its
+nav item is hidden, its Home card shows the benefit it brings members (no name, no link), its URL
+shows a generic "Something new is on its way" page, and profiles leave out contributions from it. Open the next phase
+with an environment variable, no code change:
+
+| Phase | Opens | `NEXT_PUBLIC_NEXTWAVE_PHASE` |
+| --- | --- | --- |
+| 1 | Sign in, Join NextWave, People, tiers, contributor interest | `1` (default) |
+| 2 | Labz, Articles | `2` |
+| 3 | Talks (AI Spotlight, Chai Pe Charcha, Table Talks), the monthly meetup | `3` |
+| 4 | Sessions, Build a Product | `4` |
+
+**Contributor interest:** Supabase Studio → Table editor → `contributor_interests` lists everyone who pressed
+"I want to contribute". Set `status` to `contacted` or `done` as the team follows up.
+
+To try the join flow locally, sign in as `divya.suresh@keyvalue.systems` (seeded, not joined yet).
+
+**Design standards:** every font, colour, type size, radius and spacing step is a token in `src/app/globals.css`
+(`:root`). Use those tokens in CSS modules; add a token there before using a new value.
 
 ## Local development (Docker Compose)
 

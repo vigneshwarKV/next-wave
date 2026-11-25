@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>075 Surf Bird Mascot</title>
+  <defs><linearGradient id="g075" x1="40" y1="0" x2="464" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M40 448 C96 448 124 392 156 336 C200 260 260 224 336 224 C412 224 464 272 464 332 C464 380 428 408 392 408 C356 408 332 384 340 354 C348 326 384 326 394 348 C388 306 356 290 322 298 C276 310 252 368 252 448 Z" fill="url(#g075)"/>
+    <path d="M196 214 C236 196 316 188 384 204 C340 222 252 228 196 214 Z" fill="#e8481c" stroke="#e8481c" stroke-width="8" stroke-linejoin="round" transform="rotate(4 290 208)"/>
+    <path d="M240 134 L186 110 Q190 158 234 172 Z" fill="#1d1d1f" stroke="#1d1d1f" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="290" cy="128" r="64" fill="#1d1d1f"/>
+    <path d="M342 110 L386 124 L342 138 Z" fill="#e8481c" stroke="#e8481c" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="314" cy="108" r="15" fill="#f5f5f7"/>
+    <circle cx="318" cy="108" r="7" fill="#1d1d1f"/>
+    <path d="M252 136 C274 118 306 132 312 156 C286 168 260 160 252 136 Z" fill="#f5f5f7"/>
+    <rect x="264" y="184" width="16" height="22" rx="8" fill="#e8481c"/>
+    <rect x="300" y="184" width="16" height="22" rx="8" fill="#e8481c"/>
+  </g>
+</svg>

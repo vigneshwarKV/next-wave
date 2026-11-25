@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>050 Hand in Hand</title>
+<defs><linearGradient id="g050" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="464" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<g fill="url(#g050)">
+<circle cx="100" cy="172" r="30" fill="url(#g050)"/>
+<rect x="77" y="201" width="46" height="235" rx="23"/>
+<circle cx="204" cy="172" r="30" fill="url(#g050)"/>
+<rect x="181" y="201" width="46" height="235" rx="23"/>
+<circle cx="308" cy="172" r="30" fill="url(#g050)"/>
+<rect x="285" y="201" width="46" height="235" rx="23"/>
+<circle cx="412" cy="172" r="30" fill="url(#g050)"/>
+<rect x="389" y="201" width="46" height="235" rx="23"/>
+</g>
+<path d="M48 292C56.7 292 65.3 275.8 74 258C82.7 240.2 91.3 224 100 224C108.7 224 117.3 240.2 126 258C134.7 275.8 143.3 292 152 292C160.7 292 169.3 275.8 178 258C186.7 240.2 195.3 224 204 224C212.7 224 221.3 240.2 230 258C238.7 275.8 247.3 292 256 292C264.7 292 273.3 275.8 282 258C290.7 240.2 299.3 224 308 224C316.7 224 325.3 240.2 334 258C342.7 275.8 351.3 292 360 292C368.7 292 377.3 275.8 386 258C394.7 240.2 403.3 224 412 224C420.7 224 429.3 240.2 438 258C446.7 275.8 455.3 292 464 292" fill="none" stroke="url(#g050)" stroke-width="26" stroke-linecap="round"/>
+</g>
+</svg>

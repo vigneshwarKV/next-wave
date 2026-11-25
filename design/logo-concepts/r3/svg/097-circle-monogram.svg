@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>097 Circle Monogram</title>
+  <defs><linearGradient id="g097" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="480" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M455.7 244.6 A200 200 0 1 1 430.5 158.2" fill="none" stroke="#1d1d1f" stroke-width="32" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M112 336 V176 L208 336 V176" fill="none" stroke="#1d1d1f" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M240 176 L276 336 L312 220 L348 336 C364 264 380 212 412 204 C436 198 452 210 476 200" fill="none" stroke="url(#g097)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
