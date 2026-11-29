@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>H Horizon</title>
+<defs><mask id="m"><rect width="256" height="256" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-linecap="round">
+<path stroke-width="10" d="M0 140C32 124 64 124 96 140S160 156 192 140S256 124 288 140"/>
+<path stroke-width="14" d="M0 172C32 156 64 156 96 172S160 188 192 172S256 156 288 172"/>
+<path stroke-width="18" d="M0 206C32 190 64 190 96 206S160 222 192 206S256 190 288 206"/></g></mask></defs>
+<circle cx="128" cy="128" r="104" fill="#000" mask="url(#m)"/></svg>

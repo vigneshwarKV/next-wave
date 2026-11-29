@@ -1,0 +1,9 @@
+{
+  "title": "Your title here",
+  "summary": "One or two sentences that make people want to read it. Shown on cards and in LinkedIn previews.",
+  "authors": [{ "handle": "your.name", "name": "Your Name", "role": "Your title" }],
+  "date": "2026-01-01",
+  "kind": "article",
+  "tags": [],
+  "draft": true
+}

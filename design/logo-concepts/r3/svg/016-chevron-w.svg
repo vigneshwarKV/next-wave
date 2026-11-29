@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>016 Chevron W</title>
+  <defs>
+    <clipPath id="c016"><path d="M202.8 112 280 400 344 400 266.8 112Z"/></clipPath>
+  </defs>
+  <g id="icon">
+    <path d="M90.8 112 168 400 232 400 309.2 112 245.2 112 200 280.6 154.8 112Z" fill="#3d7bf7"/>
+    <path d="M202.8 112 280 400 344 400 421.2 112 357.2 112 312 280.6 266.8 112Z" fill="#e0457b"/>
+    <path d="M168 400 245.2 112 309.2 112 232 400Z" fill="#a855f7" clip-path="url(#c016)"/>
+  </g>
+</svg>

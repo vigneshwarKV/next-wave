@@ -1,0 +1,175 @@
+.dialog {
+  width: 100%;
+  max-width: 1040px;
+  max-height: calc(100vh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-xl);
+  background: #fff;
+  overflow: auto;
+  box-shadow: 0 40px 120px rgba(13, 12, 20, 0.45);
+}
+.dialog::backdrop {
+  background: rgba(13, 12, 20, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.modal {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+}
+.left {
+  padding: var(--s-7) 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+}
+.check {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--r-md);
+  background: var(--success-bg);
+  display: grid;
+  place-items: center;
+}
+.h2 {
+  margin: 0;
+  font: 700 34px/1.1 var(--f-tight);
+  letter-spacing: var(--track-tight);
+}
+.p {
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-body);
+  line-height: 1.6;
+  color: var(--ink-3);
+}
+.who {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) 14px;
+  border-radius: var(--r-md);
+  border: 1px solid #e6e5ec;
+}
+.right {
+  position: relative;
+  overflow: hidden;
+  padding: 44px 40px;
+  background: #08070d;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+}
+.x {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 5;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+.wallet {
+  position: relative;
+  height: 420px;
+  perspective: 1400px;
+}
+.cc {
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+}
+.wallet .cc:not(.front):hover {
+  transform: translateY(-70px) rotateX(4deg);
+}
+.front:hover {
+  transform: translateY(-6px) rotateX(5deg) rotateY(-4deg);
+}
+@media (max-width: 860px) {
+  .modal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .left {
+    padding: 36px var(--s-5);
+  }
+  .right {
+    padding: 36px 20px;
+  }
+}
+@media (max-width: 520px) {
+  .wallet {
+    height: 380px;
+  }
+}
+
+.error {
+  display: block;
+  margin-top: var(--s-2);
+  font-size: var(--t-small);
+  color: var(--danger);
+}
+
+/* ---------- header account control (photo in a tier-coloured ring) ---------- */
+.account {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+.account > .error {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  white-space: nowrap;
+}
+/* "Account" in the nav pill: a small photo in the tier's ring */
+.accountItem {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+}
+.accountRing {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 2px;
+  border-radius: 50%;
+  flex: none;
+}
+.accountPhoto {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #26262f;
+}
+
+/* a phone: the photo alone keeps the nav pill to one row */
+@media (max-width: 480px) {
+  .accountLabel {
+    display: none;
+  }
+  .accountItem {
+    padding: 0 8px;
+  }
+  :global(.pill) :global(.nl) {
+    padding: 0 10px;
+    gap: 6px;
+  }
+}

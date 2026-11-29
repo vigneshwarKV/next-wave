@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>063 Triangle Crest</title>
+  <g id="icon">
+    <path d="M48 432 L328 432 L296 88 Z" fill="#3d7bf7" stroke="#3d7bf7" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M296 88 L444 120 L306 200 Z" fill="#a855f7" stroke="#a855f7" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M444 120 L466 252 L306 200 Z" fill="#e0457b" stroke="#e0457b" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M466 252 L376 312 L306 200 Z" fill="#e8481c" stroke="#e8481c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M344 432 L456 432 L408 372 Z" fill="#1d1d1f" stroke="#1d1d1f" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+</svg>

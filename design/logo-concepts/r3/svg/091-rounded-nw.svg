@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>091 Rounded nw</title>
+  <defs><linearGradient id="g091" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="448" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M92 336 V226 A50 50 0 0 1 192 226 V286 A50 50 0 0 0 292 286 V200 M292 286 A50 50 0 0 0 392 286 V176" fill="none" stroke="url(#g091)" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

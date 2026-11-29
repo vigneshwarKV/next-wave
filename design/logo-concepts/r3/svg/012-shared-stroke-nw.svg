@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>012 Shared Stroke NW</title>
+  <defs>
+    <linearGradient id="g012" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M96 400V112L240 400V112V400L328 208L416 400V112" fill="none" stroke="url(#g012)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

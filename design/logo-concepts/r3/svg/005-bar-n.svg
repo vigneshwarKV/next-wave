@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>005 Bar N</title>
+  <defs>
+    <linearGradient id="g005" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M100 416 L100 96 C129.3 96 158.7 109.3 188 131.3 L188 416 Z M212 150.8 C241.3 176.5 270.7 207.5 300 233.2 L300 361.2 C270.7 335.5 241.3 304.5 212 278.8 Z M324 96 L412 96 L412 416 C382.7 416 353.3 402.7 324 380.7 Z" fill="url(#g005)"/>
+  </g>
+</svg>

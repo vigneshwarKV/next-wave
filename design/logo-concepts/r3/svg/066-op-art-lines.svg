@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>066 Op-art Lines</title>
+  <defs><linearGradient id="g066" x1="64" y1="0" x2="448" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M100 64 L100 250.5 C100 280.5 76 280.5 76 310.5 L76 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M148 64 L148 285.1 C148 315.1 124 315.1 124 345.1 L124 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M196 64 L196 285.1 C196 315.1 172 315.1 172 345.1 L172 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M244 64 L244 250.5 C244 280.5 220 280.5 220 310.5 L220 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M292 64 L292 201.5 C292 231.5 268 231.5 268 261.5 L268 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M340 64 L340 166.9 C340 196.9 316 196.9 316 226.9 L316 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M388 64 L388 166.9 C388 196.9 364 196.9 364 226.9 L364 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+    <path d="M436 64 L436 201.5 C436 231.5 412 231.5 412 261.5 L412 448" fill="none" stroke="url(#g066)" stroke-width="24"/>
+  </g>
+</svg>

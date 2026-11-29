@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 256" width="980" height="256"><title>D Wave w wordmark</title><defs><linearGradient id="nw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g font-family="-apple-system, 'SF Pro Display', Inter, sans-serif" font-weight="600" font-size="200" letter-spacing="-6" fill="#1d1d1f">
+<text x="16" y="186">next</text>
+<path fill="none" stroke="url(#nw)" stroke-width="34" stroke-linecap="round" d="M424 84C424 200 506 200 506 124C506 200 588 200 588 84"/>
+<text x="628" y="186">ave</text></g></svg>

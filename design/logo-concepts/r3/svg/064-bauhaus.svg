@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>064 Bauhaus</title>
+  <g id="icon">
+    <rect x="48" y="48" width="200" height="200" fill="#1d1d1f"/>
+    <circle cx="364" cy="148" r="100" fill="#e8481c"/>
+    <path d="M48 464 L48 316 A52 52 0 0 1 152 316 A52 52 0 0 0 256 316 A52 52 0 0 1 360 316 A52 52 0 0 0 464 316 L464 464 Z" fill="#3d7bf7"/>
+  </g>
+</svg>

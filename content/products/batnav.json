@@ -1,0 +1,16 @@
+{
+  "name": "BatNav",
+  "problem": "Meeting rooms are hard to find and easy to double-book.",
+  "description": "A meeting room booking system for the office. See which rooms are free, book one in a couple of taps, and stop walking into occupied rooms.",
+  "squad": [
+    { "handle": "karthik.raman", "role": "Tech lead" },
+    { "handle": "ananya.krishnan", "role": "Design" },
+    { "handle": "priya.nair", "role": "Product" },
+    { "handle": "vivek.pillai", "role": "QA" }
+  ],
+  "stack": ["Next.js", "Postgres"],
+  "status": "live",
+  "builtInWeeks": 6,
+  "featured": true,
+  "storyArticle": "building-batnav-in-six-weeks"
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>051 Bracket Wave</title>
+<defs><linearGradient id="g051" gradientUnits="userSpaceOnUse" x1="184" y1="0" x2="328" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<path d="M164 160L72 256L164 352M348 160L440 256L348 352" fill="none" stroke="#1d1d1f" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M196 256C206 238.2 216 222 226 222C236 222 246 238.2 256 256C266 273.8 276 290 286 290C296 290 306 273.8 316 256" fill="none" stroke="url(#g051)" stroke-width="40" stroke-linecap="round"/>
+</g>
+</svg>

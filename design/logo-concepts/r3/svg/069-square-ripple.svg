@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>069 Square Ripple</title>
+  <defs><linearGradient id="g069" x1="96" y1="432" x2="432" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <rect x="78" y="78" width="356" height="356" rx="76" fill="none" stroke="url(#g069)" stroke-width="28"/>
+    <rect x="130" y="158" width="224" height="224" rx="48" fill="none" stroke="url(#g069)" stroke-width="28"/>
+    <rect x="168" y="232" width="112" height="112" rx="24" fill="url(#g069)"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>054 Pixel Wave</title>
+<defs><linearGradient id="g054" gradientUnits="userSpaceOnUse" x1="52" y1="460" x2="460" y2="52"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g id="icon">
+<path d="M256 52h136v34h-136zM188 86h238v34h-238zM154 120h136v34h-136zM358 120h102v34h-102zM120 154h136v34h-136zM392 154h68v34h-68zM120 188h102v34h-102zM358 188h68v34h-68zM86 222h136v34h-136zM358 222h34v34h-34zM86 256h136v34h-136zM52 290h170v34h-170zM52 324h204v34h-204zM52 358h238v34h-238zM52 392h306v34h-306zM52 426h408v34h-408z" fill="url(#g054)"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>027 Wave Spiral</title>
+  <defs><linearGradient id="g027" gradientUnits="userSpaceOnUse" x1="52" y1="96" x2="470" y2="400"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M188,244A40,40 0 0 0 188,164A72,72 0 0 0 188,308A104,104 0 0 0 188,100A136,136 0 0 0 188,372C202.4,372 216.9,366.4 231.3,356.8C245.8,347.1 260.2,333.6 274.7,320C289.1,306.4 303.6,292.9 318,283.2C332.4,273.6 346.9,268 361.3,268C375.8,268 390.2,273.6 404.7,283.2C419.1,292.9 433.6,306.4 448,320" fill="none" stroke="url(#g027)" stroke-width="36" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>077 Neon Outline</title>
+  <defs><filter id="f077" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><feGaussianBlur stdDeviation="10"/></filter></defs>
+  <g id="icon">
+    <rect x="16" y="16" width="480" height="480" rx="108" fill="#1d1d1f"/>
+    <path d="M168 304 L168 112 L344 304 L344 112" fill="none" stroke="#e0457b" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" opacity=".55" filter="url(#f077)"/><path d="M168 304 L168 112 L344 304 L344 112" fill="none" stroke="#e0457b" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/><path d="M168 304 L168 112 L344 304 L344 112" fill="none" stroke="#1d1d1f" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M104 392 q38 -40 76 0 t76 0 t76 0 t76 0" fill="none" stroke="#3d7bf7" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" opacity=".55" filter="url(#f077)"/><path d="M104 392 q38 -40 76 0 t76 0 t76 0 t76 0" fill="none" stroke="#3d7bf7" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 392 q38 -40 76 0 t76 0 t76 0 t76 0" fill="none" stroke="#1d1d1f" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>018 Script w</title>
+  <defs>
+    <linearGradient id="g018" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M64 296C88 232 116 184 144 184C164 184 156 260 162 312C166 348 184 360 206 360C238 360 254 300 256 200C258 300 278 360 310 360C342 360 366 300 372 200C376 150 344 124 322 150C302 176 352 208 396 200C420 196 440 184 456 168" fill="none" stroke="url(#g018)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

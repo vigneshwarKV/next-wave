@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256"><title>g-talk lockup</title>
+<g transform="translate(16 48) scale(0.625)"><defs><linearGradient id="nw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+<g fill="none" stroke="url(#nw)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84 196H180A44 44 0 0 0 224 152V88A44 44 0 0 0 180 44H76A44 44 0 0 0 32 88V152A44 44 0 0 0 52 189L44 228Z"/>
+<path d="M76 126C96 96 112 96 128 120S160 144 180 114"/></g></g>
+<text x="224" y="174" font-family="-apple-system, 'SF Pro Display', Inter, sans-serif" font-weight="600" font-size="132" letter-spacing="-5" fill="#1d1d1f">NextWave</text></svg>

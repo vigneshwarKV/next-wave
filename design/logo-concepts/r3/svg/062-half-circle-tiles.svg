@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>062 Half-circle Tiles</title>
+  <defs><linearGradient id="g062" x1="64" y1="0" x2="448" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <rect x="48" y="48" width="200" height="200" rx="24" fill="#1d1d1f"/>
+    <rect x="264" y="48" width="200" height="200" rx="24" fill="#1d1d1f"/>
+    <rect x="48" y="264" width="200" height="200" rx="24" fill="#1d1d1f"/>
+    <rect x="264" y="264" width="200" height="200" rx="24" fill="#1d1d1f"/>
+    <path d="M80 148 A84 84 0 0 1 248 148 Z" fill="url(#g062)"/>
+    <path d="M264 148 A84 84 0 0 0 432 148 Z" fill="url(#g062)"/>
+    <path d="M80 364 A84 84 0 0 1 248 364 Z" fill="url(#g062)"/>
+    <path d="M264 364 A84 84 0 0 0 432 364 Z" fill="url(#g062)"/>
+  </g>
+</svg>

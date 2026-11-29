@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>068 Tilting Squares</title>
+  <g id="icon">
+    <rect x="31.3" y="214" width="84" height="84" rx="12" fill="#3d7bf7" transform="rotate(0 73.3 256)"/>
+    <rect x="147.3" y="214" width="84" height="84" rx="12" fill="#a855f7" transform="rotate(15 189.3 256)"/>
+    <rect x="263.3" y="214" width="84" height="84" rx="12" fill="#e0457b" transform="rotate(30 305.3 256)"/>
+    <rect x="379.3" y="214" width="84" height="84" rx="12" fill="#e8481c" transform="rotate(45 421.3 256)"/>
+  </g>
+</svg>

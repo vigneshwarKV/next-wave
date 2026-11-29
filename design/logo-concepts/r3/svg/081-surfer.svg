@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>081 Surfer</title>
+  <defs><linearGradient id="g081" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="464" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M48 440 C200 440 272 372 324 296 C372 224 452 200 458 268 C462 308 428 324 402 300" fill="none" stroke="url(#g081)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="137.8" y="333.7" width="144" height="24" rx="12" fill="#1d1d1f" transform="rotate(-35.2 209.8 345.7)"/>
+    <path d="M164.9 348 L207.8 261.7 L225.4 305.3 M207.8 261.7 L191.8 199.7M133.8 229.7 L191.8 199.7 L245.8 185.7" fill="none" stroke="#1d1d1f" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="185.8" cy="153.7" r="24" fill="#1d1d1f"/>
+  </g>
+</svg>

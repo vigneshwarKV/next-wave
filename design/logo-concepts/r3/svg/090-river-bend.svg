@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>090 River Bend</title>
+  <defs><linearGradient id="g090" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="464"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><clipPath id="c090"><circle cx="256" cy="256" r="208"/></clipPath><mask id="m090"><rect width="512" height="512" fill="#fff"/><path d="M168 0 C168 176 344 144 344 256 C344 368 168 336 168 512" fill="none" stroke="#000" stroke-width="156" stroke-linecap="butt" stroke-linejoin="round"/></mask></defs>
+  <g id="icon">
+    <circle cx="256" cy="256" r="208" fill="#1d1d1f" mask="url(#m090)"/>
+    <g clip-path="url(#c090)"><path d="M168 0 C168 176 344 144 344 256 C344 368 168 336 168 512" fill="none" stroke="url(#g090)" stroke-width="112" stroke-linecap="butt" stroke-linejoin="round"/></g>
+  </g>
+</svg>

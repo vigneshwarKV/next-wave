@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>023 Quarter Curl</title>
+  <defs><linearGradient id="g023" gradientUnits="userSpaceOnUse" x1="64" y1="384" x2="448" y2="128"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M56,328H120A192,192 0 0 1 312,136A144,144 0 0 1 456,280A96,96 0 0 1 360,376A48,48 0 0 1 312,328H360A48,48 0 0 0 408,280A96,96 0 0 0 312,184A144,144 0 0 0 168,328A48,48 0 0 1 120,376H56Z" fill="url(#g023)"/>
+  </g>
+</svg>

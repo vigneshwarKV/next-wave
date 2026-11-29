@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>096 Tilde N</title>
+  <defs><linearGradient id="g096" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="384" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M132 196 L200 196 L200 452 L132 452ZM312 196 L380 196 L380 452 L312 452ZM132 196 L217.3 196 L380 452 L294.7 452Z" fill="#1d1d1f"/>
+    <path d="M148 136 C176 96 216 92 256 118 C296 144 336 140 364 100" fill="none" stroke="url(#g096)" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

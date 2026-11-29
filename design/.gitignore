@@ -1,0 +1,9 @@
+# Generated from the scripts in this folder; re-run them to recreate.
+share/nextwave.html
+share/pages/
+**/renders/
+logo-concepts/r3/png/
+logo-concepts/r3/overview.html
+card-art/*.html
+# copied from the canvas-design skill's font set; not needed now the plates carry no text
+card-art/*.ttf

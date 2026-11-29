@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>089 Splash Crown</title>
+  <defs><linearGradient id="g089" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="448" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <ellipse cx="256" cy="400" rx="184" ry="40" fill="none" stroke="url(#g089)" stroke-width="28"/>
+    <path d="M192 384 C168 344 132 280 108 196 C112 256 144 300 160 300 C176 300 176 288 180 228 C184 288 206 296 222 296 C238 296 252 240 256 180 C260 240 274 296 290 296 C306 296 328 288 332 228 C336 288 336 300 352 300 C368 300 400 256 404 196 C380 280 344 344 320 384 C300 412 212 412 192 384Z" fill="url(#g089)"/>
+    <path d="M90 164.7 L60.1 145 A18 18 0 1 1 88 128.9ZM172.8 192.7 L150.7 164.7 A18 18 0 1 1 182.2 158.2ZM256 144 L239.9 112.1 A18 18 0 1 1 272.1 112.1ZM339.2 192.7 L329.8 158.2 A18 18 0 1 1 361.3 164.7ZM422 164.7 L424 128.9 A18 18 0 1 1 451.9 145Z" fill="url(#g089)"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "number": 1,
+  "startsAt": "2026-11-27T16:30:00+05:30",
+  "venue": "KeyValue Café, 4th floor",
+  "agenda": [
+    { "time": "4:30", "title": "Check-in", "note": "KeyValue Café", "kind": "break" },
+    { "time": "5:00", "title": "Evals that catch regressions before users do", "speaker": { "name": "Arjun Nair", "role": "ML Engineer", "handle": "arjun.nair" }, "kind": "talk" },
+    { "time": "5:30", "title": "Figma to working prototype in 20 minutes", "speaker": { "name": "Meera Thomas", "role": "Product Designer", "handle": "meera.thomas" }, "kind": "demo" },
+    { "time": "6:00", "title": "What broke first when we shipped agents", "speaker": { "name": "Rohan Iyer", "role": "Staff Eng, Northwind Labs" }, "kind": "guest" },
+    { "time": "6:45", "title": "Open mic", "note": "Lightning demos", "kind": "break" }
+  ]
+}

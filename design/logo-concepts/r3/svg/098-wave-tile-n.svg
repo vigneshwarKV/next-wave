@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>098 Wave Tile N</title>
+  <defs><linearGradient id="g098" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="464" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient><clipPath id="c098"><rect x="48" y="48" width="416" height="416" rx="96"/></clipPath></defs>
+  <g id="icon">
+    <g clip-path="url(#c098)"><rect x="48" y="48" width="416" height="416" fill="#1d1d1f"/><path d="M0 196 C96 196 128 164 192 164 C256 164 288 196 352 196 C416 196 448 164 512 164 V316 C448 316 416 348 352 348 C288 348 256 316 192 316 C128 316 96 348 0 348Z" fill="url(#g098)"/></g>
+    <path d="M156 140 L212 140 L212 372 L156 372ZM300 140 L356 140 L356 372 L300 372ZM156 140 L224.9 140 L356 372 L287.1 372Z" fill="#ffffff"/>
+  </g>
+</svg>

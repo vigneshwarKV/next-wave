@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>042 Three Together</title>
+<defs><mask id="m042-0" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="228" cy="365.8" r="92" fill="#000"/></mask><mask id="m042-1" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="376" cy="365.8" r="106" fill="#000"/></mask></defs>
+<g id="icon">
+<path d="M46 365.8A62 62 0 0 1 170 365.8Z" fill="#3d7bf7" mask="url(#m042-0)"/>
+<circle cx="108" cy="247.4" r="38.4" fill="#3d7bf7"/>
+<path d="M152 365.8A76 76 0 0 1 304 365.8Z" fill="#a855f7" mask="url(#m042-1)"/>
+<circle cx="228" cy="224.7" r="47.1" fill="#a855f7"/>
+<path d="M286 365.8A90 90 0 0 1 466 365.8Z" fill="#e0457b"/>
+<circle cx="376" cy="202" r="55.8" fill="#e0457b"/>
+</g>
+</svg>

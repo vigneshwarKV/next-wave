@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>003 Stencil N</title>
+  <defs>
+    <linearGradient id="g003" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+    <mask id="m003" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><path d="M96 416V96h96l128 160V96h96v320h-96L192 256v160z" fill="#fff"/><path d="M48 264c48-48 112-48 160-8s112 40 160 0 112-40 160 8" fill="none" stroke="#000" stroke-width="22"/></mask>
+  </defs>
+  <g id="icon">
+    <path d="M96 416V96h96l128 160V96h96v320h-96L192 256v160z" fill="url(#g003)" mask="url(#m003)"/>
+  </g>
+</svg>

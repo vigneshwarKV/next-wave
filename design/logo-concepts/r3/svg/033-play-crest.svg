@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>033 Play Crest</title>
+  <defs><linearGradient id="g033" gradientUnits="userSpaceOnUse" x1="140" y1="64" x2="380" y2="336"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M157.1,112.5A28,28 0 0 1 199.1,88.2L350.6,175.8A28,28 0 0 1 350.6,224.2L199.1,311.8A28,28 0 0 1 157.1,287.5Z" fill="url(#g033)"/>
+    <path d="M96,404C104.9,408.2 113.8,412.4 122.7,415.3C131.6,418.3 140.4,420 149.3,420C158.2,420 167.1,418.3 176,415.3C184.9,412.4 193.8,408.2 202.7,404C211.6,399.8 220.4,395.6 229.3,392.7C238.2,389.7 247.1,388 256,388C264.9,388 273.8,389.7 282.7,392.7C291.6,395.6 300.4,399.8 309.3,404C318.2,408.2 327.1,412.4 336,415.3C344.9,418.3 353.8,420 362.7,420C371.6,420 380.4,418.3 389.3,415.3C398.2,412.4 407.1,408.2 416,404" fill="none" stroke="#1d1d1f" stroke-width="32" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>055 Node Graph</title>
+<g id="icon">
+<path d="M72 256L164 152M164 152L256 256M256 256L348 360M348 360L440 256M72 256L256 256M256 256L440 256" fill="none" stroke="#1d1d1f" stroke-width="24" stroke-linecap="round"/>
+<circle cx="72" cy="256" r="30" fill="#3d7bf7"/>
+<circle cx="164" cy="152" r="38" fill="#8362f7"/>
+<circle cx="256" cy="256" r="30" fill="#bc4fcb"/>
+<circle cx="348" cy="360" r="38" fill="#e14571"/>
+<circle cx="440" cy="256" r="30" fill="#e8481c"/>
+</g>
+</svg>

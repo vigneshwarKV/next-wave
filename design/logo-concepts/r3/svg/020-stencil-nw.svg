@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>020 Stencil NW</title>
+  <defs>
+    <linearGradient id="g020" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <rect x="48" y="48" width="416" height="416" rx="72" fill="#1d1d1f"/>
+    <path d="M88 88h56v160h-56zM368 88h56v160h-56zM160 88 352 164 352 248 160 172ZM88 264 142 264 168 342.5 194 264 248 264 195 424 141 424ZM264 264 318 264 344 342.5 370 264 424 264 371 424 317 424Z" fill="url(#g020)"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>002 Ribbon N</title>
+  <defs>
+    <linearGradient id="g002" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+    <linearGradient id="g002b" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#94b6fb"/><stop offset=".38" stop-color="#cfa2fb"/><stop offset=".72" stop-color="#ee99b6"/><stop offset="1" stop-color="#f29a82"/></linearGradient>
+  </defs>
+  <g id="icon">
+    <path d="M112 96h64v320h-64z" fill="url(#g002)"/>
+    <path d="M112 96 189 96 400 416 323 416Z" fill="url(#g002b)"/>
+    <path d="M336 96h64v320h-64z" fill="url(#g002)"/>
+  </g>
+</svg>

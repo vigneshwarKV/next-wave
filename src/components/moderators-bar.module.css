@@ -1,0 +1,94 @@
+/* "MODERATORS" bar — Spotlight / Chai Pe Charcha / Table Talks artboards */
+.section {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px var(--s-5) 0;
+}
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4) var(--s-5);
+  flex-wrap: wrap;
+  padding: 14px var(--s-4) 14px var(--s-5);
+  border-radius: var(--r-lg);
+  background: var(--glass);
+  border: 1px solid var(--line);
+}
+.head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+}
+.label {
+  font: var(--t-label-font);
+  letter-spacing: 0.1em;
+}
+.period {
+  font-size: var(--t-small);
+  color: var(--muted);
+}
+.list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px var(--s-4) 5px 5px;
+  border-radius: var(--r-pill);
+  background: #fff;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.5s;
+}
+.pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(17, 17, 24, 0.1);
+  color: var(--ink);
+}
+.av {
+  position: relative;
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+.shield {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+  background: linear-gradient(140deg, #5eead4, #14b8a6 55%, #0f766e);
+  color: #fff;
+}
+.shield svg {
+  width: 9px;
+  height: 9px;
+}
+.pill strong {
+  font: 600 var(--t-small) var(--f-sans);
+}
+.pill em {
+  font: var(--t-label-font);
+  font-size: 10px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  padding: 2px 6px;
+  border-radius: var(--r-pill);
+  background: #f1f0ec;
+  margin-left: 2px;
+}

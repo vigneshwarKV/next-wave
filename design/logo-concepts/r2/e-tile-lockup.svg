@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 256" width="900" height="256"><title>e-tile lockup</title>
+<g transform="translate(16 48) scale(0.625)">
+<defs><mask id="m"><rect width="256" height="256" fill="#fff"/>
+<path fill="none" stroke="#000" stroke-width="20" stroke-linecap="round" d="M0 150C40 150 52 96 92 96S144 156 184 156S236 112 264 104"/></mask></defs>
+<rect x="28" y="28" width="200" height="200" rx="56" fill="#000" mask="url(#m)"/></g>
+<text x="224" y="174" font-family="-apple-system, 'SF Pro Display', Inter, sans-serif" font-weight="600" font-size="132" letter-spacing="-5" fill="#000">NextWave</text></svg>

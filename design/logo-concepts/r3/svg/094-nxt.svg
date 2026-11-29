@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>094 nxt</title>
+  <defs><linearGradient id="g094" gradientUnits="userSpaceOnUse" x1="232" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M92 380 V250 A54 54 0 0 1 200 250 V380" fill="none" stroke="#1d1d1f" stroke-width="48" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M252 196 C270.2 271.5 353.8 304.5 372 380 M372 196 C310.2 243.1 313.8 332.9 252 380" fill="none" stroke="url(#g094)" stroke-width="44" stroke-linecap="butt" stroke-linejoin="round"/>
+    <path d="M424 128 V340 Q424 380 464 380 M392 220.0 H460" fill="none" stroke="#1d1d1f" stroke-width="48" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </g>
+</svg>

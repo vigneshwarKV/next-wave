@@ -1,0 +1,13 @@
+# Luminous Notation
+
+**Philosophy:** the invisible, recorded with the patience of a field naturalist. A movement that treats light, rhythm and gathering as specimens: things that can be counted, plotted and annotated, mark by mark, until the record itself begins to glow.
+
+**Space and form.** Every composition is built on a quiet, unbroken ground: pale, almost white, never empty. Form arrives through accumulation, not outline: thousands of small, perfect marks (dots, ticks, hairline arcs) placed on a strict underlying grid, so that a shape is something the eye *assembles* rather than something it is handed. Density is the only drawing tool. Where marks crowd, a form appears; where they thin, it dissolves back into the ground. Negative space is generous and deliberate, the breathing room of a page in a well-made atlas.
+
+**Colour and material.** The ground is paper-light and the marks are graphite: one near-black at many quiet opacities. Colour is rare and earned. A single band of spectral light (blue moving through violet and rose into ember) passes through each work like light through a prism, touching only the marks it crosses. Nothing is filled with colour; colour is *received*. The effect should feel luminous, not decorative: the calibrated restraint of someone who spent days deciding which forty marks out of four thousand deserve to glow.
+
+**Scale and rhythm.** Repetition is the engine. Marks repeat at an exact pitch, then shift in size or weight by tiny, measured increments, creating slow swells across the surface. Rhythm comes from these gradients of scale and spacing, never from ornament. Up close, each mark is precise and identical; from afar, the field breathes. This double reading is the point, and it demands painstaking, master-level control of every interval.
+
+**Composition and balance.** Asymmetric, but anchored. A dominant field occupies most of the canvas; a single event (a crest, a convergence, a breakaway) sits off-centre where tension is greatest. Thin leader lines and small reference markers (fig. numbers, coordinates, indices) are set in a whisper-weight monospace at the margins, like the annotations of an imaginary discipline. Text never explains; it only labels what the eye already sees.
+
+**Craft.** These works must look as though they were drafted over countless hours by the most meticulous hand in the field: every alignment true, every interval measured, nothing touching that shouldn't, nothing falling off the edge. The test is quiet confidence: a viewer should sense that each of the thousands of marks was considered, and that removing any one of them would be noticed. Painstaking, exact, and luminous.

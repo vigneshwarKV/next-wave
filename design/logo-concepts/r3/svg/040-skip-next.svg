@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>040 Skip Next</title>
+  <defs><linearGradient id="g040" gradientUnits="userSpaceOnUse" x1="392" y1="100" x2="392" y2="412"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M92,168.5A32,32 0 0 1 140.5,141.1L286.3,228.6A32,32 0 0 1 286.3,283.4L140.5,370.9A32,32 0 0 1 92,343.5Z" fill="#1d1d1f"/>
+    <path d="M388,126C383.5,133.2 379,140.4 376.7,147.7C374.5,154.9 374.5,162.1 376.7,169.3C379,176.6 383.5,183.8 388,191C392.5,198.2 397,205.4 399.3,212.7C401.5,219.9 401.5,227.1 399.3,234.3C397,241.6 392.5,248.8 388,256C383.5,263.2 379,270.4 376.7,277.7C374.5,284.9 374.5,292.1 376.7,299.3C379,306.6 383.5,313.8 388,321C392.5,328.2 397,335.4 399.3,342.7C401.5,349.9 401.5,357.1 399.3,364.3C397,371.6 392.5,378.8 388,386" fill="none" stroke="url(#g040)" stroke-width="52" stroke-linecap="round"/>
+  </g>
+</svg>

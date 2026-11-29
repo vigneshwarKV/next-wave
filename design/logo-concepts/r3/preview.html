@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NextWave logos</title>
+<style>
+:root { --bg:#f5f5f7; --card:#fff; --ink:#1d1d1f; --muted:#6e6e73; --line:rgba(0,0,0,.08); --accent:#a855f7; }
+body.dark { --bg:#111114; --card:#1c1c20; --ink:#f5f5f7; --muted:#a1a1a6; --line:rgba(255,255,255,.1); }
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif; background:var(--bg); color:var(--ink); }
+header { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter:blur(16px); border-bottom:1px solid var(--line); padding:16px 24px; }
+.top { display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+h1 { margin:0; font:600 24px/1.1 -apple-system, "SF Pro Display", Inter, sans-serif; letter-spacing:-.02em; }
+h1 span { background:linear-gradient(90deg,#3d7bf7,#a855f7 38%,#e0457b 72%,#e8481c); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.tools { display:flex; gap:8px; flex-wrap:wrap; }
+.tools button, .chip { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:7px 14px; font:inherit; font-size:13px; cursor:pointer; }
+.tools button[aria-pressed=true], .chip.on { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin-top:12px; }
+main { padding:24px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:16px; }
+.card { position:relative; background:var(--card); border:1px solid var(--line); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
+.card.starred { box-shadow:0 0 0 2px var(--accent); }
+.art { aspect-ratio:1; display:grid; place-items:center; padding:28px; }
+.art img { width:100%; height:100%; object-fit:contain; }
+body.mono .art img, body.mono .sizes img { filter:grayscale(1) contrast(1.4) brightness(.6); }
+.sizes { display:flex; gap:14px; align-items:flex-end; padding:0 16px 10px; min-height:74px; }
+.meta { padding:12px 16px 16px; border-top:1px solid var(--line); }
+.meta .num { font:500 11px ui-monospace, "SF Mono", monospace; color:var(--muted); margin-right:8px; }
+.meta p { margin:6px 0 0; font-size:12.5px; color:var(--muted); }
+.star { position:absolute; top:10px; right:10px; z-index:2; width:34px; height:34px; border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:17px; cursor:pointer; }
+.star[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:#fff; }
+.meta .note { color:#c2410c; }
+.missing { color:var(--muted); font-size:13px; }
+.hidden { display:none; }
+#shortlist { position:fixed; right:20px; bottom:20px; z-index:6; max-width:340px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 14px; box-shadow:0 20px 50px rgba(0,0,0,.15); font-size:13px; }
+#shortlist code { display:block; margin:6px 0 8px; word-break:break-word; }
+</style></head>
+<body class="light">
+<header>
+  <div class="top">
+    <h1>NextWave · <span>100 logo concepts</span></h1>
+    <div class="tools">
+      <button id="mono" aria-pressed="false">Black &amp; white</button>
+      <button id="dark" aria-pressed="false">Dark</button>
+      <button id="onlyStarred" aria-pressed="false">Shortlist only</button>
+    </div>
+  </div>
+  <div class="chips"><button class="chip" data-f="All">All</button><button class="chip" data-f="Wave letterforms">Wave letterforms</button><button class="chip" data-f="W and NW monograms">W and NW monograms</button><button class="chip" data-f="Abstract wave forms">Abstract wave forms</button><button class="chip" data-f="Next and forward">Next and forward</button><button class="chip" data-f="Community and people">Community and people</button><button class="chip" data-f="Builders and tech">Builders and tech</button><button class="chip" data-f="Geometric">Geometric</button><button class="chip" data-f="Styles">Styles</button><button class="chip" data-f="Nature and metaphor">Nature and metaphor</button><button class="chip" data-f="Type-led badges">Type-led badges</button><button class="chip" data-f="Earlier rounds">Earlier rounds</button></div>
+</header>
+<main><div class="grid"><article class="card" data-key="1" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/001-twin-crest-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/001-twin-crest-n.svg" width="64" height="64" alt=""><img src="svg/001-twin-crest-n.svg" width="32" height="32" alt=""><img src="svg/001-twin-crest-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">001</span><strong>Twin Crest N</strong><p>An N drawn as two side-by-side wave crests: the left one rising, the right one falling.</p></div>
+</article><article class="card" data-key="2" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/002-ribbon-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/002-ribbon-n.svg" width="64" height="64" alt=""><img src="svg/002-ribbon-n.svg" width="32" height="32" alt=""><img src="svg/002-ribbon-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">002</span><strong>Ribbon N</strong><p>A single folded ribbon whose two folds make the N; one fold is the lighter back face.</p></div>
+</article><article class="card" data-key="3" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/003-stencil-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/003-stencil-n.svg" width="64" height="64" alt=""><img src="svg/003-stencil-n.svg" width="32" height="32" alt=""><img src="svg/003-stencil-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">003</span><strong>Stencil N</strong><p>A heavy block N with a wave-shaped stencil gap cut straight through all three strokes.</p></div>
+</article><article class="card" data-key="4" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/004-hump-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/004-hump-n.svg" width="64" height="64" alt=""><img src="svg/004-hump-n.svg" width="32" height="32" alt=""><img src="svg/004-hump-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">004</span><strong>Hump n</strong><p>A lowercase n that is one smooth wave hump with rounded feet: the gentlest possible letter.</p></div>
+</article><article class="card" data-key="5" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/005-bar-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/005-bar-n.svg" width="64" height="64" alt=""><img src="svg/005-bar-n.svg" width="32" height="32" alt=""><img src="svg/005-bar-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">005</span><strong>Bar N</strong><p>Three thick vertical bars whose tops follow a wave line so the silhouette reads as an N.</p><p class="note">Weak: the floating middle bar breaks the N.</p></div>
+</article><article class="card" data-key="6" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/006-ring-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/006-ring-n.svg" width="64" height="64" alt=""><img src="svg/006-ring-n.svg" width="32" height="32" alt=""><img src="svg/006-ring-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">006</span><strong>Ring N</strong><p>A circle with an N knocked out of it, the N&#x27;s diagonal replaced by a wave.</p></div>
+</article><article class="card" data-key="7" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/007-arrow-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/007-arrow-n.svg" width="64" height="64" alt=""><img src="svg/007-arrow-n.svg" width="32" height="32" alt=""><img src="svg/007-arrow-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">007</span><strong>Arrow N</strong><p>A monoline N whose last stroke ends in an arrowhead pointing up and right: next.</p></div>
+</article><article class="card" data-key="8" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/008-peak-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/008-peak-n.svg" width="64" height="64" alt=""><img src="svg/008-peak-n.svg" width="32" height="32" alt=""><img src="svg/008-peak-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">008</span><strong>Peak N</strong><p>An N built from a sharp peak and a soft wave, side by side: craft meets flow.</p></div>
+</article><article class="card" data-key="9" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/009-dot-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/009-dot-n.svg" width="64" height="64" alt=""><img src="svg/009-dot-n.svg" width="32" height="32" alt=""><img src="svg/009-dot-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">009</span><strong>Dot N</strong><p>An N drawn only with large round dots along its path, the dots growing along the diagonal.</p></div>
+</article><article class="card" data-key="10" data-family="Wave letterforms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/010-fold-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/010-fold-n.svg" width="64" height="64" alt=""><img src="svg/010-fold-n.svg" width="32" height="32" alt=""><img src="svg/010-fold-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">010</span><strong>Fold N</strong><p>A square sheet folded twice, the creases and shading forming an N.</p></div>
+</article><article class="card" data-key="11" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/011-double-wave-w.svg" alt=""></div>
+  <div class="sizes"><img src="svg/011-double-wave-w.svg" width="64" height="64" alt=""><img src="svg/011-double-wave-w.svg" width="32" height="32" alt=""><img src="svg/011-double-wave-w.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">011</span><strong>Double Wave W</strong><p>A W made of two smooth, connected U-curves: a wave that is also a letter.</p></div>
+</article><article class="card" data-key="12" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/012-shared-stroke-nw.svg" alt=""></div>
+  <div class="sizes"><img src="svg/012-shared-stroke-nw.svg" width="64" height="64" alt=""><img src="svg/012-shared-stroke-nw.svg" width="32" height="32" alt=""><img src="svg/012-shared-stroke-nw.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">012</span><strong>Shared Stroke NW</strong><p>N and W fused so N&#x27;s last stroke is W&#x27;s first: one continuous zig line.</p></div>
+</article><article class="card" data-key="13" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/013-crest-w.svg" alt=""></div>
+  <div class="sizes"><img src="svg/013-crest-w.svg" width="64" height="64" alt=""><img src="svg/013-crest-w.svg" width="32" height="32" alt=""><img src="svg/013-crest-w.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">013</span><strong>Crest W</strong><p>A W whose two inner peaks curl over like breaking waves.</p><p class="note">Weak: the curls read as ornament, and fill in under 32 px.</p></div>
+</article><article class="card" data-key="14" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/014-circle-w.svg" alt=""></div>
+  <div class="sizes"><img src="svg/014-circle-w.svg" width="64" height="64" alt=""><img src="svg/014-circle-w.svg" width="32" height="32" alt=""><img src="svg/014-circle-w.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">014</span><strong>Circle w</strong><p>A lowercase wave-w sitting inside a solid circle as a knockout.</p></div>
+</article><article class="card" data-key="15" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/015-split-tile-nw.svg" alt=""></div>
+  <div class="sizes"><img src="svg/015-split-tile-nw.svg" width="64" height="64" alt=""><img src="svg/015-split-tile-nw.svg" width="32" height="32" alt=""><img src="svg/015-split-tile-nw.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">015</span><strong>Split Tile NW</strong><p>A rounded square split by a diagonal wave: N in the upper piece, W in the lower, both as negative space.</p><p class="note">The letters are tiny at favicon size.</p></div>
+</article><article class="card" data-key="16" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/016-chevron-w.svg" alt=""></div>
+  <div class="sizes"><img src="svg/016-chevron-w.svg" width="64" height="64" alt=""><img src="svg/016-chevron-w.svg" width="32" height="32" alt=""><img src="svg/016-chevron-w.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">016</span><strong>Chevron W</strong><p>A W built from two stacked chevrons, each a different colour, overlapping in the middle.</p></div>
+</article><article class="card" data-key="17" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/017-equaliser-w.svg" alt=""></div>
+  <div class="sizes"><img src="svg/017-equaliser-w.svg" width="64" height="64" alt=""><img src="svg/017-equaliser-w.svg" width="32" height="32" alt=""><img src="svg/017-equaliser-w.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">017</span><strong>Equaliser W</strong><p>Five rounded bars whose heights trace a W.</p></div>
+</article><article class="card" data-key="18" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/018-script-w.svg" alt=""></div>
+  <div class="sizes"><img src="svg/018-script-w.svg" width="64" height="64" alt=""><img src="svg/018-script-w.svg" width="32" height="32" alt=""><img src="svg/018-script-w.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">018</span><strong>Script w</strong><p>A single looping monoline lowercase w, like a confident signature with one loop.</p></div>
+</article><article class="card" data-key="19" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/019-ripple-mw.svg" alt=""></div>
+  <div class="sizes"><img src="svg/019-ripple-mw.svg" width="64" height="64" alt=""><img src="svg/019-ripple-mw.svg" width="32" height="32" alt=""><img src="svg/019-ripple-mw.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">019</span><strong>Ripple M/W</strong><p>A W that, rotated 180°, also reads as an M: a reflection on water, top and bottom halves.</p><p class="note">The faded reflection breaks up at 32 px.</p></div>
+</article><article class="card" data-key="20" data-family="W and NW monograms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/020-stencil-nw.svg" alt=""></div>
+  <div class="sizes"><img src="svg/020-stencil-nw.svg" width="64" height="64" alt=""><img src="svg/020-stencil-nw.svg" width="32" height="32" alt=""><img src="svg/020-stencil-nw.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">020</span><strong>Stencil NW</strong><p>N and W in a heavy stencil face, packed tight into a square badge.</p><p class="note">The W reads a little like VV.</p></div>
+</article><article class="card" data-key="21" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/021-offset-ripples.svg" alt=""></div>
+  <div class="sizes"><img src="svg/021-offset-ripples.svg" width="64" height="64" alt=""><img src="svg/021-offset-ripples.svg" width="32" height="32" alt=""><img src="svg/021-offset-ripples.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">021</span><strong>Offset Ripples</strong><p>Three concentric rings whose centres drift right, so the ripple seems to travel.</p></div>
+</article><article class="card" data-key="22" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/022-three-swells.svg" alt=""></div>
+  <div class="sizes"><img src="svg/022-three-swells.svg" width="64" height="64" alt=""><img src="svg/022-three-swells.svg" width="32" height="32" alt=""><img src="svg/022-three-swells.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">022</span><strong>Three Swells</strong><p>Three stacked wave strokes, each higher and longer than the one below.</p></div>
+</article><article class="card" data-key="23" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/023-quarter-curl.svg" alt=""></div>
+  <div class="sizes"><img src="svg/023-quarter-curl.svg" width="64" height="64" alt=""><img src="svg/023-quarter-curl.svg" width="32" height="32" alt=""><img src="svg/023-quarter-curl.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">023</span><strong>Quarter Curl</strong><p>A curling wave built strictly from quarter circles on a grid, like Swiss geometry.</p><p class="note">Can read as a hook.</p></div>
+</article><article class="card" data-key="24" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/024-arc-chain.svg" alt=""></div>
+  <div class="sizes"><img src="svg/024-arc-chain.svg" width="64" height="64" alt=""><img src="svg/024-arc-chain.svg" width="32" height="32" alt=""><img src="svg/024-arc-chain.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">024</span><strong>Arc Chain</strong><p>A row of alternating semicircles, up and down, forming a solid geometric wave band.</p></div>
+</article><article class="card" data-key="25" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/025-sine-coin.svg" alt=""></div>
+  <div class="sizes"><img src="svg/025-sine-coin.svg" width="64" height="64" alt=""><img src="svg/025-sine-coin.svg" width="32" height="32" alt=""><img src="svg/025-sine-coin.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">025</span><strong>Sine Coin</strong><p>A circle divided exactly in half by an S-shaped sine curve, two colours, like a modern yin-yang without dots.</p></div>
+</article><article class="card" data-key="26" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/026-crescent-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/026-crescent-wave.svg" width="64" height="64" alt=""><img src="svg/026-crescent-wave.svg" width="32" height="32" alt=""><img src="svg/026-crescent-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">026</span><strong>Crescent Wave</strong><p>A full circle with a wave-edged bite taken from its lower right.</p><p class="note">Can read as a bitten cookie.</p></div>
+</article><article class="card" data-key="27" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/027-wave-spiral.svg" alt=""></div>
+  <div class="sizes"><img src="svg/027-wave-spiral.svg" width="64" height="64" alt=""><img src="svg/027-wave-spiral.svg" width="32" height="32" alt=""><img src="svg/027-wave-spiral.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">027</span><strong>Wave Spiral</strong><p>A thick spiral that unwinds outward into a wave tail.</p></div>
+</article><article class="card" data-key="28" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/028-folded-band.svg" alt=""></div>
+  <div class="sizes"><img src="svg/028-folded-band.svg" width="64" height="64" alt=""><img src="svg/028-folded-band.svg" width="32" height="32" alt=""><img src="svg/028-folded-band.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">028</span><strong>Folded Band</strong><p>A ribbon wave in perspective with front and back faces in two tones, giving depth.</p></div>
+</article><article class="card" data-key="29" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/029-infinity-tide.svg" alt=""></div>
+  <div class="sizes"><img src="svg/029-infinity-tide.svg" width="64" height="64" alt=""><img src="svg/029-infinity-tide.svg" width="32" height="32" alt=""><img src="svg/029-infinity-tide.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">029</span><strong>Infinity Tide</strong><p>An infinity loop whose lower half is flattened into a wave: endless learning.</p></div>
+</article><article class="card" data-key="30" data-family="Abstract wave forms">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/030-wave-stack-square.svg" alt=""></div>
+  <div class="sizes"><img src="svg/030-wave-stack-square.svg" width="64" height="64" alt=""><img src="svg/030-wave-stack-square.svg" width="32" height="32" alt=""><img src="svg/030-wave-stack-square.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">030</span><strong>Wave Stack Square</strong><p>A square filled edge to edge with five parallel wave stripes alternating ink and colour.</p></div>
+</article><article class="card" data-key="31" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/031-wave-chevron.svg" alt=""></div>
+  <div class="sizes"><img src="svg/031-wave-chevron.svg" width="64" height="64" alt=""><img src="svg/031-wave-chevron.svg" width="32" height="32" alt=""><img src="svg/031-wave-chevron.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">031</span><strong>Wave Chevron</strong><p>A bold forward chevron whose top arm is a curved crest.</p><p class="note">The curled arm can read as a hook.</p></div>
+</article><article class="card" data-key="32" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/032-arrow-from-water.svg" alt=""></div>
+  <div class="sizes"><img src="svg/032-arrow-from-water.svg" width="64" height="64" alt=""><img src="svg/032-arrow-from-water.svg" width="32" height="32" alt=""><img src="svg/032-arrow-from-water.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">032</span><strong>Arrow from Water</strong><p>An up-right arrow emerging from a short wave line, as if surfacing.</p></div>
+</article><article class="card" data-key="33" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/033-play-crest.svg" alt=""></div>
+  <div class="sizes"><img src="svg/033-play-crest.svg" width="64" height="64" alt=""><img src="svg/033-play-crest.svg" width="32" height="32" alt=""><img src="svg/033-play-crest.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">033</span><strong>Play Crest</strong><p>A rounded play triangle sitting on a wave base.</p></div>
+</article><article class="card" data-key="34" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/034-fast-forward-crests.svg" alt=""></div>
+  <div class="sizes"><img src="svg/034-fast-forward-crests.svg" width="64" height="64" alt=""><img src="svg/034-fast-forward-crests.svg" width="32" height="32" alt=""><img src="svg/034-fast-forward-crests.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">034</span><strong>Fast-forward Crests</strong><p>Two overlapping forward triangles with wave-curved backs.</p></div>
+</article><article class="card" data-key="35" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/035-stair-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/035-stair-wave.svg" width="64" height="64" alt=""><img src="svg/035-stair-wave.svg" width="32" height="32" alt=""><img src="svg/035-stair-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">035</span><strong>Stair Wave</strong><p>Three rising steps whose top step rolls over into a wave crest.</p></div>
+</article><article class="card" data-key="36" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/036-tail-arrow.svg" alt=""></div>
+  <div class="sizes"><img src="svg/036-tail-arrow.svg" width="64" height="64" alt=""><img src="svg/036-tail-arrow.svg" width="32" height="32" alt=""><img src="svg/036-tail-arrow.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">036</span><strong>Tail Arrow</strong><p>A diagonal arrow whose shaft is a wave.</p></div>
+</article><article class="card" data-key="37" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/037-leap-dot.svg" alt=""></div>
+  <div class="sizes"><img src="svg/037-leap-dot.svg" width="64" height="64" alt=""><img src="svg/037-leap-dot.svg" width="32" height="32" alt=""><img src="svg/037-leap-dot.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">037</span><strong>Leap Dot</strong><p>A dot jumping off the tip of a crest, mid-air, with its arc shown as a dashed trail.</p><p class="note">The trail turns to specks at 32 px.</p></div>
+</article><article class="card" data-key="38" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/038-progress-ring.svg" alt=""></div>
+  <div class="sizes"><img src="svg/038-progress-ring.svg" width="64" height="64" alt=""><img src="svg/038-progress-ring.svg" width="32" height="32" alt=""><img src="svg/038-progress-ring.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">038</span><strong>Progress Ring</strong><p>A thick 3/4 progress ring whose open end flows out as a wave.</p></div>
+</article><article class="card" data-key="39" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/039-prompt-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/039-prompt-wave.svg" width="64" height="64" alt=""><img src="svg/039-prompt-wave.svg" width="32" height="32" alt=""><img src="svg/039-prompt-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">039</span><strong>Prompt Wave</strong><p>A terminal prompt chevron followed by a wave-shaped cursor.</p></div>
+</article><article class="card" data-key="40" data-family="Next and forward">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/040-skip-next.svg" alt=""></div>
+  <div class="sizes"><img src="svg/040-skip-next.svg" width="64" height="64" alt=""><img src="svg/040-skip-next.svg" width="32" height="32" alt=""><img src="svg/040-skip-next.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">040</span><strong>Skip Next</strong><p>A media &#x27;next&#x27; icon (triangle + bar) where the bar is a wave.</p></div>
+</article><article class="card" data-key="41" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/041-head-ring.svg" alt=""></div>
+  <div class="sizes"><img src="svg/041-head-ring.svg" width="64" height="64" alt=""><img src="svg/041-head-ring.svg" width="32" height="32" alt=""><img src="svg/041-head-ring.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">041</span><strong>Head Ring</strong><p>A ring of small heads where each head sits a little higher than the last, forming a wave around the circle.</p><p class="note">Reads more as a spiral; confetti at 32 px.</p></div>
+</article><article class="card" data-key="42" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/042-three-together.svg" alt=""></div>
+  <div class="sizes"><img src="svg/042-three-together.svg" width="64" height="64" alt=""><img src="svg/042-three-together.svg" width="32" height="32" alt=""><img src="svg/042-three-together.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">042</span><strong>Three Together</strong><p>Three abstract people (dot heads on arc bodies) of rising height, shoulders touching.</p></div>
+</article><article class="card" data-key="43" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/043-raised-hands.svg" alt=""></div>
+  <div class="sizes"><img src="svg/043-raised-hands.svg" width="64" height="64" alt=""><img src="svg/043-raised-hands.svg" width="32" height="32" alt=""><img src="svg/043-raised-hands.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">043</span><strong>Raised Hands</strong><p>Three raised hands whose fingertips trace a crest.</p></div>
+</article><article class="card" data-key="44" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/044-stadium-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/044-stadium-wave.svg" width="64" height="64" alt=""><img src="svg/044-stadium-wave.svg" width="32" height="32" alt=""><img src="svg/044-stadium-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">044</span><strong>Stadium Wave</strong><p>A row of dots where the middle ones jump up: a crowd doing the wave.</p><p class="note">Reads as beads rather than a crowd.</p></div>
+</article><article class="card" data-key="45" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/045-linked-rings.svg" alt=""></div>
+  <div class="sizes"><img src="svg/045-linked-rings.svg" width="64" height="64" alt=""><img src="svg/045-linked-rings.svg" width="32" height="32" alt=""><img src="svg/045-linked-rings.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">045</span><strong>Linked Rings</strong><p>Three interlocking rings in three brand colours, arranged on a rising diagonal.</p></div>
+</article><article class="card" data-key="46" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/046-rising-figures.svg" alt=""></div>
+  <div class="sizes"><img src="svg/046-rising-figures.svg" width="64" height="64" alt=""><img src="svg/046-rising-figures.svg" width="32" height="32" alt=""><img src="svg/046-rising-figures.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">046</span><strong>Rising Figures</strong><p>Five pill-shaped figures with round heads, heights rising and falling like a wave.</p></div>
+</article><article class="card" data-key="47" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/047-overlap-trio.svg" alt=""></div>
+  <div class="sizes"><img src="svg/047-overlap-trio.svg" width="64" height="64" alt=""><img src="svg/047-overlap-trio.svg" width="32" height="32" alt=""><img src="svg/047-overlap-trio.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">047</span><strong>Overlap Trio</strong><p>Three translucent circles overlapping, the shared centre forming a small wave-shaped lens.</p><p class="note">The centre wave is tiny at 32 px.</p></div>
+</article><article class="card" data-key="48" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/048-constellation-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/048-constellation-n.svg" width="64" height="64" alt=""><img src="svg/048-constellation-n.svg" width="32" height="32" alt=""><img src="svg/048-constellation-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">048</span><strong>Constellation N</strong><p>Six connected nodes forming an N, like a network of people.</p><p class="note">Clean but generic.</p></div>
+</article><article class="card" data-key="49" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/049-two-bubbles.svg" alt=""></div>
+  <div class="sizes"><img src="svg/049-two-bubbles.svg" width="64" height="64" alt=""><img src="svg/049-two-bubbles.svg" width="32" height="32" alt=""><img src="svg/049-two-bubbles.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">049</span><strong>Two Bubbles</strong><p>Two speech bubbles facing each other whose tails meet in a wave.</p></div>
+</article><article class="card" data-key="50" data-family="Community and people">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/050-hand-in-hand.svg" alt=""></div>
+  <div class="sizes"><img src="svg/050-hand-in-hand.svg" width="64" height="64" alt=""><img src="svg/050-hand-in-hand.svg" width="32" height="32" alt=""><img src="svg/050-hand-in-hand.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">050</span><strong>Hand in Hand</strong><p>A chain of four simple figures holding hands, their arms forming one sine line.</p></div>
+</article><article class="card" data-key="51" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/051-bracket-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/051-bracket-wave.svg" width="64" height="64" alt=""><img src="svg/051-bracket-wave.svg" width="32" height="32" alt=""><img src="svg/051-bracket-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">051</span><strong>Bracket Wave</strong><p>Code angle brackets with a wave between them: &lt; ~ &gt;.</p></div>
+</article><article class="card" data-key="52" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/052-iso-cube.svg" alt=""></div>
+  <div class="sizes"><img src="svg/052-iso-cube.svg" width="64" height="64" alt=""><img src="svg/052-iso-cube.svg" width="32" height="32" alt=""><img src="svg/052-iso-cube.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">052</span><strong>Iso Cube</strong><p>An isometric cube whose top face carries a wave.</p></div>
+</article><article class="card" data-key="53" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/053-circuit-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/053-circuit-wave.svg" width="64" height="64" alt=""><img src="svg/053-circuit-wave.svg" width="32" height="32" alt=""><img src="svg/053-circuit-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">053</span><strong>Circuit Wave</strong><p>A circuit trace with right-angle turns and pads, rounding off into a wave.</p></div>
+</article><article class="card" data-key="54" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/054-pixel-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/054-pixel-wave.svg" width="64" height="64" alt=""><img src="svg/054-pixel-wave.svg" width="32" height="32" alt=""><img src="svg/054-pixel-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">054</span><strong>Pixel Wave</strong><p>An 8-bit wave crest built from square pixels on a 12×12 grid.</p></div>
+</article><article class="card" data-key="55" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/055-node-graph.svg" alt=""></div>
+  <div class="sizes"><img src="svg/055-node-graph.svg" width="64" height="64" alt=""><img src="svg/055-node-graph.svg" width="32" height="32" alt=""><img src="svg/055-node-graph.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">055</span><strong>Node Graph</strong><p>Five nodes connected by edges whose positions trace a wave.</p></div>
+</article><article class="card" data-key="56" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/056-binary-swell.svg" alt=""></div>
+  <div class="sizes"><img src="svg/056-binary-swell.svg" width="64" height="64" alt=""><img src="svg/056-binary-swell.svg" width="32" height="32" alt=""><img src="svg/056-binary-swell.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">056</span><strong>Binary Swell</strong><p>Rows of short dashes and dots (1s and 0s) whose density forms a wave.</p><p class="note">Turns to texture at 32 px.</p></div>
+</article><article class="card" data-key="57" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/057-brace-waves.svg" alt=""></div>
+  <div class="sizes"><img src="svg/057-brace-waves.svg" width="64" height="64" alt=""><img src="svg/057-brace-waves.svg" width="32" height="32" alt=""><img src="svg/057-brace-waves.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">057</span><strong>Brace Waves</strong><p>A pair of curly braces drawn as two mirrored waves.</p></div>
+</article><article class="card" data-key="58" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/058-merge-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/058-merge-wave.svg" width="64" height="64" alt=""><img src="svg/058-merge-wave.svg" width="32" height="32" alt=""><img src="svg/058-merge-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">058</span><strong>Merge Wave</strong><p>Two git-style branch lines that merge into one wave.</p></div>
+</article><article class="card" data-key="59" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/059-spark-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/059-spark-wave.svg" width="64" height="64" alt=""><img src="svg/059-spark-wave.svg" width="32" height="32" alt=""><img src="svg/059-spark-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">059</span><strong>Spark Wave</strong><p>A lightning bolt whose middle zig is softened into a wave.</p></div>
+</article><article class="card" data-key="60" data-family="Builders and tech">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/060-window-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/060-window-wave.svg" width="64" height="64" alt=""><img src="svg/060-window-wave.svg" width="32" height="32" alt=""><img src="svg/060-window-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">060</span><strong>Window Wave</strong><p>A browser window frame (three dots on the title bar) with a big wave filling the content area.</p></div>
+</article><article class="card" data-key="61" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/061-square-grid-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/061-square-grid-wave.svg" width="64" height="64" alt=""><img src="svg/061-square-grid-wave.svg" width="32" height="32" alt=""><img src="svg/061-square-grid-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">061</span><strong>Square Grid Wave</strong><p>A 4×4 grid of squares where a wave of squares is filled and the rest are outlines.</p></div>
+</article><article class="card" data-key="62" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/062-half-circle-tiles.svg" alt=""></div>
+  <div class="sizes"><img src="svg/062-half-circle-tiles.svg" width="64" height="64" alt=""><img src="svg/062-half-circle-tiles.svg" width="32" height="32" alt=""><img src="svg/062-half-circle-tiles.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">062</span><strong>Half-circle Tiles</strong><p>Four quarter tiles each holding a half circle, rotated so together they form a wave.</p></div>
+</article><article class="card" data-key="63" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/063-triangle-crest.svg" alt=""></div>
+  <div class="sizes"><img src="svg/063-triangle-crest.svg" width="64" height="64" alt=""><img src="svg/063-triangle-crest.svg" width="32" height="32" alt=""><img src="svg/063-triangle-crest.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">063</span><strong>Triangle Crest</strong><p>A crest assembled from five triangles of different sizes and colours.</p><p class="note">Only suggests the curl.</p></div>
+</article><article class="card" data-key="64" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/064-bauhaus.svg" alt=""></div>
+  <div class="sizes"><img src="svg/064-bauhaus.svg" width="64" height="64" alt=""><img src="svg/064-bauhaus.svg" width="32" height="32" alt=""><img src="svg/064-bauhaus.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">064</span><strong>Bauhaus</strong><p>A circle, a square and a wave arranged in a strict Bauhaus composition.</p></div>
+</article><article class="card" data-key="65" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/065-quarter-pattern.svg" alt=""></div>
+  <div class="sizes"><img src="svg/065-quarter-pattern.svg" width="64" height="64" alt=""><img src="svg/065-quarter-pattern.svg" width="32" height="32" alt=""><img src="svg/065-quarter-pattern.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">065</span><strong>Quarter Pattern</strong><p>Quarter circles in a 3×3 grid rotated so their arcs flow into one continuous wave.</p></div>
+</article><article class="card" data-key="66" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/066-op-art-lines.svg" alt=""></div>
+  <div class="sizes"><img src="svg/066-op-art-lines.svg" width="64" height="64" alt=""><img src="svg/066-op-art-lines.svg" width="32" height="32" alt=""><img src="svg/066-op-art-lines.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">066</span><strong>Op-art Lines</strong><p>Vertical lines inside a square that bend together in the middle to show a hidden wave.</p></div>
+</article><article class="card" data-key="67" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/067-hex-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/067-hex-wave.svg" width="64" height="64" alt=""><img src="svg/067-hex-wave.svg" width="32" height="32" alt=""><img src="svg/067-hex-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">067</span><strong>Hex Wave</strong><p>A hexagon with a wave running across its centre, the lower half filled.</p></div>
+</article><article class="card" data-key="68" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/068-tilting-squares.svg" alt=""></div>
+  <div class="sizes"><img src="svg/068-tilting-squares.svg" width="64" height="64" alt=""><img src="svg/068-tilting-squares.svg" width="32" height="32" alt=""><img src="svg/068-tilting-squares.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">068</span><strong>Tilting Squares</strong><p>Four squares in a row, each rotated a little more, like a wave passing through them.</p><p class="note">A short strip: small inside a square.</p></div>
+</article><article class="card" data-key="69" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/069-square-ripple.svg" alt=""></div>
+  <div class="sizes"><img src="svg/069-square-ripple.svg" width="64" height="64" alt=""><img src="svg/069-square-ripple.svg" width="32" height="32" alt=""><img src="svg/069-square-ripple.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">069</span><strong>Square Ripple</strong><p>Three concentric rounded squares offset up-right, like a ripple moving forward.</p></div>
+</article><article class="card" data-key="70" data-family="Geometric">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/070-stripe-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/070-stripe-n.svg" width="64" height="64" alt=""><img src="svg/070-stripe-n.svg" width="32" height="32" alt=""><img src="svg/070-stripe-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">070</span><strong>Stripe N</strong><p>An N formed only by gaps in a field of diagonal stripes.</p></div>
+</article><article class="card" data-key="71" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/071-pixel-crest.svg" alt=""></div>
+  <div class="sizes"><img src="svg/071-pixel-crest.svg" width="64" height="64" alt=""><img src="svg/071-pixel-crest.svg" width="32" height="32" alt=""><img src="svg/071-pixel-crest.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">071</span><strong>Pixel Crest</strong><p>Pixel-art style: a chunky 16×16 breaking wave in brand colours.</p></div>
+</article><article class="card" data-key="72" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/072-isometric-block-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/072-isometric-block-n.svg" width="64" height="64" alt=""><img src="svg/072-isometric-block-n.svg" width="32" height="32" alt=""><img src="svg/072-isometric-block-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">072</span><strong>Isometric Block N</strong><p>Isometric 3D style: an N extruded as a block, with a wave carved into its top face.</p><p class="note">Weak: hard to read as an N.</p></div>
+</article><article class="card" data-key="73" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/073-brush-wave.svg" alt=""></div>
+  <div class="sizes"><img src="svg/073-brush-wave.svg" width="64" height="64" alt=""><img src="svg/073-brush-wave.svg" width="32" height="32" alt=""><img src="svg/073-brush-wave.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">073</span><strong>Brush Wave</strong><p>Hand-drawn style: one confident brush stroke wave with a dry-brush tail.</p></div>
+</article><article class="card" data-key="74" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/074-otter-mascot.svg" alt=""></div>
+  <div class="sizes"><img src="svg/074-otter-mascot.svg" width="64" height="64" alt=""><img src="svg/074-otter-mascot.svg" width="32" height="32" alt=""><img src="svg/074-otter-mascot.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">074</span><strong>Otter Mascot</strong><p>Mascot style: a friendly round otter face peeking over a wave.</p><p class="note">Whiskers vanish at 32 px.</p></div>
+</article><article class="card" data-key="75" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/075-surf-bird-mascot.svg" alt=""></div>
+  <div class="sizes"><img src="svg/075-surf-bird-mascot.svg" width="64" height="64" alt=""><img src="svg/075-surf-bird-mascot.svg" width="32" height="32" alt=""><img src="svg/075-surf-bird-mascot.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">075</span><strong>Surf Bird Mascot</strong><p>Mascot style: a small round bird riding a wave crest.</p></div>
+</article><article class="card" data-key="76" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/076-retro-badge.svg" alt=""></div>
+  <div class="sizes"><img src="svg/076-retro-badge.svg" width="64" height="64" alt=""><img src="svg/076-retro-badge.svg" width="32" height="32" alt=""><img src="svg/076-retro-badge.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">076</span><strong>Retro Badge</strong><p>Emblem style: a circular badge with a sun and waves and a thick outer ring.</p></div>
+</article><article class="card" data-key="77" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/077-neon-outline.svg" alt=""></div>
+  <div class="sizes"><img src="svg/077-neon-outline.svg" width="64" height="64" alt=""><img src="svg/077-neon-outline.svg" width="32" height="32" alt=""><img src="svg/077-neon-outline.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">077</span><strong>Neon Outline</strong><p>Neon style: a wave and an N drawn as a glowing double outline on dark.</p></div>
+</article><article class="card" data-key="78" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/078-seal-stamp.svg" alt=""></div>
+  <div class="sizes"><img src="svg/078-seal-stamp.svg" width="64" height="64" alt=""><img src="svg/078-seal-stamp.svg" width="32" height="32" alt=""><img src="svg/078-seal-stamp.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">078</span><strong>Seal Stamp</strong><p>Stamp style: a scalloped seal edge with a wave in the middle.</p></div>
+</article><article class="card" data-key="79" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/079-paper-boat.svg" alt=""></div>
+  <div class="sizes"><img src="svg/079-paper-boat.svg" width="64" height="64" alt=""><img src="svg/079-paper-boat.svg" width="32" height="32" alt=""><img src="svg/079-paper-boat.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">079</span><strong>Paper Boat</strong><p>Origami style: a folded paper boat on a single wave line.</p></div>
+</article><article class="card" data-key="80" data-family="Styles">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/080-sticker.svg" alt=""></div>
+  <div class="sizes"><img src="svg/080-sticker.svg" width="64" height="64" alt=""><img src="svg/080-sticker.svg" width="32" height="32" alt=""><img src="svg/080-sticker.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">080</span><strong>Sticker</strong><p>Sticker style: a chunky wave with a thick white outline and a slight drop shadow.</p></div>
+</article><article class="card" data-key="81" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/081-surfer.svg" alt=""></div>
+  <div class="sizes"><img src="svg/081-surfer.svg" width="64" height="64" alt=""><img src="svg/081-surfer.svg" width="32" height="32" alt=""><img src="svg/081-surfer.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">081</span><strong>Surfer</strong><p>A minimal surfer (dot head, line body, board) on a crest.</p></div>
+</article><article class="card" data-key="82" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/082-sail.svg" alt=""></div>
+  <div class="sizes"><img src="svg/082-sail.svg" width="64" height="64" alt=""><img src="svg/082-sail.svg" width="32" height="32" alt=""><img src="svg/082-sail.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">082</span><strong>Sail</strong><p>A triangular sail on a wave: setting out for what&#x27;s next.</p></div>
+</article><article class="card" data-key="83" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/083-tide-moon.svg" alt=""></div>
+  <div class="sizes"><img src="svg/083-tide-moon.svg" width="64" height="64" alt=""><img src="svg/083-tide-moon.svg" width="32" height="32" alt=""><img src="svg/083-tide-moon.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">083</span><strong>Tide Moon</strong><p>A crescent moon above a wave: the moon moves the tide.</p></div>
+</article><article class="card" data-key="84" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/084-lighthouse.svg" alt=""></div>
+  <div class="sizes"><img src="svg/084-lighthouse.svg" width="64" height="64" alt=""><img src="svg/084-lighthouse.svg" width="32" height="32" alt=""><img src="svg/084-lighthouse.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">084</span><strong>Lighthouse</strong><p>A simple lighthouse whose beam spreads as a wave of light.</p></div>
+</article><article class="card" data-key="85" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/085-sprout.svg" alt=""></div>
+  <div class="sizes"><img src="svg/085-sprout.svg" width="64" height="64" alt=""><img src="svg/085-sprout.svg" width="32" height="32" alt=""><img src="svg/085-sprout.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">085</span><strong>Sprout</strong><p>A seedling whose two leaves curve like a wave: growing.</p></div>
+</article><article class="card" data-key="86" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/086-flock.svg" alt=""></div>
+  <div class="sizes"><img src="svg/086-flock.svg" width="64" height="64" alt=""><img src="svg/086-flock.svg" width="32" height="32" alt=""><img src="svg/086-flock.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">086</span><strong>Flock</strong><p>Five birds in a rising V formation, the flock line forming a wave.</p><p class="note">Birds turn to specks at 32 px.</p></div>
+</article><article class="card" data-key="87" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/087-school-of-fish.svg" alt=""></div>
+  <div class="sizes"><img src="svg/087-school-of-fish.svg" width="64" height="64" alt=""><img src="svg/087-school-of-fish.svg" width="32" height="32" alt=""><img src="svg/087-school-of-fish.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">087</span><strong>School of Fish</strong><p>Small fish shapes swimming together in an N formation.</p><p class="note">The N is hard to see at 32 px.</p></div>
+</article><article class="card" data-key="88" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/088-shell.svg" alt=""></div>
+  <div class="sizes"><img src="svg/088-shell.svg" width="64" height="64" alt=""><img src="svg/088-shell.svg" width="32" height="32" alt=""><img src="svg/088-shell.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">088</span><strong>Shell</strong><p>A spiral shell built on a golden spiral, its rim a gentle wave.</p></div>
+</article><article class="card" data-key="89" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/089-splash-crown.svg" alt=""></div>
+  <div class="sizes"><img src="svg/089-splash-crown.svg" width="64" height="64" alt=""><img src="svg/089-splash-crown.svg" width="32" height="32" alt=""><img src="svg/089-splash-crown.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">089</span><strong>Splash Crown</strong><p>A drop hitting water and throwing up a crown of five droplets.</p><p class="note">Close to a royal crown.</p></div>
+</article><article class="card" data-key="90" data-family="Nature and metaphor">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/090-river-bend.svg" alt=""></div>
+  <div class="sizes"><img src="svg/090-river-bend.svg" width="64" height="64" alt=""><img src="svg/090-river-bend.svg" width="32" height="32" alt=""><img src="svg/090-river-bend.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">090</span><strong>River Bend</strong><p>Two banks and a river bending through them in an S, seen from above.</p></div>
+</article><article class="card" data-key="91" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/091-rounded-nw.svg" alt=""></div>
+  <div class="sizes"><img src="svg/091-rounded-nw.svg" width="64" height="64" alt=""><img src="svg/091-rounded-nw.svg" width="32" height="32" alt=""><img src="svg/091-rounded-nw.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">091</span><strong>Rounded nw</strong><p>A soft lowercase nw ligature in thick rounded monoline.</p></div>
+</article><article class="card" data-key="92" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/092-nw-block.svg" alt=""></div>
+  <div class="sizes"><img src="svg/092-nw-block.svg" width="64" height="64" alt=""><img src="svg/092-nw-block.svg" width="32" height="32" alt=""><img src="svg/092-nw-block.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">092</span><strong>NW Block</strong><p>N over W stacked in a square, heavy condensed letters filling the block edge to edge.</p></div>
+</article><article class="card" data-key="93" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/093-n-dot.svg" alt=""></div>
+  <div class="sizes"><img src="svg/093-n-dot.svg" width="64" height="64" alt=""><img src="svg/093-n-dot.svg" width="32" height="32" alt=""><img src="svg/093-n-dot.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">093</span><strong>N Dot</strong><p>A bold N with a spectrum dot at its top right, like a notification: something new.</p></div>
+</article><article class="card" data-key="94" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/094-nxt.svg" alt=""></div>
+  <div class="sizes"><img src="svg/094-nxt.svg" width="64" height="64" alt=""><img src="svg/094-nxt.svg" width="32" height="32" alt=""><img src="svg/094-nxt.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">094</span><strong>nxt</strong><p>The letters nxt in a tight condensed geometric face, the x drawn as two crossing waves.</p><p class="note">The x reads as wobbly rather than waves.</p></div>
+</article><article class="card" data-key="95" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/095-n-arrow.svg" alt=""></div>
+  <div class="sizes"><img src="svg/095-n-arrow.svg" width="64" height="64" alt=""><img src="svg/095-n-arrow.svg" width="32" height="32" alt=""><img src="svg/095-n-arrow.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">095</span><strong>N Arrow</strong><p>N followed by a short forward arrow inside a pill: N→.</p></div>
+</article><article class="card" data-key="96" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/096-tilde-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/096-tilde-n.svg" width="64" height="64" alt=""><img src="svg/096-tilde-n.svg" width="32" height="32" alt=""><img src="svg/096-tilde-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">096</span><strong>Tilde N</strong><p>A tilde wave sitting over a capital N, like Ñ: the wave belongs to the N.</p></div>
+</article><article class="card" data-key="97" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/097-circle-monogram.svg" alt=""></div>
+  <div class="sizes"><img src="svg/097-circle-monogram.svg" width="64" height="64" alt=""><img src="svg/097-circle-monogram.svg" width="32" height="32" alt=""><img src="svg/097-circle-monogram.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">097</span><strong>Circle Monogram</strong><p>NW set in a circle, the circle broken where the W&#x27;s wave exits.</p></div>
+</article><article class="card" data-key="98" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/098-wave-tile-n.svg" alt=""></div>
+  <div class="sizes"><img src="svg/098-wave-tile-n.svg" width="64" height="64" alt=""><img src="svg/098-wave-tile-n.svg" width="32" height="32" alt=""><img src="svg/098-wave-tile-n.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">098</span><strong>Wave Tile N</strong><p>A white N on a tile whose background is a gentle horizontal wave gradient band.</p></div>
+</article><article class="card" data-key="99" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/099-signature-nw.svg" alt=""></div>
+  <div class="sizes"><img src="svg/099-signature-nw.svg" width="64" height="64" alt=""><img src="svg/099-signature-nw.svg" width="32" height="32" alt=""><img src="svg/099-signature-nw.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">099</span><strong>Signature Nw</strong><p>A monoline handwritten Nw in one continuous stroke.</p><p class="note">The w looks like a superscript.</p></div>
+</article><article class="card" data-key="100" data-family="Type-led badges">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="svg/100-stacked-badge.svg" alt=""></div>
+  <div class="sizes"><img src="svg/100-stacked-badge.svg" width="64" height="64" alt=""><img src="svg/100-stacked-badge.svg" width="32" height="32" alt=""><img src="svg/100-stacked-badge.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">100</span><strong>Stacked Badge</strong><p>NEXT over WAVE stacked in a square badge, the WAVE line set on a wave baseline.</p><p class="note">Tiny letters at 32 px.</p></div>
+</article><article class="card" data-key="R1-A" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../a-swell-color.svg" alt=""></div>
+  <div class="sizes"><img src="../a-swell-color.svg" width="64" height="64" alt=""><img src="../a-swell-color.svg" width="32" height="32" alt=""><img src="../a-swell-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R1-A</span><strong>Swell</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R1-B" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../b-crest-color.svg" alt=""></div>
+  <div class="sizes"><img src="../b-crest-color.svg" width="64" height="64" alt=""><img src="../b-crest-color.svg" width="32" height="32" alt=""><img src="../b-crest-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R1-B</span><strong>Crest</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R1-C" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../c-wave-n-color.svg" alt=""></div>
+  <div class="sizes"><img src="../c-wave-n-color.svg" width="64" height="64" alt=""><img src="../c-wave-n-color.svg" width="32" height="32" alt=""><img src="../c-wave-n-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R1-C</span><strong>Wave N</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R1-D" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../d-wordmark-color.svg" alt=""></div>
+  <div class="sizes"><img src="../d-wordmark-color.svg" width="64" height="64" alt=""><img src="../d-wordmark-color.svg" width="32" height="32" alt=""><img src="../d-wordmark-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R1-D</span><strong>Wave w</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R2-E" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../r2/e-tile-color.svg" alt=""></div>
+  <div class="sizes"><img src="../r2/e-tile-color.svg" width="64" height="64" alt=""><img src="../r2/e-tile-color.svg" width="32" height="32" alt=""><img src="../r2/e-tile-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R2-E</span><strong>Tide Tile</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R2-F" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../r2/f-dots-color.svg" alt=""></div>
+  <div class="sizes"><img src="../r2/f-dots-color.svg" width="64" height="64" alt=""><img src="../r2/f-dots-color.svg" width="32" height="32" alt=""><img src="../r2/f-dots-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R2-F</span><strong>Dot Swell</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R2-G" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../r2/g-talk-color.svg" alt=""></div>
+  <div class="sizes"><img src="../r2/g-talk-color.svg" width="64" height="64" alt=""><img src="../r2/g-talk-color.svg" width="32" height="32" alt=""><img src="../r2/g-talk-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R2-G</span><strong>Talk Wave</strong><p>From an earlier round.</p></div>
+</article><article class="card" data-key="R2-H" data-family="Earlier rounds">
+  <button class="star" aria-pressed="false" title="Shortlist">☆</button>
+  <div class="art"><img src="../r2/h-horizon-color.svg" alt=""></div>
+  <div class="sizes"><img src="../r2/h-horizon-color.svg" width="64" height="64" alt=""><img src="../r2/h-horizon-color.svg" width="32" height="32" alt=""><img src="../r2/h-horizon-color.svg" width="16" height="16" alt=""></div>
+  <div class="meta"><span class="num">R2-H</span><strong>Horizon</strong><p>From an earlier round.</p></div>
+</article></div></main>
+<div id="shortlist"><strong>Shortlist</strong> <span id="count">0</span><code id="ids">Star the ones you like.</code><button id="copy">Copy</button></div>
+<script>
+const KEY = "nw-logo-shortlist";
+let picked = new Set();
+try { picked = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch {}
+const cards = [...document.querySelectorAll(".card")];
+let family = "All", onlyStarred = false;
+function save() { try { localStorage.setItem(KEY, JSON.stringify([...picked])); } catch {} }
+function render() {
+  cards.forEach(c => {
+    const on = picked.has(c.dataset.key);
+    c.classList.toggle("starred", on);
+    const b = c.querySelector(".star"); b.setAttribute("aria-pressed", on); b.textContent = on ? "★" : "☆";
+    const show = (family === "All" || c.dataset.family === family) && (!onlyStarred || on);
+    c.classList.toggle("hidden", !show);
+  });
+  const ids = [...picked].sort((a, b) => (parseInt(a) || 999) - (parseInt(b) || 999));
+  document.getElementById("count").textContent = ids.length;
+  document.getElementById("ids").textContent = ids.length ? ids.join(", ") : "Star the ones you like.";
+}
+cards.forEach(c => c.querySelector(".star").addEventListener("click", () => {
+  const k = c.dataset.key; picked.has(k) ? picked.delete(k) : picked.add(k); save(); render();
+}));
+document.querySelectorAll(".chip").forEach(ch => ch.addEventListener("click", () => {
+  family = ch.dataset.f; document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === ch)); render();
+}));
+document.querySelector('.chip[data-f="All"]').classList.add("on");
+const tog = (id, fn) => document.getElementById(id).addEventListener("click", e => {
+  const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", on); fn(on);
+});
+tog("mono", on => document.body.classList.toggle("mono", on));
+tog("dark", on => { document.body.classList.toggle("dark", on); document.body.classList.toggle("light", !on); });
+tog("onlyStarred", on => { onlyStarred = on; render(); });
+document.getElementById("copy").addEventListener("click", () => navigator.clipboard?.writeText(document.getElementById("ids").textContent));
+render();
+</script>
+</body></html>

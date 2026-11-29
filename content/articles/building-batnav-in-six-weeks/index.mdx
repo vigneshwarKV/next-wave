@@ -1,0 +1,26 @@
+> **Sample article.** This post exists to show how an MDX article renders. Replace it with a real one.
+
+## Why we built it
+
+Write a paragraph or two on the problem. Markdown works as you'd expect: **bold**, _italics_, [links](https://keyvalue.systems), lists and code.
+
+- Pitched at a meetup
+- Squad formed across engineering, design, product and QA
+- Shipped in six weekly cycles
+
+## What we'd do differently
+
+```ts
+// Code blocks get the dark NextWave treatment
+export function isFree(room: Room, at: Date) {
+  return !room.bookings.some((b) => b.start <= at && at < b.end);
+}
+```
+
+| Week | Milestone          |
+| ---- | ------------------ |
+| 1    | Problem + sketches |
+| 3    | First booking      |
+| 6    | Live on 4th floor  |
+
+You can also `import` your own React components into an `.mdx` post — see `content/articles/_template`.

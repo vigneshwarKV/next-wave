@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>099 Signature Nw</title>
+  <defs><linearGradient id="g099" gradientUnits="userSpaceOnUse" x1="56" y1="0" x2="464" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M60 388 C96 356 106 240 120 164 C126 130 142 126 152 152 L216 336 C224 360 240 360 246 336 C258 272 266 196 280 136 L306 232 C310 246 322 246 326 232 L340 184 C344 170 354 170 358 184 L372 232 C376 246 388 246 392 232 L414 140 C420 118 440 116 452 132" fill="none" stroke="url(#g099)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

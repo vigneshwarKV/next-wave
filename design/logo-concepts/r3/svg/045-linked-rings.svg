@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>045 Linked Rings</title>
+<defs><clipPath id="k045-0-0"><circle cx="267.4" cy="355.4" r="44"/></clipPath><mask id="m045-0" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="256" cy="256" r="100" fill="none" stroke="#000" stroke-width="60" clip-path="url(#k045-0-0)"/></mask><clipPath id="k045-1-0"><circle cx="156.6" cy="244.6" r="44"/></clipPath><clipPath id="k045-1-1"><circle cx="355.4" cy="267.4" r="44"/></clipPath><mask id="m045-1" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="168" cy="344" r="100" fill="none" stroke="#000" stroke-width="60" clip-path="url(#k045-1-0)"/><circle cx="344" cy="168" r="100" fill="none" stroke="#000" stroke-width="60" clip-path="url(#k045-1-1)"/></mask><clipPath id="k045-2-0"><circle cx="244.6" cy="156.6" r="44"/></clipPath><mask id="m045-2" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><rect width="512" height="512" fill="#fff"/><circle cx="256" cy="256" r="100" fill="none" stroke="#000" stroke-width="60" clip-path="url(#k045-2-0)"/></mask></defs>
+<g id="icon">
+<circle cx="168" cy="344" r="100" fill="none" stroke="#3d7bf7" stroke-width="36" mask="url(#m045-0)"/>
+<circle cx="256" cy="256" r="100" fill="none" stroke="#a855f7" stroke-width="36" mask="url(#m045-1)"/>
+<circle cx="344" cy="168" r="100" fill="none" stroke="#e0457b" stroke-width="36" mask="url(#m045-2)"/>
+</g>
+</svg>

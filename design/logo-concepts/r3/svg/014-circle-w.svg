@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>014 Circle w</title>
+  <defs>
+    <linearGradient id="g014" x1="64" y1="448" x2="448" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient>
+    <mask id="m014" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><circle cx="256" cy="256" r="200" fill="#fff"/><path d="M148 200C148 292 170 336 202 336C234 336 240 248 256 248C272 248 278 336 310 336C342 336 364 292 364 200" fill="none" stroke="#000" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/></mask>
+  </defs>
+  <g id="icon">
+    <circle cx="256" cy="256" r="200" fill="url(#g014)" mask="url(#m014)"/>
+  </g>
+</svg>

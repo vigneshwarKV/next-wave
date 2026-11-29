@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>080 Sticker</title>
+  <defs><linearGradient id="g080" x1="64" y1="0" x2="448" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M112 368 C112 240 184 152 288 152 C368 152 416 208 416 272 C416 320 384 352 344 352 C312 352 296 328 304 300" fill="none" stroke="#1d1d1f" stroke-opacity=".18" stroke-width="152" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 12)"/>
+    <path d="M112 368 C112 240 184 152 288 152 C368 152 416 208 416 272 C416 320 384 352 344 352 C312 352 296 328 304 300" fill="none" stroke="#ffffff" stroke-width="152" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M112 368 C112 240 184 152 288 152 C368 152 416 208 416 272 C416 320 384 352 344 352 C312 352 296 328 304 300" fill="none" stroke="url(#g080)" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

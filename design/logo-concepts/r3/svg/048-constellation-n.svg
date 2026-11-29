@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>048 Constellation N</title>
+<g id="icon">
+<path d="M124 404L124 108L212 206.7L300 305.3L388 404L388 108" fill="none" stroke="#1d1d1f" stroke-width="24" stroke-linejoin="round"/>
+<circle cx="124" cy="404" r="30" fill="#3d7bf7"/>
+<circle cx="124" cy="108" r="34" fill="#7567f7"/>
+<circle cx="212" cy="206.7" r="26" fill="#ab54f0"/>
+<circle cx="300" cy="305.3" r="26" fill="#cc4ba7"/>
+<circle cx="388" cy="404" r="34" fill="#e24660"/>
+<circle cx="388" cy="108" r="30" fill="#e8481c"/>
+</g>
+</svg>

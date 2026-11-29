@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>095 N Arrow</title>
+  <defs><linearGradient id="g095" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="472" y2="0"><stop offset="0" stop-color="#3d7bf7"/><stop offset="0.38" stop-color="#a855f7"/><stop offset="0.72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <rect x="40" y="144" width="432" height="224" rx="112" fill="url(#g095)"/>
+    <path d="M124 192 L160 192 L160 320 L124 320ZM200 192 L236 192 L236 320 L200 320ZM124 192 L167.1 192 L236 320 L192.9 320Z" fill="#f5f5f7"/>
+    <path d="M276 256 H384 M336 204 L388 256 L336 308" fill="none" stroke="#f5f5f7" stroke-width="36" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </g>
+</svg>

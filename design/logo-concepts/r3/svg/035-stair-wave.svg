@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>035 Stair Wave</title>
+  <defs><linearGradient id="g035" gradientUnits="userSpaceOnUse" x1="56" y1="400" x2="448" y2="112"><stop offset="0" stop-color="#3d7bf7"/><stop offset=".38" stop-color="#a855f7"/><stop offset=".72" stop-color="#e0457b"/><stop offset="1" stop-color="#e8481c"/></linearGradient></defs>
+  <g id="icon">
+    <path d="M56,400V304H152V208H248V112H344C400,112 448,152 448,224C432,184 392,168 344,192V400Z" fill="url(#g035)"/>
+  </g>
+</svg>
